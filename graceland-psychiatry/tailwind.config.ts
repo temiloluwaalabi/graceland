@@ -25,10 +25,19 @@ const config = {
         background: "hsl(var(--background))",
         foreground: "hsl(var(--foreground))",
         primary: {
+          500: "#00ACEA",
+          100: "#DEF6FF",
+          300: "DEF6FF",
+          400: "#ffffff",
           DEFAULT: "hsl(var(--primary))",
           foreground: "hsl(var(--primary-foreground))",
         },
         secondary: {
+          dark_blue: "#001F4D",
+          yellow: "#FFC400",
+          grey: "#999999",
+          orange: "#FF4500",
+          green: "#00CC66",
           DEFAULT: "hsl(var(--secondary))",
           foreground: "hsl(var(--secondary-foreground))",
         },
@@ -57,6 +66,9 @@ const config = {
         lg: "var(--radius)",
         md: "calc(var(--radius) - 2px)",
         sm: "calc(var(--radius) - 4px)",
+      },
+      screens: {
+        xs: "420px",
       },
       keyframes: {
         "accordion-down": {
