@@ -4,7 +4,7 @@
 
 @layer utilities {
   .h1-bold {
-    @apply text-[80px] font-bold leading-normal tracking-[4px];
+    @apply text-[18px] xxs:text-[25px] xs:text-[30px] sm:text-[40px] md:text-[55px] lg:text-[80px] font-bold leading-normal tracking-[4px];
   }
   .h2-semibold {
     @apply text-[64px] font-semibold leading-normal;
@@ -21,8 +21,11 @@
   .h6-semibold {
     @apply text-[24px] font-semibold leading-[31.2px];
   }
+  .body-normal {
+    @apply text-[12px] xxs:text-[14px] xs:text-[16px] sm:text-[18px] md:text-[22px] lg:text-[22px] font-normal leading-[20px] md:leading-[28.6px];
+  }
   .body-medium {
-    @apply text-[22px] font-medium leading-[28.6px];
+    @apply text-[12px] xxs:text-[14px] xs:text-[16px] sm:text-[18px] md:text-[22px] lg:text-[22px] font-medium leading-[20px] md:leading-[28.6px];
   }
   .body-semibold {
     @apply text-[22px] font-semibold leading-[28.6px];

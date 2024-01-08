@@ -6,11 +6,14 @@ interface LogoProps {
 const Logo = ({ transparent = false }: LogoProps) => {
   const logoPath = transparent ? "logo-trans.png" : "logo.png";
   return (
-    <Link href="/" className="">
+    <Link
+      href="/"
+      className="w-[150px] h-[45px] mmd:w-[194.54px] mmd:h-[70px] relative"
+    >
       <Image
-        height={130}
-        width={130}
+        fill={true}
         alt="logo"
+        className="object-contain"
         src={`/assets/images/${logoPath}`}
       />
     </Link>

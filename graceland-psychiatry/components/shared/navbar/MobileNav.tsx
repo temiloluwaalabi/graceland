@@ -50,11 +50,14 @@ const NavContent = ({ transparent }: ContentProps) => {
 };
 
 const MobileNav = ({ transparent }: MobileNavProps) => {
+  const logoPath = transparent ? "logo-trans.png" : "logo.png";
+
+  const icon = !transparent ? "hamburger.png" : "hamburger.svg";
   return (
-    <Sheet className="">
+    <Sheet>
       <SheetTrigger asChild className="">
         <Image
-          src="/assets/icons/hamburger.png"
+          src={`/assets/icons/${icon}`}
           width={21.684}
           height={16.263}
           alt="hamburger"
@@ -65,7 +68,13 @@ const MobileNav = ({ transparent }: MobileNavProps) => {
         side="left"
         className="mmd:hidden overflow-y-auto border-none"
       >
-        <Logo />
+        <Image
+          width={150}
+          height={45}
+          alt="logo"
+          className="object-contain"
+          src={`/assets/images/${logoPath}`}
+        />
         <div>
           <SheetClose asChild>
             <NavContent transparent={transparent} />

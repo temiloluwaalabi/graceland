@@ -68,6 +68,7 @@ const config = {
         sm: "calc(var(--radius) - 4px)",
       },
       screens: {
+        xxs:"280px",
         xs: "420px",
         mmd:"800px"
       },
