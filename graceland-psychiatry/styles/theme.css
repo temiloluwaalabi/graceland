@@ -16,7 +16,7 @@
     @apply text-[34px] font-bold leading-normal;
   }
   .h5-semibold {
-    @apply text-[32px] font-semibold leading-normal;
+    @apply text-[32px] xxs:text-[22px] xs:text-[28px] sm:text-[32px]  font-semibold leading-normal;
   }
   .h6-semibold {
     @apply text-[24px] font-semibold leading-[31.2px];
@@ -45,5 +45,8 @@
   }
   .base-bold {
     @apply text-[18px] font-bold leading-normal;
+  }
+  .padding {
+    @apply px-[24px] py-[30px] sm:px-[64px] sm:py-[80px];
   }
 }

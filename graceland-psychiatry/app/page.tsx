@@ -1,8 +1,10 @@
 "use client";
+import IconBox from "@/components/cards/IconBox";
 import Container from "@/components/shared/Container";
 import Heading from "@/components/shared/Heading";
 import TextBox from "@/components/shared/TextBox";
 import Navbar from "@/components/shared/navbar/Navbar";
+import { servicesContent } from "@/constants";
 import { ArrowDown, ChevronDown, PhoneCallIcon } from "lucide-react";
 import Image from "next/image";
 import { useRef } from "react";
@@ -21,16 +23,17 @@ export default function Home() {
   return (
     <main className="">
       <Navbar transparent={true} />
+      {/* Hero Section */}
       <section className="bg-black w-full h-[600px] lg:h-screen flex flex-col justify-center items-center pt-[30px] xxs:pt-[70px] xs:pt-[75px] mmd:pt-[150px]">
         <div className="absolute w-full top-0 right-0 flex items-center justify-end h-[600px] lg:h-full z-0 mix-blend-hard-light overflow-hidden">
           <Image
             fill
             src="/assets/images/hero-img.png"
             alt="hero image"
-            className="object-cover translate-x-[30%]"
+            className="object-cover w-auto h-auto translate-x-[30%]"
           />
         </div>
-        <div className="z-10 mb-auto h-full flex flex-col justify-center px-[35px] gap-[15px] md:gap-[26px]">
+        <div className="z-10 mb-auto h-full flex flex-col justify-center px-[20px] gap-[15px] md:gap-[26px]">
           <Heading
             title={`Embrace Great Care,
             Great Mind, Great Life!`}
@@ -54,8 +57,9 @@ export default function Home() {
           <ChevronDown width={67.293} height={64.615} color="white" />
         </div>
       </section>
+      {/* About Us Section */}
       <section
-        className="relative px-[24px] py-[30px] sm:px-[77px] sm:py-[30px] flex flex-col items-center gap-[52px] mmd:flex-row overflow-hidden"
+        className="relative px-[24px] py-[30px] sm:px-[64px] sm:py-[80px] flex flex-col items-center gap-[52px] mmd:flex-row overflow-hidden"
         ref={nextSectionRef}
       >
         <div className=" w-full">
@@ -73,8 +77,8 @@ export default function Home() {
           <TextBox
             textTitle="Experience Mental health care at its
               best."
-            titleClass="mr-20 mmd:mr-8 xl:mr-20"
-            descClass="mr-24 mmd:mr-8 xl:mr-24"
+            titleClass="mr-20 mmd:mr-8 xl:mr-28"
+            descClass="mr-28 mmd:mr-8 xl:mr-28"
             textDesc={`The team here at GraceLand is led by a physician with specialized training in Psychiatry and Child and
               Adolescent Psychiatry.
               `}
@@ -108,6 +112,29 @@ export default function Home() {
             />
           </div>
         </div> */}
+      </section>
+      {/* Services section */}
+      <section className="padding">
+        <div className="flex flex-col justify-center items-center gap-5">
+          <h3 className="text-primary-500 h3-bold">Our Services</h3>
+          <p className="body-medium text-black text-center">
+            We diagnose and treat mental health issues in children, adolescents
+            and adults.
+          </p>
+          <div className="pt-[80px] lg:pt-[120px] w-full flex flex-row justify-center items-center flex-wrap gap-x-20 gap-y-[50px] lg:gap-y-[100px]">
+            {/* Icon Box */}
+            {servicesContent.map((item) => (
+              <div key={item.BoxTitle}>
+                <IconBox
+                  icon={item.icon}
+                  BoxTitle={item.BoxTitle}
+                  boxDesc={item.boxDesc}
+                  serviceLink={item.serviceLink}
+                />
+              </div>
+            ))}
+          </div>
+        </div>
       </section>
     </main>
   );

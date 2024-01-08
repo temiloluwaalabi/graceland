@@ -13,7 +13,7 @@ const Logo = ({ transparent = false }: LogoProps) => {
       <Image
         fill={true}
         alt="logo"
-        className="object-contain"
+        className="object-contain w-auto h-auto"
         src={`/assets/images/${logoPath}`}
       />
     </Link>

@@ -62,6 +62,9 @@ const config = {
           foreground: "hsl(var(--card-foreground))",
         },
       },
+      boxShadow:{
+        custom: '6.294px 18px 46.156px 0px rgba(0, 172, 234, 0.10)'
+      },
       borderRadius: {
         lg: "var(--radius)",
         md: "calc(var(--radius) - 2px)",
