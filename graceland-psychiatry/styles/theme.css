@@ -4,7 +4,7 @@
 
 @layer utilities {
   .h1-bold {
-    @apply text-[18px] xxs:text-[25px] xs:text-[30px] sm:text-[40px] md:text-[55px] lg:text-[80px] font-bold leading-normal tracking-[4px];
+    @apply text-[18px] xxs:text-[25px] xs:text-[30px] sm:text-[40px] md:text-[55px] lg:text-[80px] font-bold leading-tight tracking-[4px];
   }
   .h2-semibold {
     @apply text-[64px] font-semibold leading-normal;
