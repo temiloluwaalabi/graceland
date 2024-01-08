@@ -69,6 +69,7 @@ const config = {
       },
       screens: {
         xs: "420px",
+        mmd:"800px"
       },
       keyframes: {
         "accordion-down": {
