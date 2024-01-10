@@ -2,7 +2,7 @@ import TextBox from "@/components/shared/TextBox";
 import Image from "next/image";
 import { useRef } from "react";
 interface ScrollDownIconProps {
-  nextSectionRef: React.RefObject<HTMLDivElement>;
+  nextSectionRef?: React.RefObject<HTMLDivElement>;
 }
 
 const About = ({ nextSectionRef }: ScrollDownIconProps) => {

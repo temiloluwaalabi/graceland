@@ -61,4 +61,7 @@
   .mb-zero {
     padding-bottom: 0 !important;
   }
+  .mt-zero {
+    padding-top: 0 !important;
+  }
 }

@@ -173,7 +173,7 @@ export const TeamMembers = [
         name: "Raquel Vallejo-Moore",
         position: "MSHP, PA-C",
         occu: "Psychiatric Physician Assistant",
-        image: "/assets/images/brewer.png"
+        image: "/assets/images/moore.png"
     },
     {
         name: "Taiwo Okubanjo",
@@ -198,5 +198,66 @@ export const TeamMembers = [
         position: "PH.D., PA-C",
         occu: "Psychiatric Physician Assistant",
         image: "/assets/images/steve.png"
+    },
+]
+
+
+
+export const ServicesContent = [
+    {
+        background: "black",
+        title: "Psychiatric Evaluation and Testing",
+        desc: "We specialize in conducting thorough psychiatric evaluation for children and adults",
+        otherClasses: "bg-primary-500 text-white",
+        serviceLink: "/services/psychiatric",
+        image: "/assets/images/psyservice.png"
+    },
+    {
+        background: "#00ACEA",
+        title: "Neuropsychological Testing For ADHD",
+        desc: "We offer ADHD testing service for children and adults through complete psychiatric evaluation and neuropsychological testing using T.O.V.A",
+        otherClasses: "bg-white text-red-900",
+        serviceLink: "/services/neuropsychological",
+        image: "/assets/images/neurosec.png"
+    },
+    {
+        background: "#001F4D",
+        title: "Medication Management",
+        desc: "We provide medication management for a wide range of psychiatric disorders",
+        otherClasses: "bg-white text-[#001F4D]",
+        serviceLink: "/services/medication",
+        image: "/assets/images/medication.png"
+    },
+    {
+        background: "#FFC400",
+        title: "Vitamins and Supplements",
+        desc: "We recommend vitamins and supplements that may be helpful as adjuncts in the treatment of certain mental health disorders",
+        otherClasses: "bg-white text-[#FFC400]",
+        serviceLink: "/services/vitamins",
+        image: "/assets/images/vitaminsec.png"
+    },
+    {
+        background: "#999",
+        title: "Telehealth",
+        desc: "You may choose to see your doctor from the comfort of your home by taking advantage of our virtual tele health option",
+        otherClasses: "bg-white text-[#999]",
+        serviceLink: "/services/telehealth",
+        image: "/assets/images/telehealthsec.png"
+    },
+    {
+        background: "#FF4500",
+        title: "TMS Therapy",
+        desc: "TMS Therapy is a neuromodulation treatment cleared by the US Food and Drug Administration (FDA) for patients suffering from treatment-resistant depression",
+        otherClasses: "bg-white text-[#FF4500]",
+        serviceLink: "/services/tmstherapy",
+        image: "/assets/images/therapysec.png"
+    },
+    {
+        background: "#0C6",
+        title: "Spravato Nasal Spray",
+        desc: "Intranasal Esketamine for rapid resolution of treatment-resistant depression and suicidal thoughts",
+        otherClasses: "bg-white text-[#0C6]",
+        serviceLink: "/services/spravato",
+        image: "/assets/images/spravatosec.png"
     },
 ]
