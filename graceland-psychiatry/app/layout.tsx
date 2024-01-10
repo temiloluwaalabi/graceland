@@ -1,6 +1,8 @@
 import type { Metadata } from "next";
 import { Archivo } from "next/font/google";
 import "./globals.css";
+import Newsletter from "@/components/shared/Newsletter";
+import Footer from "@/components/shared/footer/Footer";
 
 const archivo = Archivo({
   subsets: ["latin"],
@@ -25,7 +27,11 @@ export default function RootLayout({
   return (
     <html lang="en">
       {/* <body className={inter.className}>{children}</body> */}
-      <body className={`${archivo.variable}`}>{children}</body>
+      <body className={`${archivo.variable}`}>
+        {children}
+        <Newsletter />
+      </body>
+      <Footer />
     </html>
   );
 }

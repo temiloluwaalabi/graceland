@@ -36,8 +36,6 @@ const AboutPage = () => {
           className="object-cover w-[610px] h-[655px] rounded-[54px]"
         />
       </Container>
-      <Newsletter />
-      <Footer />
     </>
   );
 };
