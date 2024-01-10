@@ -8,10 +8,19 @@ import TherapyComponent from "@/components/pages/home/TherapyComp";
 import PartnerImage from "@/components/shared/PartnerImage";
 import Navbar from "@/components/shared/navbar/Navbar";
 import { Partners, PaymentMethod } from "@/constants";
-import { useRef } from "react";
+import { useRef, useState, useEffect } from "react";
 
 export default function Home() {
   const nextSectionRef = useRef<HTMLDivElement>(null);
+
+  const [mounted, setMounted] = useState(false);
+
+  useEffect(() => {
+    setMounted(true);
+  }, []);
+
+  if (!mounted) return null;
+
   return (
     <main className="">
       <Navbar transparent={true} />

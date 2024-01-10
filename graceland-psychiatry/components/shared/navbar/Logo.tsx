@@ -11,10 +11,11 @@ const Logo = ({ transparent }: LogoProps) => {
       className="w-[150px] h-[45px] mmd:w-[194.54px] mmd:h-[70px] relative"
     >
       <Image
+        src={`/assets/images/${logoPath}`}
         fill={true}
         alt="logo"
+        sizes="(max-width: 800px) 194.54px"
         className="object-contain w-auto h-auto"
-        src={`/assets/images/${logoPath}`}
       />
     </Link>
   );

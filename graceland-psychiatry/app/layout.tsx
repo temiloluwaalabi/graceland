@@ -3,6 +3,7 @@ import { Archivo } from "next/font/google";
 import "./globals.css";
 import Newsletter from "@/components/shared/Newsletter";
 import Footer from "@/components/shared/footer/Footer";
+import BackToTop from "@/components/shared/BackToTop";
 
 const archivo = Archivo({
   subsets: ["latin"],
@@ -30,8 +31,9 @@ export default function RootLayout({
       <body className={`${archivo.variable}`}>
         {children}
         <Newsletter />
+        <BackToTop />
+        <Footer />
       </body>
-      <Footer />
     </html>
   );
 }

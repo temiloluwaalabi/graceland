@@ -20,6 +20,7 @@ const Hero = ({ nextSectionRef }: ScrollDownIconProps) => {
         <Image
           fill
           src="/assets/images/hero-img.png"
+          priority
           alt="hero image"
           className="object-cover w-auto h-auto translate-x-[30%]"
         />

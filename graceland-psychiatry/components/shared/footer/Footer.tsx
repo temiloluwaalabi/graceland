@@ -8,14 +8,14 @@ import { Separator } from "@/components/ui/separator";
 
 const Footer = () => {
   return (
-    <footer className="bg-black padding flex flex-col gap-[55px] md:gap-[127px]">
+    <section className="bg-black padding flex flex-col gap-[55px] md:gap-[127px]">
       <div className="grid grid-cols-1 md:grid-cols-6 lg:grid-cols-12  gap-[35px] md:gap-[40px] xl:gap-[80px]">
         <Link href="/" className="col-span-6 md:col-span-2 lg:col-span-2">
           <Image
             width={225}
             height={73}
             alt="logo"
-            className="object-cover"
+            className="object-cover w-auto h-auto"
             src={`/assets/images/logo-trans.png`}
           />
         </Link>
@@ -89,7 +89,7 @@ const Footer = () => {
           </div>
         </div>
       </div>
-    </footer>
+    </section>
   );
 };
 

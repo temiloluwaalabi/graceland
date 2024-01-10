@@ -13,7 +13,7 @@ const PsychiatricComp = () => {
         width={240}
         height={578}
         alt="Curve"
-        className="object-cover absolute left-0 top-0 z-0 translate-y-[-36%]"
+        className="object-cover w-auto h-auto absolute left-0 top-0 z-0 translate-y-[-36%]"
       />
       <div className="flex flex-col gap-[30px] px-[32px] lg:px-[72px] py-[57px] lg:py-[107px] w-full lg:w-6/12">
         <TitleBox
