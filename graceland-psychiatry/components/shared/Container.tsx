@@ -1,9 +1,12 @@
 interface ContainerProps {
+  extraClass?: string;
   children: React.ReactNode;
 }
-const Container = ({ children }: ContainerProps) => {
+const Container = ({ children, extraClass }: ContainerProps) => {
   return (
-    <section className="px-[24px] py-[29px] sm:px-[77px] sm:py-[30px] ">
+    <section
+      className={`${extraClass} px-[24px] py-[29px] sm:px-[77px] sm:py-[30px]`}
+    >
       {children}
     </section>
   );

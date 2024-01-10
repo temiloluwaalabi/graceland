@@ -20,7 +20,7 @@ const TextBox = ({
 }: TextBoxProps) => {
   return (
     <div className="flex flex-col gap-[30px]">
-      <h4 className={`${titleClass} h5-semibold mt-1`}>{textTitle}</h4>
+      <h4 className={`${titleClass}  mt-1`}>{textTitle}</h4>
       <div className={`${descClass}`}>
         <p className="body-normal">{textDesc}</p>
         <br />

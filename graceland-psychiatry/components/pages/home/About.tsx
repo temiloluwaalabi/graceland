@@ -26,7 +26,7 @@ const About = ({ nextSectionRef }: ScrollDownIconProps) => {
         <TextBox
           textTitle="Experience Mental health care at its
               best."
-          titleClass="mr-8 mmd:mr-8 xl:mr-28"
+          titleClass="mr-8 mmd:mr-8 xl:mr-28 h5-semibold"
           descClass="mr-8 mmd:mr-8 xl:mr-28"
           textDesc={`The team here at GraceLand is led by a physician with specialized training in Psychiatry and Child and
               Adolescent Psychiatry.
