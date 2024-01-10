@@ -3,7 +3,7 @@ import Link from "next/link";
 interface LogoProps {
   transparent?: boolean;
 }
-const Logo = ({ transparent = false }: LogoProps) => {
+const Logo = ({ transparent }: LogoProps) => {
   const logoPath = transparent ? "logo-trans.png" : "logo.png";
   return (
     <Link

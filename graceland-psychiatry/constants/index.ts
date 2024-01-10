@@ -78,6 +78,12 @@ export const Partners = [
     "/assets/images/tricare.png",
     "/assets/images/medicare.png",
 ]
+export const PaymentMethod = [
+    "/assets/images/mastercard.png",
+    "/assets/images/american_express.png",
+    "/assets/images/discovery.png",
+    "/assets/images/visa.png",
+]
 
 export const HomeTherapyContent = [
     {
@@ -105,4 +111,41 @@ export const psychiatricContent = [
         desc: "Takes about 20 minutes, and involves assessing changes since the last visit, medication effectiveness and side effects, reviewing relevant labs and coordinating referrals.",
         payment: "Self-pay $150"
     },
+]
+
+export const FooterLinks = [
+    {
+        title:"Social",
+        links:[
+            {
+                name: 'Tiktok',
+                link: "https://www.tiktok.com"
+            },
+            {
+                name: 'Facebook',
+                link: "https://www.facebook.com"
+            },
+            {
+                name: 'Youtube',
+                link: "https://www.youtube.com"
+            },
+        ]
+    },
+    {
+        title:"Company",
+        links:[
+            {
+                name: 'About',
+                link: "/about"
+            },
+            {
+                name: 'Services',
+                link: "/services"
+            },
+            {
+                name: 'Our Team',
+                link: "/team"
+            },
+        ]
+    }
 ]

@@ -1,0 +1,54 @@
+import CustomButton from "@/components/shared/CustomButton";
+import BoxIcon from "@/components/shared/IconBox";
+import TitleBox from "@/components/shared/TitleBox";
+import { HomeTherapyContent } from "@/constants";
+import { PhoneCallIcon } from "lucide-react";
+import Image from "next/image";
+
+const TherapyComponent = () => {
+  return (
+    <section className="padding flex flex-col lg:flex-row gap-y-[50px] gap-[13px] justify-between relative">
+      <div className="w-full lg:w-6/12 flex flex-col gap-[20px] pr-[20px]">
+        <TitleBox
+          title="TMS Therapy"
+          desc="TMS Therapy is a neuromodulation treatment cleared
+            by the US Food and Drug Administration (FDA) for
+            patients suffering from depression who have not
+            achieved satisfactory improvement from prior anti-
+            depressant medication and psychotherapy.
+            TMS stands for “transcranial magnetic stimulation”"
+          alignment="flex flex-col items-start justify-center gap-[20px]"
+          titleClass="text-primary-500 h3-bold"
+          descClass="text-black"
+        />
+        <div className="flex flex-col gap-[20px]">
+          {HomeTherapyContent.map((content) => (
+            <div key={content.title}>
+              <BoxIcon
+                icon={content.icon}
+                title={content.title}
+                desc={content.desc}
+              />
+            </div>
+          ))}
+        </div>
+        <CustomButton
+          title="Book an Appointment"
+          btnLink="appointment"
+          btnClass=" bg-primary-500 text-white"
+          icon={PhoneCallIcon}
+        />
+      </div>
+      <div className="relative w-full lg:w-7/12 h-[200px] xs:h-[250px] sm:h-[350px] md:h-[450px] lg:h-[708px] z-10">
+        <Image
+          fill
+          src="/assets/images/therapysec.png"
+          alt="Therapy Image"
+          className="object-cover h-auto w-auto rounded-[30px] z-10"
+        />
+      </div>
+    </section>
+  );
+};
+
+export default TherapyComponent;

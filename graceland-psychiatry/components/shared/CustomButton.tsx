@@ -18,7 +18,7 @@ const CustomButton = ({
   return (
     <Link href={btnLink} className="z-10">
       <button
-        className={`body-medium flex items-center justify-center gap-[18px] px-[36px] py-[15px] md:py-[20px] rounded-[200px] ${btnClass}`}
+        className={`btn-medium flex items-center justify-center gap-[18px] px-[16.357px] mmd:px-[36px] py-[9.087px] mmd:py-[20px] rounded-[200px] ${btnClass}`}
       >
         {showIcon && <Icon width={24} height={24} color="white" />}
         {title}

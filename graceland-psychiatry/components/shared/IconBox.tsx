@@ -20,7 +20,7 @@ const BoxIcon = ({ icon, title, desc, payment }: BoxIconProps) => {
         <h5 className="h5-semibold">{title}</h5>
       </div>
       <div className="flex items-start">
-        <p className="body-medium">
+        <p className="body-normal">
           {desc} <i>{payment}</i>
         </p>
       </div>

@@ -5,7 +5,6 @@ import Logo from "./Logo";
 import { usePathname } from "next/navigation";
 import Link from "next/link";
 import { cn } from "@/lib/utils";
-import Container from "../Container";
 import MobileNav from "./MobileNav";
 import { Button } from "@/components/ui/button";
 interface NavbarProps {

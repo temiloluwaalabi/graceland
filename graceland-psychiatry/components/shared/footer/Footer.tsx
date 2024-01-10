@@ -1,0 +1,96 @@
+import { FooterLinks } from "@/constants";
+import Logo from "../navbar/Logo";
+import FooterWidget from "./FooterWidget";
+import Link from "next/link";
+import Image from "next/image";
+import { FacebookIcon, YoutubeIcon } from "lucide-react";
+import { Separator } from "@/components/ui/separator";
+
+const Footer = () => {
+  return (
+    <footer className="bg-black padding flex flex-col gap-[55px] md:gap-[127px]">
+      <div className="grid grid-cols-1 md:grid-cols-6 lg:grid-cols-12  gap-[35px] md:gap-[40px] xl:gap-[80px]">
+        <Link href="/" className="col-span-6 md:col-span-2 lg:col-span-2">
+          <Image
+            width={225}
+            height={73}
+            alt="logo"
+            className="object-cover"
+            src={`/assets/images/logo-trans.png`}
+          />
+        </Link>
+        <div className="flex flex-col gap-5 px-2 col-span-6 md:col-span-4 lg:col-span-6 ">
+          <h4 className="text-primary-500 h6-semibold">Contact</h4>
+          <div className="flex flex-col gap-5">
+            <p className="link-medium text-white ">
+              Call/Text: <Link href="tel:+12108685801">210-868-5801</Link>
+            </p>
+            <p className="link-medium text-white mr-4">
+              Email:{" "}
+              <Link href="mailto:contact@gracelandpsychiatry.com">
+                contact@graceland
+                <br className="sx:hidden" />
+                psychiatry.com
+              </Link>
+            </p>
+            <p className="link-medium text-white ">
+              Christus Santa Rosa, 11212 State Hwy 151, Plaza 2, Suite 120, San
+              Antonio, TX 78251
+            </p>
+            <p className="link-medium text-white ">
+              2411 NE Interstate 410 Loop, Suite 114 San Antonio, TX 78217, USA
+            </p>
+          </div>
+        </div>
+        {FooterLinks.map((footerLink, index) => (
+          <div
+            key={footerLink.title}
+            className={`w-full py-4 md:py-0 xxs:col-span-6 sm:col-span-3 lg:col-span-2`}
+          >
+            <FooterWidget title={footerLink.title} links={footerLink.links} />
+          </div>
+        ))}
+      </div>
+
+      <div className="flex flex-col gap-[41px]">
+        <Separator className="bg-white" />
+        <div className="text-white flex flex-col md:flex-row gap-y-5 items-center justify-between">
+          <p className="link-medium">
+            © 2023 GraceLand Psychiatry. All Rights Reserved.
+          </p>
+          <div className="flex gap-[34.5px]">
+            <Link href="https://www.facebook/graceland">
+              <Image
+                src="/assets/images/facebook.png"
+                width={42}
+                height={42}
+                alt="Facebook Icon"
+                className="object-cover"
+              />
+            </Link>
+            <Link href="https://www.tiktok/graceland">
+              <Image
+                src="/assets/images/tiktok.png"
+                width={42}
+                height={42}
+                alt="Tiktok Icon"
+                className="object-cover"
+              />
+            </Link>
+            <Link href="https://www.youtube/graceland">
+              <Image
+                src="/assets/images/youtube.png"
+                width={42}
+                height={42}
+                alt="Yotube Icon"
+                className="object-cover"
+              />
+            </Link>
+          </div>
+        </div>
+      </div>
+    </footer>
+  );
+};
+
+export default Footer;
