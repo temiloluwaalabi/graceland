@@ -1,0 +1,31 @@
+import Image from "next/image";
+
+interface BoxIconProps {
+  icon: string;
+  title: string;
+  desc: string;
+  payment?: string;
+}
+const BoxIcon = ({ icon, title, desc, payment }: BoxIconProps) => {
+  return (
+    <div className="flex flex-col gap-[22.5px]">
+      <div className="flex items-center gap-[20px]">
+        <Image
+          src={icon}
+          alt="BoxIcon Image"
+          width={44}
+          height={44}
+          className="object-contain"
+        />
+        <h5 className="h5-semibold">{title}</h5>
+      </div>
+      <div className="flex items-start">
+        <p className="body-medium">
+          {desc} <i>{payment}</i>
+        </p>
+      </div>
+    </div>
+  );
+};
+
+export default BoxIcon;

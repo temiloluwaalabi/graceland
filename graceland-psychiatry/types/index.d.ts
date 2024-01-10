@@ -9,6 +9,10 @@ export interface ServicesProps{
     boxDesc: string;
     serviceLink: string;
 }
+
+export interface PartnerImage{
+    image:string;
+}
 export interface ParamsProps{
     params:{
         id: string

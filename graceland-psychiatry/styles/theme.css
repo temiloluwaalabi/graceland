@@ -4,19 +4,19 @@
 
 @layer utilities {
   .h1-bold {
-    @apply text-[18px] xxs:text-[25px] xs:text-[30px] sm:text-[40px] md:text-[55px] lg:text-[80px] font-bold leading-tight tracking-[4px];
+    @apply text-[20px] xxs:text-[28px] xs:text-[33px] sm:text-[40px] md:text-[55px] lg:text-[80px] font-bold leading-tight tracking-[4px];
   }
   .h2-semibold {
-    @apply text-[64px] font-semibold leading-normal;
+    @apply text-[15px] xxs:text-[28px] xs:text-[30px] sm:text-[38px] md:text-[50px] lg:text-[64px] font-semibold leading-normal;
   }
   .h3-bold {
-    @apply text-[48px] font-bold leading-normal;
+    @apply text-[48px] xxs:text-[25px] xs:text-[30px] sm:text-[35px] md:text-[40px] lg:text-[48px] font-bold leading-normal;
   }
   .h4-semibold {
     @apply text-[34px] font-bold leading-normal;
   }
   .h5-semibold {
-    @apply text-[32px] xxs:text-[22px] xs:text-[28px] sm:text-[32px]  font-semibold leading-normal;
+    @apply text-[30px] xxs:text-[17px] sx:text-[22px] xs:text-[28px] sm:text-[32px]  font-semibold leading-normal;
   }
   .h6-semibold {
     @apply text-[24px] font-semibold leading-[31.2px];
@@ -32,7 +32,7 @@
   }
 
   .link-semibold {
-    @apply text-[20px] font-semibold leading-[28.6px] underline text-primary-500;
+    @apply text-[20px] xxs:text-[14px] sm:text-[16px] md:text-[18px] lg:text-[20px] font-semibold leading-[28.6px] underline text-primary-500;
   }
   .link-medium {
     @apply text-[20px] font-medium leading-[26px];

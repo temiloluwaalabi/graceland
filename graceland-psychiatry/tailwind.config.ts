@@ -72,6 +72,7 @@ const config = {
       },
       screens: {
         xxs:"280px",
+        sx:"350px",
         xs: "420px",
         mmd:"800px"
       },

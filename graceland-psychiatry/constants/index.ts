@@ -32,9 +32,9 @@ export const servicesContent: ServicesProps[] = [
     },
     {
         icon:"/assets/images/neuro.png",
-        BoxTitle: "Psychiatric Evaluation and Testing",
-        boxDesc: "We specialize in conducting thorough psychiatric evaluation for children and adults",
-        serviceLink: "/services/psychiatric"
+        BoxTitle: "Neuropsychological Testing For ADHD",
+        boxDesc: "We offer ADHD testing service through complete psychiatric evaluation and neuropsychological testing and T.O.V.A",
+        serviceLink: "/services/neuro"
     },
     {
         icon:"/assets/images/meditation.png",
@@ -65,5 +65,44 @@ export const servicesContent: ServicesProps[] = [
         BoxTitle: "Spravato",
         boxDesc: "Intranasal Esketamine for rapid resolution of treatment-resistant depression and suicidal thoughts",
         serviceLink: "/services/spravato"
+    },
+]
+
+export const Partners = [
+    "/assets/images/blue_cross.png",
+    "/assets/images/aetna.png",
+    "/assets/images/evernorth.png",
+    "/assets/images/Cigna.png",
+    "/assets/images/optum.png",
+    "/assets/images/unitedhealthcare.png",
+    "/assets/images/tricare.png",
+    "/assets/images/medicare.png",
+]
+
+export const HomeTherapyContent = [
+    {
+        icon: "/assets/images/verified.png",
+        title: "Non-Invasive",
+        desc: "Meaning that it does not involve surgery. It does not require any anaesthesia or sedation. The patient remains awake and alert during the treatment and can drive home after the treatment."
+    },
+    {
+        icon: "/assets/images/verified.png",
+        title: "Non-Systemic",
+        desc: "Meaning that it is not taken by mouth and does not circulate in the blood stream throughout the body"
+    },
+]
+
+export const psychiatricContent = [
+    {
+        icon: "/assets/images/verified.png",
+        title: "Initial Psychiatric Evaluation",
+        desc: "Takes about one hour, and involves detailed psychiatric history, mental status examination, assessment and  treatment plan formulation.",
+        payment: "Self-pay $300"
+    },
+    {
+        icon: "/assets/images/verified.png",
+        title: "Follow-up Psychiatric Visit",
+        desc: "Takes about 20 minutes, and involves assessing changes since the last visit, medication effectiveness and side effects, reviewing relevant labs and coordinating referrals.",
+        payment: "Self-pay $150"
     },
 ]

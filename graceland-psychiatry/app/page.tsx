@@ -1,10 +1,20 @@
 "use client";
 import IconBox from "@/components/cards/IconBox";
 import Container from "@/components/shared/Container";
+import CustomButton from "@/components/shared/CustomButton";
 import Heading from "@/components/shared/Heading";
+import BoxIcon from "@/components/shared/IconBox";
+import PartnerImage from "@/components/shared/PartnerImage";
 import TextBox from "@/components/shared/TextBox";
+import TitleBox from "@/components/shared/TitleBox";
 import Navbar from "@/components/shared/navbar/Navbar";
-import { servicesContent } from "@/constants";
+import { Separator } from "@/components/ui/separator";
+import {
+  HomeTherapyContent,
+  Partners,
+  psychiatricContent,
+  servicesContent,
+} from "@/constants";
 import { ArrowDown, ChevronDown, PhoneCallIcon } from "lucide-react";
 import Image from "next/image";
 import { useRef } from "react";
@@ -41,13 +51,19 @@ export default function Home() {
             "
           />
           <div className="flex flex-col md:flex-row items-center justify-center gap-x-10 gap-y-4 mt-1">
-            <button className="body-medium flex items-center justify-center gap-[18px] px-[36px] py-[15px] md:py-[20px] rounded-[200px] bg-primary-500 text-white">
-              Book an Appointment
-            </button>
-            <button className="body-medium flex items-center justify-center gap-[18px] px-[36px] py-[15px] md:py-[20px] rounded-[200px] bg-transparent border border-white  text-white">
-              <PhoneCallIcon width={24} height={24} color="white" />
-              Contact Us
-            </button>
+            <CustomButton
+              title="Book an Appointment"
+              btnLink="appointment"
+              btnClass="bg-primary-500 text-white"
+              icon={PhoneCallIcon}
+            />
+            <CustomButton
+              title="Contact Us"
+              btnLink="contact"
+              btnClass="bg-transparent border border-white  text-white"
+              icon={PhoneCallIcon}
+              showIcon
+            />
           </div>
         </div>
         <div
@@ -77,8 +93,8 @@ export default function Home() {
           <TextBox
             textTitle="Experience Mental health care at its
               best."
-            titleClass="mr-20 mmd:mr-8 xl:mr-28"
-            descClass="mr-28 mmd:mr-8 xl:mr-28"
+            titleClass="mr-8 mmd:mr-8 xl:mr-28"
+            descClass="mr-8 mmd:mr-8 xl:mr-28"
             textDesc={`The team here at GraceLand is led by a physician with specialized training in Psychiatry and Child and
               Adolescent Psychiatry.
               `}
@@ -96,32 +112,18 @@ export default function Home() {
             alt="Curved Bg"
           />
         </div>
-        {/* <div className="absolute right-0">
-          <div className="w-[578px] flex items-end justify-end h-[578px] relative bg-red-900">
-            
-          </div>
-        </div> */}
-
-        {/* <div className="absolute right-0">
-          <div className="w-[578px] flex items-end justify-end h-[578px] relative bg-red-900">
-            <Image
-              fill
-              src="/assets/images/curvebg.png"
-              className="object-contain absolute"
-              alt="Curved Bg"
-            />
-          </div>
-        </div> */}
       </section>
       {/* Services section */}
       <section className="padding">
         <div className="flex flex-col justify-center items-center gap-5">
-          <h3 className="text-primary-500 h3-bold">Our Services</h3>
-          <p className="body-medium text-black text-center">
-            We diagnose and treat mental health issues in children, adolescents
-            and adults.
-          </p>
-          <div className="pt-[80px] lg:pt-[120px] w-full flex flex-row justify-center items-center flex-wrap gap-x-20 gap-y-[50px] lg:gap-y-[100px]">
+          <TitleBox
+            title="Our Services"
+            desc="We diagnose and treat mental health issues in children, adolescents
+            and adults."
+            alignment="flex flex-col items-center justify-center"
+          />
+
+          <div className="pt-[30px] lg:pt-[120px] w-full flex flex-row justify-center items-center flex-wrap gap-x-20 gap-y-[30px] lg:gap-y-[100px]">
             {/* Icon Box */}
             {servicesContent.map((item) => (
               <div key={item.BoxTitle}>
@@ -135,6 +137,104 @@ export default function Home() {
             ))}
           </div>
         </div>
+        {/* Separator */}
+        <Separator className="mt-[100px] bg-black" />
+      </section>
+      {/* Partner Section */}
+      <section className="px-[20px] py-[30px] sm:px-[64px] sm:py-[10px] flex flex-col items-center justify-center gap-[50px]">
+        <h5 className="h5-semibold">We accept the following insurances</h5>
+        <div className="flex justify-between gap-[16px] flex-wrap w-full">
+          {Partners.map((partner) => (
+            <div key={partner}>
+              <PartnerImage image={partner} />
+            </div>
+          ))}
+        </div>
+      </section>
+      {/* Therapy section */}
+
+      <section className="padding flex flex-col lg:flex-row gap-y-[50px] gap-[13px] justify-between relative">
+        <div className="w-full lg:w-6/12 flex flex-col gap-[20px] pr-[20px]">
+          <TitleBox
+            title="TMS Therapy"
+            desc="TMS Therapy is a neuromodulation treatment cleared
+            by the US Food and Drug Administration (FDA) for
+            patients suffering from depression who have not
+            achieved satisfactory improvement from prior anti-
+            depressant medication and psychotherapy.
+            TMS stands for “transcranial magnetic stimulation”"
+            alignment="flex flex-col items-start justify-center gap-[20px]"
+            titleClass="text-primary-500 h3-bold"
+            descClass="text-black"
+          />
+          <div className="flex flex-col gap-[20px]">
+            {HomeTherapyContent.map((content) => (
+              <div key={content.title}>
+                <BoxIcon
+                  icon={content.icon}
+                  title={content.title}
+                  desc={content.desc}
+                />
+              </div>
+            ))}
+          </div>
+          <CustomButton
+            title="Book an Appointment"
+            btnLink="appointment"
+            btnClass=" bg-primary-500 text-white"
+            icon={PhoneCallIcon}
+          />
+        </div>
+        <div className="relative w-full lg:w-7/12 h-[450px] lg:h-[708px] z-10">
+          <Image
+            fill
+            src="/assets/images/therapysec.png"
+            alt="Therapy Image"
+            className="object-cover h-auto w-auto rounded-[30px] z-10"
+          />
+        </div>
+      </section>
+      {/* Psychiatric Care */}
+      <section className="bg-black flex flex-col mmd:flex-row relative">
+        <Image
+          src="/assets/images/curv.png"
+          width={240}
+          height={578}
+          alt="Curve"
+          className="object-cover absolute left-0 top-0 z-0 translate-y-[-36%]"
+        />
+        <div className="flex flex-col gap-[30px] px-[32px] mmd:px-[72px] py-[57px] mmd:py-[107px] w-full mmd:w-6/12">
+          <TitleBox
+            title="Transparent &
+            Affordable
+            Psychiatric Care"
+            titleClass="h2-semibold text-white"
+            descClass="text-white"
+            desc="We accept credit and debit cards for self-pay,
+            co-pays and other fees not paid by your insurance"
+            alignment="flex flex-col items-start justify-center gap-[20px]"
+          />
+          <div className="flex flex-col gap-[20px]">
+            {psychiatricContent.map((content) => (
+              <div key={content.title} className="text-white">
+                <BoxIcon
+                  icon={content.icon}
+                  desc={content.desc}
+                  title={content.title}
+                  payment={content.payment}
+                />
+              </div>
+            ))}
+          </div>
+          <CustomButton
+            title="Contact Us"
+            icon={PhoneCallIcon}
+            showIcon
+            btnLink="contact"
+            btnClass=" bg-primary-500 text-white"
+          />
+        </div>
+        <div className="bg-[url('/assets/images/psybg.png')] w-full h-[450px] mmd:h-auto mmd:w-6/12 bg-center bg-no-repeat bg-cover"></div>
       </section>
     </main>
   );
