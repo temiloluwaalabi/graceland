@@ -51,7 +51,7 @@ const Navbar = ({ transparent }: NavbarProps) => {
   const pathname = usePathname();
   return (
     <nav
-      className={`flex justify-between items-center px-[20px] py-[29px] mmd:px-[77px] mmd:py-[30px] z-50 ${
+      className={`backdrop-blur flex justify-between items-center px-[20px] py-[29px] mmd:px-[77px] mmd:py-[30px] z-50 ${
         !transparent
           ? "bg-[rgba(0,0,0,0.05)]"
           : "bg-transparent w-full absolute top-0 left-0 z-10"

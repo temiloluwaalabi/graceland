@@ -1,7 +1,5 @@
 import Container from "@/components/shared/Container";
-import Newsletter from "@/components/shared/Newsletter";
 import TextBox from "@/components/shared/TextBox";
-import Footer from "@/components/shared/footer/Footer";
 import Navbar from "@/components/shared/navbar/Navbar";
 import Image from "next/image";
 
@@ -9,12 +7,12 @@ const AboutPage = () => {
   return (
     <>
       <Navbar />
-      <Container extraClass="flex items-center justify-between">
-        <div>
+      <Container extraClass="flex flex-col mmd:flex-row items-center justify-between gap-8">
+        <div className="flex-1">
           <TextBox
             textTitle="GraceLand
           Psychiatry."
-            titleClass="mr-8 mmd:mr-8 xl:mr-28 h1-bold"
+            titleClass="mr-4 mmd:mr-8 xl:mr-28 h1-bold"
             descClass="mr-8 mmd:mr-8 xl:mr-28"
             textDesc={`Graceland Psychiatry is a team of Physician Psychiatrists,
           Physician Assistants, Psychiatric Nurse Practitioners and
@@ -28,13 +26,14 @@ const AboutPage = () => {
             btnLink="/appointment"
           />
         </div>
-        <Image
-          src="/assets/images/aboutImage.png"
-          width={610}
-          height={655}
-          alt="About Image"
-          className="object-cover w-[610px] h-[655px] rounded-[54px]"
-        />
+        <div className="relative w-full md:w-[610px] h-[400px] md:h-[655px] ">
+          <Image
+            fill
+            src="/assets/images/aboutImage.png"
+            alt="About Image"
+            className="object-cover w-auto h-auto rounded-[54px]"
+          />
+        </div>
       </Container>
     </>
   );

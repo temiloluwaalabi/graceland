@@ -26,7 +26,7 @@ const Newsletter = () => {
           width={340}
           height={578}
           alt="Curve"
-          className="object-cover w-[150px] sm:w-[340px]  mmd:w-[250px] lg:w-[340px] absolute right-0 bottom-0 z-0"
+          className="object-cover w-[150px] sm:w-[340px] md:w-[250px] lg:w-[340px] absolute right-0 bottom-0 z-0"
         />
       </div>
     </section>

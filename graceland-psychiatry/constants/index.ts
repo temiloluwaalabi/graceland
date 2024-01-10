@@ -149,3 +149,54 @@ export const FooterLinks = [
         ]
     }
 ]
+
+export const TeamMembers = [
+    {
+        name: "Femi Popoola",
+        position: "MD, MS",
+        occu: "Board-Certified General Psychiatrist Board-Certified Child and Adolescent Psychiatrist",
+        image: "/assets/images/aboutImage.png"
+    },
+    {
+        name: "Brandon Brewer",
+        position: "MD",
+        occu: "Child and Adolescent Psychiatrist",
+        image: "/assets/images/brewer.png"
+    },
+    {
+        name: "Jordan Davis",
+        position: "MSN, PMHNP-BC",
+        occu: "Psychiatric Nurse Practitioner",
+        image: "/assets/images/davis.png"
+    },
+    {
+        name: "Raquel Vallejo-Moore",
+        position: "MSHP, PA-C",
+        occu: "Psychiatric Physician Assistant",
+        image: "/assets/images/brewer.png"
+    },
+    {
+        name: "Taiwo Okubanjo",
+        position: "PMHNP-BC, FNP-BC, APRN",
+        occu: "Psychiatric Nurse Practitioner",
+        image: "/assets/images/taiwo.png"
+    },
+    {
+        name: "Steve Erimwioghae",
+        position: "MSN, PMHNP-BC",
+        occu: "Psychiatric Nurse Practitioner",
+        image: "/assets/images/steve.png"
+    },
+    {
+        name: "Michael Davis",
+        position: "MSN, PMHNP-BC",
+        occu: "PA-C, M.S. CAQQ (Psychiatry)",
+        image: "/assets/images/michael.png"
+    },
+    {
+        name: "Rodney Ho",
+        position: "PH.D., PA-C",
+        occu: "Psychiatric Physician Assistant",
+        image: "/assets/images/steve.png"
+    },
+]
