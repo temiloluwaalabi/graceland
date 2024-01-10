@@ -14,9 +14,7 @@ const TitleBox = ({
 }: TitleBoxProps) => {
   return (
     <div className={`${alignment}`}>
-      <h3 className={`${titleClass} max-w-[500px] max-lg:w-full z-10`}>
-        {title}
-      </h3>
+      <h3 className={`${titleClass} z-10`}>{title}</h3>
       <p className={`${descClass} body-medium`}>{desc}</p>
     </div>
   );

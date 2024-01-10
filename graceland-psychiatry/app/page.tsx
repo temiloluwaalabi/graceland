@@ -4,6 +4,7 @@ import Container from "@/components/shared/Container";
 import CustomButton from "@/components/shared/CustomButton";
 import Heading from "@/components/shared/Heading";
 import BoxIcon from "@/components/shared/IconBox";
+import Newsletter from "@/components/shared/Newsletter";
 import PartnerImage from "@/components/shared/PartnerImage";
 import TextBox from "@/components/shared/TextBox";
 import TitleBox from "@/components/shared/TitleBox";
@@ -118,6 +119,7 @@ export default function Home() {
         <div className="flex flex-col justify-center items-center gap-5">
           <TitleBox
             title="Our Services"
+            titleClass="h3-bold text-primary-500"
             desc="We diagnose and treat mental health issues in children, adolescents
             and adults."
             alignment="flex flex-col items-center justify-center"
@@ -208,7 +210,7 @@ export default function Home() {
             title="Transparent &
             Affordable
             Psychiatric Care"
-            titleClass="h2-semibold text-white"
+            titleClass="h2-semibold text-white max-w-[500px] max-lg:w-full"
             descClass="text-white"
             desc="We accept credit and debit cards for self-pay,
             co-pays and other fees not paid by your insurance"
@@ -236,6 +238,9 @@ export default function Home() {
         </div>
         <div className="bg-[url('/assets/images/psybg.png')] w-full h-[450px] mmd:h-auto mmd:w-6/12 bg-center bg-no-repeat bg-cover"></div>
       </section>
+
+      {/* Newsletter */}
+      <Newsletter />
     </main>
   );
 }
