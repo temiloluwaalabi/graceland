@@ -1,0 +1,37 @@
+import { PhoneCallIcon } from "lucide-react";
+import CustomButton from "./CustomButton";
+import TitleBox from "./TitleBox";
+import Image from "next/image";
+
+const Newsletter = () => {
+  return (
+    <section className="padding">
+      <div className="bg-black relative flex flex-col items-center justify-center h-[633px] max-lg:h-[400px] gap-10 p-4 text-white rounded-[50px]">
+        <TitleBox
+          title="Book an Appointment"
+          desc="Ready to take the first step towards improved mental
+          well-being? We're here to help you on your journey."
+          descClass="body-medium max-w-[535px] max-lg:w-full text-center"
+          titleClass="h2-semibold text-center"
+          alignment="flex flex-col items-center justify-center gap-[20px]"
+        />
+        <CustomButton
+          icon={PhoneCallIcon}
+          title="Book an Appointment"
+          btnLink="appointment"
+          btnClass=" bg-primary-500 text-white"
+        />
+        <Image
+          src="/assets/images/curvd.png"
+          width={340}
+          height={578}
+          alt="Curve"
+          priority
+          className="object-cover w-[150px] sm:w-[340px] md:w-[250px] lg:w-[340px] h-auto absolute right-0 bottom-0 z-0"
+        />
+      </div>
+    </section>
+  );
+};
+
+export default Newsletter;

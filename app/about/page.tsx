@@ -1,0 +1,42 @@
+import Container from "@/components/shared/Container";
+import TextBox from "@/components/shared/TextBox";
+import Navbar from "@/components/shared/navbar/Navbar";
+import Image from "next/image";
+
+const AboutPage = () => {
+  return (
+    <>
+      <Navbar />
+      <Container extraClass="flex flex-col mmd:flex-row items-center justify-between gap-8">
+        <div className="flex-1">
+          <TextBox
+            textTitle="GraceLand
+          Psychiatry."
+            titleClass="mr-4 mmd:mr-8 xl:mr-28 h1-bold"
+            descClass="mr-8 mmd:mr-8 xl:mr-28"
+            textDesc={`Graceland Psychiatry is a team of Physician Psychiatrists,
+          Physician Assistants, Psychiatric Nurse Practitioners and
+          Nurses led by Femi Popoola, MD, MS. He is a United States
+          Navy veteran and a physician psychiatrist who is double
+          board-certified in General Psychiatry and Child and
+          Adolescent Psychiatry. He is known for his sound clinical
+          judgement, empathy and ability to connect with his patients.y.
+              `}
+            btnTitle="Book an Appointment"
+            btnLink="/appointment"
+          />
+        </div>
+        <div className="relative w-full md:w-[610px] h-[400px] md:h-[655px] ">
+          <Image
+            fill
+            src="/assets/images/aboutImage.png"
+            alt="About Image"
+            className="object-cover w-auto h-auto rounded-[54px]"
+          />
+        </div>
+      </Container>
+    </>
+  );
+};
+
+export default AboutPage;
