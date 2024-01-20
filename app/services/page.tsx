@@ -25,7 +25,7 @@ const ServicesPage = () => {
             <Image
               width={672}
               height={745}
-              src="/assets/images/union.png"
+              src="https://res.cloudinary.com/demw7uh0v/image/upload/v1705761659/Graceland%20Psychiatry%20web%20design/Union_y7eunf.png"
               className="object-contain"
               alt="image"
             />

@@ -16,7 +16,7 @@ const About = ({ nextSectionRef }: ScrollDownIconProps) => {
           <Image
             width={672}
             height={745}
-            src="https://res.cloudinary.com/demw7uh0v/image/upload/v1705423830/Graceland%20Psychiatry%20web%20design/Landing%20page%20images/health_care_ctzd1t.jpg"
+            src="https://res.cloudinary.com/demw7uh0v/image/upload/v1705761659/Graceland%20Psychiatry%20web%20design/Union_y7eunf.png"
             className="object-contain"
             alt="image"
           />
@@ -40,7 +40,7 @@ const About = ({ nextSectionRef }: ScrollDownIconProps) => {
         <Image
           width={578}
           height={578}
-          src="/assets/images/curvebg.png"
+          src="https://res.cloudinary.com/demw7uh0v/image/upload/v1705761536/Graceland%20Psychiatry%20web%20design/Ellipse_33_hionsa.png"
           className="object-contain absolute w-[578px] h-[578px] top-0 right-0 translate-x-[32%] xs:translate-x-[35%] md:translate-x-[48%] translate-y-[-10%] md:translate-y-[-10%] mmd:translate-y-[-1%] xl:translate-y-[-25%]"
           alt="Curved Bg"
         />

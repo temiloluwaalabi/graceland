@@ -50,8 +50,9 @@ const NavContent = ({ transparent }: ContentProps) => {
 };
 
 const MobileNav = ({ transparent }: MobileNavProps) => {
-  const logoPath = transparent ? "logo-trans.png" : "logo.png";
-
+  const logoPath = transparent
+    ? "https://res.cloudinary.com/demw7uh0v/image/upload/v1705423835/Graceland%20Psychiatry%20web%20design/icon%20folder/Graceland_psychiatry_logo_apzdpx.png"
+    : "https://res.cloudinary.com/demw7uh0v/image/upload/v1705761541/Graceland%20Psychiatry%20web%20design/logo_2_fnigng.png";
   const icon = !transparent ? "hamburger.png" : "hamburger.svg";
   return (
     <Sheet>
@@ -73,7 +74,7 @@ const MobileNav = ({ transparent }: MobileNavProps) => {
           height={45}
           alt="logo"
           className="object-contain"
-          src={`/assets/images/${logoPath}`}
+          src={logoPath}
         />
         <div>
           <SheetClose asChild>

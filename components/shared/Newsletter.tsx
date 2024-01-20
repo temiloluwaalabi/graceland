@@ -22,7 +22,7 @@ const Newsletter = () => {
           btnClass=" bg-primary-500 text-white"
         />
         <Image
-          src="/assets/images/curvd.png"
+          src="https://res.cloudinary.com/demw7uh0v/image/upload/v1705761535/Graceland%20Psychiatry%20web%20design/Ellipse_33_2_h4pzbx.png"
           width={340}
           height={578}
           alt="Curve"

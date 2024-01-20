@@ -61,7 +61,7 @@ const Footer = () => {
           <div className="flex gap-[34.5px]">
             <Link href="https://www.facebook/graceland">
               <Image
-                src="/assets/images/facebook.png"
+                src="https://res.cloudinary.com/demw7uh0v/image/upload/v1705762583/Graceland%20Psychiatry%20web%20design/facebook_ngzqpq.png"
                 width={42}
                 height={42}
                 alt="Facebook Icon"
@@ -70,7 +70,7 @@ const Footer = () => {
             </Link>
             <Link href="https://www.tiktok/graceland">
               <Image
-                src="/assets/images/tiktok.png"
+                src="https://res.cloudinary.com/demw7uh0v/image/upload/v1705761652/Graceland%20Psychiatry%20web%20design/tiktok_1_xlzsgu.png"
                 width={42}
                 height={42}
                 alt="Tiktok Icon"
@@ -79,7 +79,7 @@ const Footer = () => {
             </Link>
             <Link href="https://www.youtube/graceland">
               <Image
-                src="/assets/images/youtube.png"
+                src="https://res.cloudinary.com/demw7uh0v/image/upload/v1705762576/Graceland%20Psychiatry%20web%20design/c68c5570f0c09d9d69f3f39695b10fa7_animdv.png"
                 width={42}
                 height={42}
                 alt="Yotube Icon"

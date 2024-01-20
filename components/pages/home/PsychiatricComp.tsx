@@ -9,7 +9,7 @@ const PsychiatricComp = () => {
   return (
     <section className="bg-black flex flex-col lg:flex-row relative">
       <Image
-        src="/assets/images/curv.png"
+        src="https://res.cloudinary.com/demw7uh0v/image/upload/v1705761533/Graceland%20Psychiatry%20web%20design/Ellipse_33_1_hvz5g4.png"
         width={240}
         height={578}
         alt="Curve"
