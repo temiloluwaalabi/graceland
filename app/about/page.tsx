@@ -29,7 +29,7 @@ const AboutPage = () => {
         <div className="relative w-full md:w-[610px] h-[400px] md:h-[655px] ">
           <Image
             fill
-            src="/assets/images/aboutImage.png"
+            src="https://res.cloudinary.com/demw7uh0v/image/upload/v1705424856/Graceland%20Psychiatry%20web%20design/Dr_Femi_picture_jnjczc.jpg"
             alt="About Image"
             className="object-cover w-auto h-auto rounded-[54px]"
           />

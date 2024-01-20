@@ -48,7 +48,7 @@ const ServicesPage = () => {
           />
         </div>
       </section>
-      <div className="flex flex-col gap-[75px] sm:gap-[100px] mmd:gap-[120px]">
+      <div className="flex flex-col gap-[45px] sm:gap-[50px] mmd:gap-[70px]">
         {ServicesContent.map((service) => (
           <div key={service.title}>
             <ServicesCard

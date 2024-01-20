@@ -25,37 +25,37 @@ export const headerLinks: HeaderLinks[] = [
 
 export const servicesContent: ServicesProps[] = [
     {
-        icon:"/assets/images/psychiatry.png",
+        icon:"https://res.cloudinary.com/demw7uh0v/image/upload/v1705423826/Graceland%20Psychiatry%20web%20design/RemixIcon_SVG_2307021200/psychotherapy-fill_xrbwof.svg",
         BoxTitle: "Psychiatric Evaluation and Testing",
         boxDesc: "We specialize in conducting thorough psychiatric evaluation for children and adults",
         serviceLink: "/services/psychiatric"
     },
     {
-        icon:"/assets/images/neuro.png",
+        icon:"https://res.cloudinary.com/demw7uh0v/image/upload/v1705423826/Graceland%20Psychiatry%20web%20design/RemixIcon_SVG_2307021200/brain-fill_vc1a8g.svg",
         BoxTitle: "Neuropsychological Testing For ADHD",
         boxDesc: "We offer ADHD testing service through complete psychiatric evaluation and neuropsychological testing and T.O.V.A",
         serviceLink: "/services/neuro"
     },
     {
-        icon:"/assets/images/meditation.png",
+        icon:"https://res.cloudinary.com/demw7uh0v/image/upload/v1705423822/Graceland%20Psychiatry%20web%20design/RemixIcon_SVG_2307021200/medicine-bottle-fill_qfkdbs.svg",
         BoxTitle: "Medication Management",
         boxDesc: "We provide medication management for a wide range of psychiatric disorders",
         serviceLink: "/services/meditation"
     },
     {
-        icon:"/assets/images/vitamins.png",
+        icon:"https://res.cloudinary.com/demw7uh0v/image/upload/v1705423824/Graceland%20Psychiatry%20web%20design/RemixIcon_SVG_2307021200/capsule-fill_har5ci.svg",
         BoxTitle: "Vitamins And Supplements",
         boxDesc: "We recommend vitamins and supplements that may be helpful as adjuncts in the treatment of certain mental health disorders",
         serviceLink: "/services/vitamins"
     },
     {
-        icon:"/assets/images/telehealth.png",
+        icon:"https://res.cloudinary.com/demw7uh0v/image/upload/v1705423825/Graceland%20Psychiatry%20web%20design/RemixIcon_SVG_2307021200/chat-smile-2-fill_oifm6h.svg",
         BoxTitle: "Telehealth",
         boxDesc: "You may choose to see your doctor from the comfort of your home by taking advantage of our virtual telehealth option ",
         serviceLink: "/services/telehealth"
     },
     {
-        icon:"/assets/images/tmstherapy.png",
+        icon:"https://res.cloudinary.com/demw7uh0v/image/upload/v1705423824/Graceland%20Psychiatry%20web%20design/RemixIcon_SVG_2307021200/empathize-fill_uucmve.svg",
         BoxTitle: "TMS Theraphy",
         boxDesc: "TMS Therapy is a neuromodulation treatment cleared by the US Food and Drug Administration (FDA) for patients suffering from treatment-resistant depression",
         serviceLink: "/services/telehealth"
@@ -69,14 +69,14 @@ export const servicesContent: ServicesProps[] = [
 ]
 
 export const Partners = [
-    "/assets/images/blue_cross.png",
-    "/assets/images/aetna.png",
+    "https://res.cloudinary.com/demw7uh0v/image/upload/v1705423833/Graceland%20Psychiatry%20web%20design/icon%20folder/BlueCross-BlueShield_q5qch5.svg",
+    "https://res.cloudinary.com/demw7uh0v/image/upload/v1705423833/Graceland%20Psychiatry%20web%20design/icon%20folder/Aetna-Inc_fxm190.svg",
     "/assets/images/evernorth.png",
-    "/assets/images/Cigna.png",
-    "/assets/images/optum.png",
-    "/assets/images/unitedhealthcare.png",
+    "https://res.cloudinary.com/demw7uh0v/image/upload/v1705423832/Graceland%20Psychiatry%20web%20design/icon%20folder/CIGNA_lriesv.svg",
+    "https://res.cloudinary.com/demw7uh0v/image/upload/v1705423832/Graceland%20Psychiatry%20web%20design/icon%20folder/optum-logo-vector/optum-logo-vector_rthdom.svg",
+    "https://res.cloudinary.com/demw7uh0v/image/upload/v1705423833/Graceland%20Psychiatry%20web%20design/icon%20folder/unitedhealthcare-2_ybw1fg.svg",
     "/assets/images/tricare.png",
-    "/assets/images/medicare.png",
+    "https://res.cloudinary.com/demw7uh0v/image/upload/v1705423832/Graceland%20Psychiatry%20web%20design/icon%20folder/Medicare__2_wip3wt.png",
 ]
 export const PaymentMethod = [
     "/assets/images/mastercard.png",

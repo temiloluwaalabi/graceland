@@ -12,7 +12,7 @@ const IconBox = ({ boxDesc, BoxTitle, icon, serviceLink }: ServicesProps) => {
             alt="Service Icon"
             width={36}
             height={36}
-            className="object-contain w-auto h-auto"
+            className="object-contain w-[38px] h-[38px]"
           />
         </div>
         <h5 className="h5-semibold text-black">{BoxTitle}</h5>

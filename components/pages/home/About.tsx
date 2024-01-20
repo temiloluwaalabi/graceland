@@ -16,7 +16,7 @@ const About = ({ nextSectionRef }: ScrollDownIconProps) => {
           <Image
             width={672}
             height={745}
-            src="/assets/images/union.png"
+            src="https://res.cloudinary.com/demw7uh0v/image/upload/v1705423830/Graceland%20Psychiatry%20web%20design/Landing%20page%20images/health_care_ctzd1t.jpg"
             className="object-contain"
             alt="image"
           />

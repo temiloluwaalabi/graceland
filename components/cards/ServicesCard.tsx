@@ -25,9 +25,9 @@ const ServicesCard = ({
         style={{
           background: `${backgd}`,
         }}
-        className={` rounded-[60px] p-[60px] flex flex-col items-center lg:flex-row w-full gap-y-[80px]`}
+        className={` rounded-[60px] p-[30px] lg:p-[60px] flex flex-col items-center lg:flex-row w-full gap-y-[20px]`}
       >
-        <div className="flex flex-1 flex-col gap-[20px] pr-20">
+        <div className="flex w-full lg:w-[50%] flex-col gap-[20px] pr-10 lg:pr-20">
           <h3 className="h3-bold text-white">{title}</h3>
           <p className="body-medium text-white mb-[10px]">{desc}</p>
           <CustomButton
@@ -37,7 +37,7 @@ const ServicesCard = ({
             btnClass={otherClasses}
           />
         </div>
-        <div className="relative w-full lg:w-[645px] h-[400px] lg:h-[655px]">
+        <div className="relative w-full lg:w-[50%] h-[280px] sm:h-[400px] lg:h-[555px]">
           <Image
             src={image}
             alt={`${title} image`}

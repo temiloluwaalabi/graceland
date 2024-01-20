@@ -46,7 +46,7 @@ const PsychiatricComp = () => {
           btnClass=" bg-primary-500 text-white"
         />
       </div>
-      <div className="bg-[url('/assets/images/psybg.png')] w-full h-[450px] lg:h-auto lg:w-6/12 bg-center bg-no-repeat bg-cover"></div>
+      <div className="bg-[url('https://res.cloudinary.com/demw7uh0v/image/upload/v1705423830/Graceland%20Psychiatry%20web%20design/Landing%20page%20images/payment_gjy6sf.jpg')] w-full h-[450px] lg:h-auto lg:w-6/12 bg-center bg-no-repeat bg-cover"></div>
     </section>
   );
 };

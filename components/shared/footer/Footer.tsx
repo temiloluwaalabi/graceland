@@ -16,7 +16,7 @@ const Footer = () => {
             height={73}
             alt="logo"
             className="object-cover w-auto h-auto"
-            src={`/assets/images/logo-trans.png`}
+            src={`https://res.cloudinary.com/demw7uh0v/image/upload/v1705423835/Graceland%20Psychiatry%20web%20design/icon%20folder/Graceland_psychiatry_logo_apzdpx.png`}
           />
         </Link>
         <div className="flex flex-col gap-5 px-2 col-span-6 md:col-span-4 lg:col-span-6 ">
