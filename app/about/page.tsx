@@ -6,7 +6,7 @@ import Image from "next/image";
 const AboutPage = () => {
   return (
     <>
-      <Navbar />
+      <Navbar transparent={false} />
       <Container extraClass="flex flex-col mmd:flex-row items-center justify-between gap-8">
         <div className="flex-1">
           <TextBox

@@ -16,7 +16,7 @@ interface MobileNavProps {
 interface ContentProps extends MobileNavProps {
   otherClasses?: string;
 }
-const NavContent = ({ transparent }: ContentProps) => {
+const NavContent = () => {
   const pathname = usePathname();
   return (
     <section className="flex flex-col gap-[30px] mt-[30px]">
@@ -28,15 +28,7 @@ const NavContent = ({ transparent }: ContentProps) => {
           <SheetClose asChild key={item.route}>
             <Link
               href={item.route}
-              className={`${
-                transparent
-                  ? isActive
-                    ? "text-primary-500"
-                    : "text-white"
-                  : isActive
-                  ? "text-primary-500"
-                  : "text-black"
-              }`}
+              className={`${isActive ? "text-primary-500" : "text-black"}`}
             >
               <p className={`${isActive ? "base-bold" : "base-medium"}`}>
                 {item.label}
@@ -50,9 +42,6 @@ const NavContent = ({ transparent }: ContentProps) => {
 };
 
 const MobileNav = ({ transparent }: MobileNavProps) => {
-  const logoPath = transparent
-    ? "https://res.cloudinary.com/demw7uh0v/image/upload/v1705423835/Graceland%20Psychiatry%20web%20design/icon%20folder/Graceland_psychiatry_logo_apzdpx.png"
-    : "https://res.cloudinary.com/demw7uh0v/image/upload/v1705761541/Graceland%20Psychiatry%20web%20design/logo_2_fnigng.png";
   const icon = !transparent ? "hamburger.png" : "hamburger.svg";
   return (
     <Sheet>
@@ -74,11 +63,11 @@ const MobileNav = ({ transparent }: MobileNavProps) => {
           height={45}
           alt="logo"
           className="object-contain"
-          src={logoPath}
+          src="https://res.cloudinary.com/demw7uh0v/image/upload/v1705761541/Graceland%20Psychiatry%20web%20design/logo_2_fnigng.png"
         />
         <div>
           <SheetClose asChild>
-            <NavContent transparent={transparent} />
+            <NavContent />
           </SheetClose>
         </div>
       </SheetContent>
