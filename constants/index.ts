@@ -28,25 +28,25 @@ export const servicesContent: ServicesProps[] = [
         icon:"https://res.cloudinary.com/demw7uh0v/image/upload/v1705761647/Graceland%20Psychiatry%20web%20design/psychiatry_zccyhm.png",
         BoxTitle: "Psychiatric Evaluation and Testing",
         boxDesc: "We specialize in conducting thorough psychiatric evaluation for children and adults",
-        serviceLink: "/services/psychiatric"
+        serviceLink: "/services/psychiatric-evaluation-and-testing"
     },
     {
         icon:"https://res.cloudinary.com/demw7uh0v/image/upload/v1705761644/Graceland%20Psychiatry%20web%20design/neuro_hlogzx.png",
         BoxTitle: "Neuropsychological Testing For ADHD",
         boxDesc: "We offer ADHD testing service through complete psychiatric evaluation and neuropsychological testing and T.O.V.A",
-        serviceLink: "/services/neuro"
+        serviceLink: "/services/neuropsychological-testing-for-adhd"
     },
     {
         icon:"https://res.cloudinary.com/demw7uh0v/image/upload/v1705761642/Graceland%20Psychiatry%20web%20design/meditation_vxjwcl.png",
         BoxTitle: "Medication Management",
         boxDesc: "We provide medication management for a wide range of psychiatric disorders",
-        serviceLink: "/services/meditation"
+        serviceLink: "/services/meditation-management"
     },
     {
         icon:"https://res.cloudinary.com/demw7uh0v/image/upload/v1705761642/Graceland%20Psychiatry%20web%20design/vitamins_fn8vky.png",
         BoxTitle: "Vitamins And Supplements",
         boxDesc: "We recommend vitamins and supplements that may be helpful as adjuncts in the treatment of certain mental health disorders",
-        serviceLink: "/services/vitamins"
+        serviceLink: "/services/vitamins-and-supplements"
     },
     {
         icon:"https://res.cloudinary.com/demw7uh0v/image/upload/v1705761651/Graceland%20Psychiatry%20web%20design/telehealth_qnddmd.png",
@@ -56,9 +56,9 @@ export const servicesContent: ServicesProps[] = [
     },
     {
         icon:"https://res.cloudinary.com/demw7uh0v/image/upload/v1705761653/Graceland%20Psychiatry%20web%20design/tmstherapy_axv2dc.png",
-        BoxTitle: "TMS Theraphy",
+        BoxTitle: "TMS Therapy",
         boxDesc: "TMS Therapy is a neuromodulation treatment cleared by the US Food and Drug Administration (FDA) for patients suffering from treatment-resistant depression",
-        serviceLink: "/services/telehealth"
+        serviceLink: "/services/tms-therapy"
     },
     {
         icon:"https://res.cloudinary.com/demw7uh0v/image/upload/v1705761648/Graceland%20Psychiatry%20web%20design/spravato_okyddp.png",
@@ -209,7 +209,7 @@ export const ServicesContent = [
         title: "Psychiatric Evaluation and Testing",
         desc: "We specialize in conducting thorough psychiatric evaluation for children and adults",
         otherClasses: "bg-primary-500 text-white",
-        serviceLink: "/services/psychiatric",
+        serviceLink: "/services/psychiatric-evaluation-and-testing",
         image: "https://res.cloudinary.com/demw7uh0v/image/upload/v1705763675/Graceland%20Psychiatry%20web%20design/5ab6f78a0c23f23ab0baa346428f2817_xaokvy.png"
     },
     {
@@ -217,7 +217,7 @@ export const ServicesContent = [
         title: "Neuropsychological Testing For ADHD",
         desc: "We offer ADHD testing service for children and adults through complete psychiatric evaluation and neuropsychological testing using T.O.V.A",
         otherClasses: "bg-white text-red-900",
-        serviceLink: "/services/neuropsychological",
+        serviceLink: "/services/neuropsychological-testing-for-adhd",
         image: "https://res.cloudinary.com/demw7uh0v/image/upload/v1705763685/Graceland%20Psychiatry%20web%20design/41e74750bdd133a09b1283fd84514493_khvs30.png"
     },
     {
@@ -225,7 +225,7 @@ export const ServicesContent = [
         title: "Medication Management",
         desc: "We provide medication management for a wide range of psychiatric disorders",
         otherClasses: "bg-white text-[#001F4D]",
-        serviceLink: "/services/medication",
+        serviceLink: "/services/medication-management",
         image: "https://res.cloudinary.com/demw7uh0v/image/upload/v1705762899/Graceland%20Psychiatry%20web%20design/cf127f4bf2a83ff60de69330b6576ba8_j0rtdc.png"
     },
     {
@@ -233,7 +233,7 @@ export const ServicesContent = [
         title: "Vitamins and Supplements",
         desc: "We recommend vitamins and supplements that may be helpful as adjuncts in the treatment of certain mental health disorders",
         otherClasses: "bg-white text-[#FFC400]",
-        serviceLink: "/services/vitamins",
+        serviceLink: "/services/vitamins-and-supplements",
         image: "https://res.cloudinary.com/demw7uh0v/image/upload/v1705761539/Graceland%20Psychiatry%20web%20design/fdaf735a2ad7e993bfc65c58d5ee591d_cpqmro.png"
     },
     {
@@ -249,7 +249,7 @@ export const ServicesContent = [
         title: "TMS Therapy",
         desc: "TMS Therapy is a neuromodulation treatment cleared by the US Food and Drug Administration (FDA) for patients suffering from treatment-resistant depression",
         otherClasses: "bg-white text-[#FF4500]",
-        serviceLink: "/services/tmstherapy",
+        serviceLink: "/services/tms-therapy",
         image: "https://res.cloudinary.com/demw7uh0v/image/upload/v1705423830/Graceland%20Psychiatry%20web%20design/Landing%20page%20images/tms_atw0vk.jpg"
     },
     {
@@ -257,7 +257,7 @@ export const ServicesContent = [
         title: "Spravato Nasal Spray",
         desc: "Intranasal Esketamine for rapid resolution of treatment-resistant depression and suicidal thoughts",
         otherClasses: "bg-white text-[#0C6]",
-        serviceLink: "/services/spravato",
+        serviceLink: "/services/spravato-nasal-spray",
         image: "https://res.cloudinary.com/demw7uh0v/image/upload/v1705763688/Graceland%20Psychiatry%20web%20design/316ef21a010a5c4d0bf0ddb9102e8997_vlqroc.png"
     },
 ]

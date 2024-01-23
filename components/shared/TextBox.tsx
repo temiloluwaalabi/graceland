@@ -3,7 +3,7 @@ import Link from "next/link";
 interface TextBoxProps {
   textTitle: string;
   textDesc: string;
-  btnTitle: string;
+  btnTitle?: string;
   titleClass?: string;
   btnLink: string;
   secondDesc?: string;
@@ -26,11 +26,13 @@ const TextBox = ({
         <br />
         <p className="body-normal">{secondDesc}</p>
       </div>
-      <Link href={btnLink}>
-        <button className="body-medium flex items-center justify-center gap-[18px] px-[36px] py-[15px] md:py-[20px] rounded-[200px] bg-primary-500 text-white">
-          {btnTitle}
-        </button>
-      </Link>
+      {btnTitle && (
+        <Link href={btnLink}>
+          <button className="body-medium flex items-center justify-center gap-[18px] px-[36px] py-[15px] md:py-[20px] rounded-[200px] bg-primary-500 text-white">
+            {btnTitle}
+          </button>
+        </Link>
+      )}
     </div>
   );
 };

@@ -5,7 +5,7 @@ interface ContainerProps {
 const Container = ({ children, extraClass }: ContainerProps) => {
   return (
     <section
-      className={`${extraClass} px-[24px] py-[29px] sm:px-[77px] sm:py-[30px]`}
+      className={`${extraClass} px-[24px] py-[20px] sm:px-[77px] sm:py-[30px]`}
     >
       {children}
     </section>

@@ -50,7 +50,7 @@
     @apply text-[18px] font-bold leading-normal;
   }
   .padding {
-    @apply px-[24px] py-[30px] sm:px-[64px] sm:py-[80px];
+    @apply px-[24px] py-[10px] sm:px-[64px] sm:py-[80px];
   }
   .backdrop-blur {
     backdrop-filter: blur(5px);

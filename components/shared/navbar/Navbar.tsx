@@ -27,7 +27,7 @@ const NavContent = ({ transparent, otherClasses }: ContentProps) => {
           <Link
             key={item.route}
             href={item.route}
-            className={`${
+            className={`hover:text-primary-500  ${
               transparent
                 ? isActive
                   ? "text-primary-500"
@@ -37,7 +37,11 @@ const NavContent = ({ transparent, otherClasses }: ContentProps) => {
                 : "text-black"
             }`}
           >
-            <p className={`${isActive ? "base-bold" : "base-medium"}`}>
+            <p
+              className={`${
+                isActive ? "base-bold" : "base-medium"
+              } hover:base-bold`}
+            >
               {item.label}
             </p>
           </Link>
