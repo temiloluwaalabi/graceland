@@ -21,6 +21,7 @@ import { cn } from "@/lib/utils";
 import { CalendarIcon } from "lucide-react";
 import { Calendar } from "../ui/calendar";
 import { Textarea } from "../ui/textarea";
+import { Contact } from "@/actions/contact";
 
 const ContactForm = () => {
   const [isPending, startTransition] = useTransition();
@@ -43,7 +44,13 @@ const ContactForm = () => {
   const onSubmit = (values: z.infer<typeof ContactFormSchema>) => {
     setError("");
     setSuccess("");
-    console.log(values);
+    startTransition(() => {
+      Contact(values).then((data) => {
+        setError(data.error);
+        setSuccess(data.success);
+        console.log(data);
+      });
+    });
   };
   return (
     <Form {...form}>
@@ -206,7 +213,7 @@ const ContactForm = () => {
         />
         <FormField
           control={form.control}
-          name="subject"
+          name="comments"
           render={({ field }) => (
             <FormItem className="flex w-full flex-col gap-[20px]">
               <FormLabel className="h6-semibold">
