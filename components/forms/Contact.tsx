@@ -232,6 +232,12 @@ const ContactForm = () => {
             </FormItem>
           )}
         />
+        <Button
+          type="submit"
+          className="bg-primary-500 w-fit text-white btn-medium flex items-center justify-center gap-[18px] px-[16.357px] mmd:px-[36px] py-[9.087px] mmd:py-[20px] rounded-[200px]"
+        >
+          Send Message
+        </Button>
       </form>
     </Form>
   );
