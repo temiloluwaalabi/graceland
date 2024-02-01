@@ -4,6 +4,7 @@ import "./globals.css";
 import Newsletter from "@/components/shared/Newsletter";
 import Footer from "@/components/shared/footer/Footer";
 import BackToTop from "@/components/shared/BackToTop";
+import { Toaster } from "@/components/ui/toaster";
 
 const archivo = Archivo({
   subsets: ["latin"],
@@ -29,6 +30,7 @@ export default function RootLayout({
     <html lang="en">
       {/* <body className={inter.className}>{children}</body> */}
       <body className={`${archivo.variable}`}>
+        <Toaster />
         {children}
         <Newsletter />
         <BackToTop />

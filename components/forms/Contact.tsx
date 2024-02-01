@@ -22,11 +22,15 @@ import { CalendarIcon } from "lucide-react";
 import { Calendar } from "../ui/calendar";
 import { Textarea } from "../ui/textarea";
 import { Contact } from "@/actions/contact";
+import { useToast } from "../ui/use-toast";
 
 const ContactForm = () => {
   const [isPending, startTransition] = useTransition();
+  const [loadind, setLoadind] = useState<boolean>(false);
   const [error, setError] = useState<string | undefined>("");
   const [success, setSuccess] = useState<string | undefined>("");
+
+  const { toast } = useToast();
   // Define your form
   const form = useForm<z.infer<typeof ContactFormSchema>>({
     resolver: zodResolver(ContactFormSchema),
@@ -42,14 +46,31 @@ const ContactForm = () => {
 
   // Define a submit handler
   const onSubmit = (values: z.infer<typeof ContactFormSchema>) => {
+    setLoadind(true);
     setError("");
     setSuccess("");
     startTransition(() => {
       Contact(values).then((data) => {
         setError(data.error);
         setSuccess(data.success);
+        if (data?.error) {
+          toast({
+            title: "Email not sent!",
+            description: "There is a problem with your request",
+            variant: "destructive",
+          });
+        }
+        if (data?.success) {
+          toast({
+            title: "Email sent!",
+            description: "successful",
+            variant: "success",
+          });
+        }
         console.log(data);
       });
+      setLoadind(false);
+      form.reset();
     });
   };
   return (
@@ -241,6 +262,7 @@ const ContactForm = () => {
         />
         <Button
           type="submit"
+          disabled={loadind}
           className="bg-primary-500 w-fit text-white btn-medium flex items-center justify-center gap-[18px] px-[16.357px] mmd:px-[36px] py-[9.087px] mmd:py-[20px] rounded-[200px]"
         >
           Send Message
