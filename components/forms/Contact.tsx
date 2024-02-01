@@ -111,7 +111,7 @@ const ContactForm = () => {
             render={({ field }) => (
               <FormItem className="flex w-full flex-col gap-[20px]">
                 <FormLabel className="h6-semibold">
-                  Date of Birth <span className="text-primary-500">*</span>
+                  Meeting Date <span className="text-primary-500">*</span>
                 </FormLabel>
                 <FormControl className="mt-3.5">
                   <Popover>
