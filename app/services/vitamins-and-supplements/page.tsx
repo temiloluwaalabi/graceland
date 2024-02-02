@@ -25,8 +25,8 @@ const PsychiatricTesting = () => {
         title="Vitamins and Supplements"
         backgroundImage="https://res.cloudinary.com/demw7uh0v/image/upload/v1705763675/Graceland%20Psychiatry%20web%20design/5ab6f78a0c23f23ab0baa346428f2817_xaokvy.png"
       />
-      <Container extraClass="flex flex-col lg:flex-row gap-[36px] items-center justify-center mt-[30px] lg:mt-[80px]">
-        <div className="flex flex-col gap-5 w-full">
+      <Container extraClass="flex flex-col lg:flex-row gap-[40px] items-center justify-center mt-[30px] lg:mt-[80px]">
+        <div className="flex flex-col gap-5 w-full md:pr-10">
           <h3 className="h3-bold">Vitamins and Supplements</h3>
           <p className="body-normal">
             Vitamins and nutritional supplements include a very wide range of
@@ -41,26 +41,19 @@ const PsychiatricTesting = () => {
           />
         </div>
         <div
-          className="w-full flex relative
+          className="w-full flex justify-center mt-[30px]
         "
         >
           <Image
-            src="https://res.cloudinary.com/demw7uh0v/image/upload/v1706022182/9dc24467105bfb1d65a85c1c275db18f_1_usbgqu.png"
+            src="https://res.cloudinary.com/demw7uh0v/image/upload/v1706873544/vitamin-one_yryrfw.png"
             alt="Psychiatric Image One"
             height={440}
             width={393}
-            className="w-full md:w-[393px] h-[350px] md:h-[440px] object-cover rounded-[58px] z-10"
-          />
-          <Image
-            src="https://res.cloudinary.com/demw7uh0v/image/upload/v1706022186/33815933870c4a5f1aaf6a2a3b084785_1_gxgthm.png"
-            alt="Psychiatric Image One"
-            height={440}
-            width={393}
-            className="hidden md:flex w-[360px] md:w-[393px] h-[440px] object-cover rounded-[58px] absolute bottom-0 left-0 rotate-[8deg] translate-x-[0%] md:translate-x-[40%]"
+            className="w-full h-full object-cover rounded-[58px]"
           />
         </div>
       </Container>
-      <Container extraClass="flex flex-col-reverse lg:flex-row-reverse gap-[36px] items-center justify-center mt-[50px] lg:mt-[80px]">
+      <Container extraClass="flex flex-col lg:flex-row-reverse gap-[36px] items-center justify-center mt-[50px] lg:mt-[80px]">
         <div className="flex flex-col gap-5 w-full pl-[40px]">
           {evaluationContent.map((content) => (
             <div key={content.title}>
@@ -74,23 +67,18 @@ const PsychiatricTesting = () => {
           ))}
         </div>
         <div
-          className="w-full flex relative
+          className="w-full flex justify-start mt-[30px]
         "
         >
-          <Image
-            src="https://res.cloudinary.com/demw7uh0v/image/upload/v1706022182/9dc24467105bfb1d65a85c1c275db18f_1_usbgqu.png"
-            alt="Psychiatric Image One"
-            height={440}
-            width={393}
-            className="w-[360px] md:w-[393px] h-[350px] md:h-[440px] object-cover rounded-[58px]"
-          />
-          <Image
-            src="https://res.cloudinary.com/demw7uh0v/image/upload/v1706022186/33815933870c4a5f1aaf6a2a3b084785_1_gxgthm.png"
-            alt="Psychiatric Image One"
-            height={440}
-            width={393}
-            className="hidden md:flex w-[360px] md:w-[393px] h-[440px] object-cover rounded-[58px] absolute bottom-0 left-0 rotate-[8deg] translate-x-[0%] md:translate-x-[40%]"
-          />
+          <div className="relative w-full flex items-center">
+            <Image
+              src="https://res.cloudinary.com/demw7uh0v/image/upload/v1706873544/vitamin-two_pdktb9.png"
+              alt="Psychiatric Image One"
+              height={440}
+              width={393}
+              className="w-full h-full object-cover rounded-[58px]"
+            />
+          </div>
         </div>
       </Container>
       <Container extraClass="flex flex-col lg:flex-row gap-[36px] items-center justify-center mt-[30px] lg:mt-[80px]">
@@ -105,26 +93,21 @@ const PsychiatricTesting = () => {
           />
         </div>
         <div
-          className="w-full flex relative
+          className="w-full flex justify-center mt-[30px]
         "
         >
-          <Image
-            src="https://res.cloudinary.com/demw7uh0v/image/upload/v1706022182/9dc24467105bfb1d65a85c1c275db18f_1_usbgqu.png"
-            alt="Psychiatric Image One"
-            height={440}
-            width={393}
-            className="w-full md:w-[393px] h-[350px] md:h-[440px] object-cover rounded-[58px] z-10"
-          />
-          <Image
-            src="https://res.cloudinary.com/demw7uh0v/image/upload/v1706022186/33815933870c4a5f1aaf6a2a3b084785_1_gxgthm.png"
-            alt="Psychiatric Image One"
-            height={440}
-            width={393}
-            className="hidden md:flex w-[360px] md:w-[393px] h-[440px] object-cover rounded-[58px] absolute bottom-0 left-0 rotate-[8deg] translate-x-[0%] md:translate-x-[40%]"
-          />
+          <div className="relative w-full flex md:justify-center items-center">
+            <Image
+              src="https://res.cloudinary.com/demw7uh0v/image/upload/v1706873542/vitamin-three_zjuw0z.png"
+              alt="Psychiatric Image One"
+              height={440}
+              width={393}
+              className="w-full h-full object-cover rounded-[58px]"
+            />
+          </div>
         </div>
       </Container>
-      <Container extraClass="flex flex-col-reverse lg:flex-row-reverse gap-[36px] items-center justify-center mt-[50px] lg:mt-[80px]">
+      <Container extraClass="flex flex-col lg:flex-row-reverse gap-[36px] items-center justify-center mt-[50px] lg:mt-[80px]">
         <div className="flex flex-col gap-5 w-full pl-[40px]">
           <BoxIcon
             icon="https://res.cloudinary.com/demw7uh0v/image/upload/v1705761658/Graceland%20Psychiatry%20web%20design/verified_1_of7boi.png"
@@ -136,23 +119,18 @@ const PsychiatricTesting = () => {
           />
         </div>
         <div
-          className="w-full flex relative
+          className="w-full flex justify-center mt-[30px]
         "
         >
-          <Image
-            src="https://res.cloudinary.com/demw7uh0v/image/upload/v1706022182/9dc24467105bfb1d65a85c1c275db18f_1_usbgqu.png"
-            alt="Psychiatric Image One"
-            height={440}
-            width={393}
-            className="w-[360px] md:w-[393px] h-[350px] md:h-[440px] object-cover rounded-[58px]"
-          />
-          <Image
-            src="https://res.cloudinary.com/demw7uh0v/image/upload/v1706022186/33815933870c4a5f1aaf6a2a3b084785_1_gxgthm.png"
-            alt="Psychiatric Image One"
-            height={440}
-            width={393}
-            className="hidden md:flex w-[360px] md:w-[393px] h-[440px] object-cover rounded-[58px] absolute bottom-0 left-0 rotate-[8deg] translate-x-[0%] md:translate-x-[40%]"
-          />
+          <div className="relative w-full flex md:justify-center items-center">
+            <Image
+              src="https://res.cloudinary.com/demw7uh0v/image/upload/v1706873543/vitamin-four_kets3i.png"
+              alt="Psychiatric Image One"
+              height={440}
+              width={393}
+              className="w-full h-full object-cover rounded-[58px]"
+            />
+          </div>
         </div>
       </Container>
       <Container extraClass="flex flex-col lg:flex-row gap-[36px] items-center justify-center mt-[30px] lg:mt-[80px]">
@@ -166,26 +144,21 @@ const PsychiatricTesting = () => {
           />
         </div>
         <div
-          className="w-full flex relative
+          className="w-full flex justify-center mt-[30px]
         "
         >
-          <Image
-            src="https://res.cloudinary.com/demw7uh0v/image/upload/v1706022182/9dc24467105bfb1d65a85c1c275db18f_1_usbgqu.png"
-            alt="Psychiatric Image One"
-            height={440}
-            width={393}
-            className="w-full md:w-[393px] h-[350px] md:h-[440px] object-cover rounded-[58px] z-10"
-          />
-          <Image
-            src="https://res.cloudinary.com/demw7uh0v/image/upload/v1706022186/33815933870c4a5f1aaf6a2a3b084785_1_gxgthm.png"
-            alt="Psychiatric Image One"
-            height={440}
-            width={393}
-            className="hidden md:flex w-[360px] md:w-[393px] h-[440px] object-cover rounded-[58px] absolute bottom-0 left-0 rotate-[8deg] translate-x-[0%] md:translate-x-[40%]"
-          />
+          <div className="relative w-full flex md:justify-center items-center">
+            <Image
+              src="https://res.cloudinary.com/demw7uh0v/image/upload/v1706873543/vitamin-five_mvs5fa.png"
+              alt="Psychiatric Image One"
+              height={440}
+              width={393}
+              className="w-full h-full object-cover rounded-[58px]"
+            />
+          </div>
         </div>
       </Container>
-      <Container extraClass="flex flex-col-reverse lg:flex-row gap-x-[52px] gap-y-[30px] items-center justify-center">
+      <Container extraClass="flex flex-col-reverse lg:flex-row gap-x-[52px] gap-y-[30px] items-center justify-center mt-[30px] lg:mt-[80px]">
         <div className="w-full">
           <Image
             src="https://res.cloudinary.com/demw7uh0v/image/upload/v1705763675/Graceland%20Psychiatry%20web%20design/5ab6f78a0c23f23ab0baa346428f2817_xaokvy.png"

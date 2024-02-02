@@ -7,7 +7,7 @@ const AboutPage = () => {
   return (
     <>
       <Navbar transparent={false} />
-      <Container extraClass="flex flex-col mmd:flex-row items-center justify-between gap-8">
+      <Container extraClass="flex flex-col-reverse mmd:flex-row items-center justify-between gap-8">
         <div className="flex-1">
           <TextBox
             textTitle="GraceLand
@@ -26,12 +26,12 @@ const AboutPage = () => {
             btnLink="/appointment"
           />
         </div>
-        <div className="relative w-full md:w-[610px] h-[400px] md:h-[655px] ">
+        <div className="relative w-full md:w-[610px] h-[400px] md:h-[655px] flex items-end justify-end ">
           <Image
             fill
             src="https://res.cloudinary.com/demw7uh0v/image/upload/v1705424856/Graceland%20Psychiatry%20web%20design/Dr_Femi_picture_jnjczc.jpg"
             alt="About Image"
-            className="object-cover w-auto h-auto rounded-[54px]"
+            className="object-cover object-top w-auto h-auto rounded-[36px] md:rounded-[54px]"
           />
         </div>
       </Container>
