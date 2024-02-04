@@ -1,10 +1,11 @@
+"use client";
+import { motion } from "framer-motion";
 import { FooterLinks } from "@/constants";
-import Logo from "../navbar/Logo";
 import FooterWidget from "./FooterWidget";
 import Link from "next/link";
 import Image from "next/image";
-import { FacebookIcon, YoutubeIcon } from "lucide-react";
 import { Separator } from "@/components/ui/separator";
+import { delayedFadeInUp, fadeInUp } from "@/lib/animations/variants";
 
 const Footer = () => {
   return (
@@ -19,7 +20,14 @@ const Footer = () => {
             src={`https://res.cloudinary.com/demw7uh0v/image/upload/v1705423835/Graceland%20Psychiatry%20web%20design/icon%20folder/Graceland_psychiatry_logo_apzdpx.png`}
           />
         </Link>
-        <div className="flex flex-col gap-5 px-2 col-span-6 md:col-span-4 lg:col-span-6 ">
+        <motion.div
+          variants={fadeInUp}
+          initial="hidden"
+          whileInView="visible"
+          viewport={{ once: true }}
+          transition={{ duration: 0.6 }}
+          className="flex flex-col gap-5 px-2 col-span-6 md:col-span-4 lg:col-span-6 "
+        >
           <h4 className="text-primary-500 h6-semibold">Contact</h4>
           <div className="flex flex-col gap-5">
             <p className="link-medium text-white ">
@@ -41,7 +49,7 @@ const Footer = () => {
               2411 NE Interstate 410 Loop, Suite 114 San Antonio, TX 78217, USA
             </p>
           </div>
-        </div>
+        </motion.div>
         {FooterLinks.map((footerLink, index) => (
           <div
             key={footerLink.title}
@@ -55,10 +63,23 @@ const Footer = () => {
       <div className="flex flex-col gap-[41px]">
         <Separator className="bg-white" />
         <div className="text-white flex flex-col md:flex-row gap-y-5 items-center justify-between">
-          <p className="link-medium">
+          <motion.p
+            variants={fadeInUp}
+            initial="hidden"
+            whileInView="visible"
+            viewport={{ once: true }}
+            transition={{ duration: 0.6 }}
+            className="link-medium"
+          >
             © 2023 GraceLand Psychiatry. All Rights Reserved.
-          </p>
-          <div className="flex gap-[34.5px]">
+          </motion.p>
+          <motion.div
+            variants={delayedFadeInUp}
+            initial="hidden"
+            whileInView="visible"
+            viewport={{ once: true }}
+            className="flex gap-[34.5px]"
+          >
             <Link href="https://www.facebook/graceland">
               <Image
                 src="https://res.cloudinary.com/demw7uh0v/image/upload/v1705762583/Graceland%20Psychiatry%20web%20design/facebook_ngzqpq.png"
@@ -86,7 +107,7 @@ const Footer = () => {
                 className="object-cover"
               />
             </Link>
-          </div>
+          </motion.div>
         </div>
       </div>
     </section>

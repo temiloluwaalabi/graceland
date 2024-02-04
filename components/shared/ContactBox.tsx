@@ -1,4 +1,5 @@
-import { fadeIn } from "@/lib/animations/variants";
+"use client";
+import { delayedFadeInUp, fadeIn, fadeInUp } from "@/lib/animations/variants";
 import { motion } from "framer-motion";
 interface ContactBoxProps {
   title: string;
@@ -7,7 +8,7 @@ interface ContactBoxProps {
 const ContactBox = ({ title, content }: ContactBoxProps) => {
   return (
     <motion.div
-      variants={fadeIn}
+      variants={delayedFadeInUp}
       initial="hidden"
       whileInView="visible"
       viewport={{ once: true }}
