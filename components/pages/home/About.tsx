@@ -1,6 +1,9 @@
+"use client";
 import TextBox from "@/components/shared/TextBox";
 import Image from "next/image";
 import { useRef } from "react";
+import { motion } from "framer-motion";
+import { slideInLeft, slideInRight } from "@/lib/animations/variants";
 interface ScrollDownIconProps {
   nextSectionRef?: React.RefObject<HTMLDivElement>;
 }
@@ -12,7 +15,13 @@ const About = ({ nextSectionRef }: ScrollDownIconProps) => {
       ref={nextSectionRef}
     >
       <div className=" w-full">
-        <div className="">
+        <motion.div
+          variants={slideInLeft}
+          initial="hidden"
+          whileInView="visible"
+          viewport={{ once: true }}
+          className=""
+        >
           <Image
             width={672}
             height={745}
@@ -20,9 +29,14 @@ const About = ({ nextSectionRef }: ScrollDownIconProps) => {
             className="object-contain"
             alt="image"
           />
-        </div>
+        </motion.div>
       </div>
-      <div className="relative w-full">
+      <motion.div
+        variants={slideInRight}
+        initial="hidden"
+        whileInView="visible"
+        className="relative w-full"
+      >
         <TextBox
           textTitle="Experience Mental health care at its
               best."
@@ -44,7 +58,7 @@ const About = ({ nextSectionRef }: ScrollDownIconProps) => {
           className="object-contain absolute w-[578px] h-[578px] top-0 right-0 translate-x-[32%] xs:translate-x-[35%] md:translate-x-[48%] translate-y-[-10%] md:translate-y-[-10%] mmd:translate-y-[-1%] xl:translate-y-[-25%]"
           alt="Curved Bg"
         />
-      </div>
+      </motion.div>
     </section>
   );
 };

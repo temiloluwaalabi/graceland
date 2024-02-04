@@ -1,3 +1,6 @@
+"use client";
+import { delayedFadeInUp, fadeInUp } from "@/lib/animations/variants";
+import { motion } from "framer-motion";
 import Image from "next/image";
 
 interface BoxIconProps {
@@ -16,7 +19,14 @@ const BoxIcon = ({
 }: BoxIconProps) => {
   return (
     <div className="flex flex-col gap-[22.5px]">
-      <div className="flex items-center gap-[20px]">
+      <motion.div
+        variants={fadeInUp}
+        initial="hidden"
+        whileInView="visible"
+        viewport={{ once: true }}
+        transition={{ duration: 0.6 }}
+        className="flex items-center gap-[20px]"
+      >
         <Image
           src={icon}
           alt="BoxIcon Image"
@@ -27,11 +37,17 @@ const BoxIcon = ({
         <h5 className={`${serviceTitle ? "body-normal" : "h5-semibold"}`}>
           {title}
         </h5>
-      </div>
+      </motion.div>
       <div className="flex items-start">
-        <p className="body-normal">
+        <motion.p
+          variants={delayedFadeInUp}
+          initial="hidden"
+          whileInView="visible"
+          viewport={{ once: true }}
+          className="body-normal"
+        >
           {desc} <i>{payment}</i>
-        </p>
+        </motion.p>
       </div>
     </div>
   );

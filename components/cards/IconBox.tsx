@@ -1,11 +1,20 @@
+"use client";
+import { motion } from "framer-motion";
 import { ServicesProps } from "@/types";
 import Image from "next/image";
 import Link from "next/link";
+import { fadeIn } from "@/lib/animations/variants";
 
 const IconBox = ({ boxDesc, BoxTitle, icon, serviceLink }: ServicesProps) => {
   return (
     <div className="w-full mmd:w-[500px] h-[400px] px-[30px] md:px-[60px] py-5 shadow-custom bg-white rounded-[36px] flex items-center justify-center">
-      <div className="flex flex-col justify-center gap-[20px]">
+      <motion.div
+        variants={fadeIn}
+        initial="hidden"
+        whileInView="visible"
+        viewport={{ once: true }}
+        className="flex flex-col justify-center gap-[20px]"
+      >
         <div className="w-[66px] h-[66px] bg-[#DEF6FF] rounded-[14px] flex items-center justify-center">
           <Image
             src={icon}
@@ -23,7 +32,7 @@ const IconBox = ({ boxDesc, BoxTitle, icon, serviceLink }: ServicesProps) => {
         >
           Read More
         </Link>
-      </div>
+      </motion.div>
     </div>
   );
 };

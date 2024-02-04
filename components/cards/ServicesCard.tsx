@@ -1,7 +1,9 @@
+"use client";
+import { motion } from "framer-motion";
 import Image from "next/image";
-import TextBox from "../shared/TextBox";
 import CustomButton from "../shared/CustomButton";
 import { PhoneCallIcon } from "lucide-react";
+import { delayedFadeInUp, fadeIn, fadeInUp } from "@/lib/animations/variants";
 
 interface ServicesCardProps {
   backgd: string;
@@ -28,8 +30,26 @@ const ServicesCard = ({
         className={` rounded-[60px] p-[30px] lg:p-[60px] flex flex-col items-center lg:flex-row w-full gap-y-[20px]`}
       >
         <div className="flex w-full lg:w-[50%] flex-col gap-[20px] pr-10 lg:pr-20">
-          <h3 className="h3-bold text-white">{title}</h3>
-          <p className="body-medium text-white mb-[10px]">{desc}</p>
+          <motion.h3
+            variants={fadeInUp}
+            initial="hidden"
+            whileInView="visible"
+            viewport={{ once: true }}
+            transition={{ duration: 0.6 }}
+            className="h3-bold text-white"
+          >
+            {title}
+          </motion.h3>
+          <motion.p
+            variants={delayedFadeInUp}
+            initial="hidden"
+            whileInView="visible"
+            viewport={{ once: true }}
+            transition={{ duration: 0.6 }}
+            className="body-medium text-white mb-[10px]"
+          >
+            {desc}
+          </motion.p>
           <CustomButton
             title="Learn More"
             btnLink={serviceLink}
@@ -37,14 +57,20 @@ const ServicesCard = ({
             btnClass={otherClasses}
           />
         </div>
-        <div className="relative w-full lg:w-[50%] h-[280px] sm:h-[400px] lg:h-[555px]">
+        <motion.div
+          variants={fadeIn}
+          initial="hidden"
+          whileInView="visible"
+          viewport={{ once: true }}
+          className="relative w-full lg:w-[50%] h-[280px] sm:h-[400px] lg:h-[555px]"
+        >
           <Image
             src={image}
             alt={`${title} image`}
             fill
             className="rounded-[20px] w-full h-full object-cover"
           />
-        </div>
+        </motion.div>
       </div>
     </section>
   );

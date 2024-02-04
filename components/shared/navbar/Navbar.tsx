@@ -7,15 +7,17 @@ import Link from "next/link";
 import { cn } from "@/lib/utils";
 import MobileNav from "./MobileNav";
 import { Button } from "@/components/ui/button";
+import { useEffect, useState } from "react";
 interface NavbarProps {
   transparent?: boolean;
 }
 
 interface ContentProps extends NavbarProps {
   otherClasses?: string;
+  sticky?: boolean;
 }
 
-const NavContent = ({ transparent, otherClasses }: ContentProps) => {
+const NavContent = ({ transparent, otherClasses, sticky }: ContentProps) => {
   const pathname = usePathname();
   return (
     <section className={cn("", otherClasses)}>
@@ -40,7 +42,7 @@ const NavContent = ({ transparent, otherClasses }: ContentProps) => {
             <p
               className={`${
                 isActive ? "base-bold" : "base-medium"
-              } hover:base-bold`}
+              } hover:base-bold `}
             >
               {item.label}
             </p>
@@ -52,18 +54,39 @@ const NavContent = ({ transparent, otherClasses }: ContentProps) => {
 };
 
 const Navbar = ({ transparent }: NavbarProps) => {
-  const pathname = usePathname();
+  const [sticky, setSticky] = useState<boolean>(false);
+
+  useEffect(() => {
+    const handleScroll = () => {
+      const srollY = window.scrollY;
+      const triggerHeight = 200;
+
+      setSticky(srollY > triggerHeight);
+    };
+
+    window.addEventListener("scroll", handleScroll);
+
+    return () => {
+      window.removeEventListener("scroll", handleScroll);
+    };
+  }, []);
   return (
     <nav
       className={`backdrop-blur flex justify-between items-center px-[20px] py-[29px] mmd:px-[77px] mmd:py-[30px] z-50 ${
+        sticky ? "fixed top-0 z-[1000] w-full bg-[#0000000D] h-[80px]" : ""
+      }  ${
         !transparent
           ? "bg-[rgba(0,0,0,0.05)]"
-          : "bg-transparent w-full absolute top-0 left-0 z-10"
+          : "bg-transparent w-full fixed top-0 left-0 z-10"
       }`}
     >
-      <Logo transparent={transparent} />
+      <Logo transparent={transparent} sticky={sticky} />
       <div className="hidden mmd:flex ">
-        <NavContent transparent={transparent} otherClasses="flex gap-[60px]" />
+        <NavContent
+          transparent={transparent}
+          otherClasses={`flex gap-[60px]`}
+          sticky={sticky}
+        />
       </div>
       <div className="flex items-center justify-center">
         <Button

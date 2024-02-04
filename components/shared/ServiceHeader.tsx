@@ -1,5 +1,7 @@
+"use client";
+import { fadeInUp } from "@/lib/animations/variants";
 import Container from "./Container";
-
+import { motion } from "framer-motion";
 interface ServiceHeaderProps {
   title: string;
   backgroundImage: string;
@@ -20,7 +22,16 @@ const ServiceHeader = ({ title, backgroundImage }: ServiceHeaderProps) => {
         style={divStyle}
       >
         <div className="w-full h-full absolute top-0 left-0 bg-gradient-to-r from-[rgba(0,0,0,0.60)] rounded-[56px] to-[rgba(0,0,0,0.41)]" />
-        <h1 className="h1-bold text-center text-white z-10">{title}</h1>
+        <motion.h1
+          variants={fadeInUp}
+          initial="hidden"
+          whileInView="visible"
+          viewport={{ once: true }}
+          transition={{ duration: 0.6 }}
+          className="h1-bold text-center text-white z-10"
+        >
+          {title}
+        </motion.h1>
       </div>
     </Container>
   );

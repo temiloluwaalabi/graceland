@@ -1,9 +1,11 @@
+"use client";
 import CustomButton from "@/components/shared/CustomButton";
 import Heading from "@/components/shared/Heading";
 import useSmoothScroll from "@/hooks/useSmoothScroll";
 import { ChevronDown, PhoneCallIcon } from "lucide-react";
 import Image from "next/image";
-
+import { motion } from "framer-motion";
+import { fadeInUp, stagger, staggerChildren } from "@/lib/animations/variants";
 interface ScrollDownIconProps {
   nextSectionRef: React.RefObject<HTMLDivElement>;
 }
@@ -33,21 +35,33 @@ const Hero = ({ nextSectionRef }: ScrollDownIconProps) => {
           description="Experience Mental Health Care at its Best.
             "
         />
-        <div className="flex flex-row items-center justify-center gap-x-[18.174px] mmd:gap-x-10 gap-y-4 mt-1">
-          <CustomButton
-            title="Book an Appointment"
-            btnLink="appointment"
-            btnClass="bg-primary-500 text-white"
-            icon={PhoneCallIcon}
-          />
-          <CustomButton
-            title="Contact Us"
-            btnLink="contact"
-            btnClass="bg-transparent border border-white  text-white"
-            icon={PhoneCallIcon}
-            showIcon
-          />
-        </div>
+        <motion.div
+          variants={stagger}
+          initial="hidden"
+          animate="visible"
+          className="flex flex-row items-center justify-center gap-x-[18.174px] mmd:gap-x-10 gap-y-4 mt-1"
+        >
+          <motion.div
+            variants={fadeInUp}
+            transition={{ duration: 0.6, delay: 0.9 }}
+          >
+            <CustomButton
+              title="Book an Appointment"
+              btnLink="appointment"
+              btnClass="bg-primary-500 text-white"
+              icon={PhoneCallIcon}
+            />
+          </motion.div>
+          <motion.div variants={fadeInUp} transition={{ duration: 0.6 }}>
+            <CustomButton
+              title="Contact Us"
+              btnLink="contact"
+              btnClass="bg-transparent border border-white  text-white"
+              icon={PhoneCallIcon}
+              showIcon
+            />
+          </motion.div>
+        </motion.div>
       </div>
       <div
         className="w-[98px] h-[98px] flex items-center justify-center cursor-pointer z-50 mt-5 mb-14"

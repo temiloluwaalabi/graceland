@@ -1,8 +1,10 @@
+"use client";
 import { PhoneCallIcon } from "lucide-react";
 import CustomButton from "./CustomButton";
 import TitleBox from "./TitleBox";
 import Image from "next/image";
-
+import { motion } from "framer-motion";
+import { fadeInUp } from "@/lib/animations/variants";
 const Newsletter = () => {
   return (
     <section className="padding">
@@ -15,12 +17,19 @@ const Newsletter = () => {
           titleClass="h2-semibold text-center"
           alignment="flex flex-col items-center justify-center gap-[20px]"
         />
-        <CustomButton
-          icon={PhoneCallIcon}
-          title="Book an Appointment"
-          btnLink="appointment"
-          btnClass=" bg-primary-500 text-white"
-        />
+        <motion.div
+          variants={fadeInUp}
+          initial="hidden"
+          whileInView="visible"
+          transition={{ duration: 0.6, delay: 0.9 }}
+        >
+          <CustomButton
+            icon={PhoneCallIcon}
+            title="Book an Appointment"
+            btnLink="appointment"
+            btnClass=" bg-primary-500 text-white"
+          />
+        </motion.div>
         <Image
           src="https://res.cloudinary.com/demw7uh0v/image/upload/v1705761535/Graceland%20Psychiatry%20web%20design/Ellipse_33_2_h4pzbx.png"
           width={340}

@@ -1,5 +1,6 @@
-import Image from "next/image";
-
+"use client";
+import { delayedFadeInUp, fadeInUp } from "@/lib/animations/variants";
+import { motion } from "framer-motion";
 interface TeamCardProps {
   name: string;
   position: string;
@@ -21,13 +22,28 @@ const TeamCard = ({ image, name, position, occu }: TeamCardProps) => {
     >
       <div className="w-full h-full absolute top-0 left-0 bg-gradient-to-b from-transparent via-transparent to-black bg-opacity-0 rounded-[57.279px]" />
       <div className=" flex flex-col gap-[10px] z-10 w-full">
-        <h3 className="h4-semibold">{name}</h3>
+        <motion.h3
+          variants={fadeInUp}
+          initial="hidden"
+          whileInView="visible"
+          viewport={{ once: true }}
+          transition={{ duration: 0.6 }}
+          className="h4-semibold"
+        >
+          {name}
+        </motion.h3>
         <>
-          <h6 className="base-medium max-w-[329px]">
+          <motion.h6
+            variants={delayedFadeInUp}
+            initial="hidden"
+            whileInView="visible"
+            viewport={{ once: true }}
+            className="base-medium max-w-[329px]"
+          >
             <span>{position}</span>
             <br />
             <span>{occu}</span>
-          </h6>
+          </motion.h6>
         </>
       </div>
     </div>

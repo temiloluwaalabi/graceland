@@ -9,7 +9,8 @@ import PartnerImage from "@/components/shared/PartnerImage";
 import Navbar from "@/components/shared/navbar/Navbar";
 import { Partners, PaymentMethod } from "@/constants";
 import { useRef, useState, useEffect } from "react";
-
+import { motion } from "framer-motion";
+import { delayedFadeInUp, fadeInUp } from "@/lib/animations/variants";
 export default function Home() {
   const nextSectionRef = useRef<HTMLDivElement>(null);
 
@@ -41,14 +42,27 @@ export default function Home() {
       <PsychiatricComp />
       {/* Payment Method */}
       <section className="px-[20px] sm:px-[64px] pt-[30px] mmd:pt-[90px] flex flex-col items-center justify-center gap-[50px]">
-        <h5 className="h5-semibold">Accepted payment methods</h5>
-        <div className="flex justify-center gap-[50px] lg:gap-[174px] flex-wrap w-full">
+        <motion.h5
+          variants={fadeInUp}
+          initial="hidden"
+          whileInView="visible"
+          viewport={{ once: true }}
+          className="h5-semibold"
+        >
+          Accepted payment methods
+        </motion.h5>
+        <motion.div
+          variants={delayedFadeInUp}
+          initial="hidden"
+          whileInView="visible"
+          className="flex justify-center gap-[50px] lg:gap-[174px] flex-wrap w-full"
+        >
           {PaymentMethod.map((payment) => (
             <div key={payment}>
               <PartnerImage image={payment} />
             </div>
           ))}
-        </div>
+        </motion.div>
       </section>
     </main>
   );

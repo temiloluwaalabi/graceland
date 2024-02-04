@@ -1,3 +1,6 @@
+"use client";
+import { fadeInUp } from "@/lib/animations/variants";
+import { motion } from "framer-motion";
 interface TitleBoxProps {
   title: string;
   desc: string;
@@ -14,8 +17,26 @@ const TitleBox = ({
 }: TitleBoxProps) => {
   return (
     <div className={`${alignment}`}>
-      <h3 className={`${titleClass} z-10`}>{title}</h3>
-      <p className={`${descClass} body-medium`}>{desc}</p>
+      <motion.h3
+        variants={fadeInUp}
+        initial="hidden"
+        whileInView="visible"
+        viewport={{ once: true }}
+        transition={{ duration: 0.6 }}
+        className={`${titleClass} z-10`}
+      >
+        {title}
+      </motion.h3>
+      <motion.p
+        variants={fadeInUp}
+        initial="hidden"
+        viewport={{ once: true }}
+        whileInView="visible"
+        transition={{ duration: 0.6, delay: 0.3 }}
+        className={`${descClass} body-medium`}
+      >
+        {desc}
+      </motion.p>
     </div>
   );
 };
