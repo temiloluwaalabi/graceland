@@ -6,7 +6,7 @@ import Navbar from "@/components/shared/navbar/Navbar";
 
 const ContactPage = () => {
   const texas = [
-    "Christus Santa Rosa, 11212 State Hwy 151, Plaza 2, Suite 120, San Antonio, TX 78251",
+    "11212 State Hwy 151, Plaza 2, Suite 120, San Antonio, TX 78251",
     "2411 NE Loop 410, Suite 114, San Antonio, TX 78217",
     "Opening Hours | 7am - 6pm | Mon - Fri",
   ];
@@ -29,16 +29,16 @@ const ContactPage = () => {
         description="Your bridge to compassionate mental health care"
       />
       <Container extraClass="">
-        <div className="bg-white relative mt-[-560px] md:mt-[-72%] mmd:mt-[-35%] xl:mt-[-18%] rounded-[80px] shadow-custom flex flex-col lg:flex-row space-x-6 items-start justify-between px-[55px] lg:px-[115px] py-[30px] lg:py-[92px] ">
-          <div className="flex flex-col space-y-4">
+        <div className="bg-white relative mt-[-560px] md:mt-[-72%] mmd:mt-[-35%] xl:mt-[-18%] rounded-[80px] shadow-custom flex flex-col lg:flex-row h-full items-start justify-between px-[55px] lg:px-[115px] py-[30px] lg:py-[92px] ">
+          <div className="flex flex-col space-y-4 ">
             <ContactBox title="Texas Address" content={texas} />
-            <ContactBox title="Call/Text" content={number} />
-            <ContactBox title="E-Mail" content={email} />
+            <ContactBox title="Call/Text" link tel content={number} />
+            <ContactBox title="E-Mail" link email content={email} />
           </div>
-          <div className="flex flex-col space-y-4">
+          <div className="flex flex-col justify-between gap-10 lg:gap-20 h-full">
             <ContactBox title="Missouri Address" content={missouri} />
-            <ContactBox title="Call/Text" content={missouriNumber} />
-            <ContactBox title="Fax" content={fax} />
+            <ContactBox title="Call/Text" link tel content={missouriNumber} />
+            <ContactBox title="Fax" tel link content={fax} />
           </div>
         </div>
       </Container>

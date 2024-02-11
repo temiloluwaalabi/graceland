@@ -42,8 +42,7 @@ const Footer = () => {
               </Link>
             </p>
             <p className="link-medium text-white ">
-              Christus Santa Rosa, 11212 State Hwy 151, Plaza 2, Suite 120, San
-              Antonio, TX 78251
+              11212 State Hwy 151, Plaza 2, Suite 120, San Antonio, TX 78251
             </p>
             <p className="link-medium text-white ">
               2411 NE Interstate 410 Loop, Suite 114 San Antonio, TX 78217, USA

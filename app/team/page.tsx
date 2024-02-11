@@ -9,12 +9,12 @@ const TeamPage = () => {
       <Navbar transparent={true} />
       <HeaderWrapper
         title="Meet the Team"
-        description="We are fortunate and proud to have a dedicated team whose skills,
-                expertise, and compassion are dedicated to helping those
-                facing challenging and intricate mental health conditions."
+        description="We boast of a dedicated team of experts
+        who are committed to helping individual facing
+        various mental health conditions."
       />
       <section className="padding mb-zero">
-        <div className="mt-[-500px] md:mt-[-72%] mmd:mt-[-35%] xl:mt-[-18%] grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-x-[20px] md:gap-x-[32px] xl:gap-x-[34px]  gap-y-[30px] md:gap-y-[70px] xl:gap-y-[90px]">
+        <div className="mt-[-500px] md:mt-[-72%] mmd:mt-[-35%] xl:mt-[-15%] grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-x-[20px] md:gap-x-[32px] xl:gap-x-[34px]  gap-y-[30px] md:gap-y-[70px] xl:gap-y-[90px]">
           {TeamMembers.map((member) => (
             <div key={member.name}>
               <TeamCard

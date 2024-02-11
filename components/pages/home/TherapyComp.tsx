@@ -19,12 +19,11 @@ const TherapyComponent = () => {
       >
         <TitleBox
           title="TMS Therapy"
-          desc="TMS Therapy is a neuromodulation treatment cleared
-            by the US Food and Drug Administration (FDA) for
-            patients suffering from depression who have not
-            achieved satisfactory improvement from prior anti-
-            depressant medication and psychotherapy.
-            TMS stands for “transcranial magnetic stimulation”"
+          desc="Transcranial Magnetic Stimulation (TMS) Therapy
+          is a neuromodulation treatment  for
+          patients suffering from depression who have not
+          achieved satisfactory improvement from prior anti-
+          depressant medication and psychotherapy."
           alignment="flex flex-col items-start justify-center gap-[20px]"
           titleClass="text-primary-500 h3-bold"
           descClass="text-black"

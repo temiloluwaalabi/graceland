@@ -64,7 +64,7 @@ const Hero = ({ nextSectionRef }: ScrollDownIconProps) => {
         </motion.div>
       </div>
       <div
-        className="w-[98px] h-[98px] flex items-center justify-center cursor-pointer z-50 mt-5 mb-14"
+        className="w-[98px] h-[98px] flex items-center justify-center cursor-pointer z-20 mt-5 mb-14"
         onClick={handleClick}
       >
         <ChevronDown width={67.293} height={64.615} color="white" />

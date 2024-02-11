@@ -29,13 +29,15 @@ const NavContent = ({ transparent, otherClasses, sticky }: ContentProps) => {
           <Link
             key={item.route}
             href={item.route}
-            className={`hover:text-primary-500  ${
+            className={`hover:text-primary-500 ${
+              sticky && "hover:text-white"
+            }   ${
               transparent
                 ? isActive
-                  ? "text-primary-500"
-                  : "text-white"
+                  ? `${sticky && "text-secondary-dark_blue "} text-primary-500`
+                  : `text-white ${sticky && "hover:!text-secondary-dark_blue"}`
                 : isActive
-                ? "text-primary-500"
+                ? `${sticky && "text-white "} text-primary-500`
                 : "text-black"
             }`}
           >
@@ -72,12 +74,14 @@ const Navbar = ({ transparent }: NavbarProps) => {
   }, []);
   return (
     <nav
-      className={`backdrop-blur flex justify-between items-center px-[20px] py-[29px] mmd:px-[77px] mmd:py-[30px] z-50 ${
-        sticky ? "fixed top-0 z-[1000] w-full bg-[#0000000D] h-[80px]" : ""
+      className={`backdrop-blur flex justify-between items-center px-[20px] py-[29px] mmd:px-[77px] mmd:py-[30px] z-50 w-full ${
+        sticky
+          ? "!fixed top-0 left-0 z-[30] !bg-primary-500 transition-all h-[80px]"
+          : ""
       }  ${
         !transparent
           ? "bg-[rgba(0,0,0,0.05)]"
-          : "bg-transparent w-full fixed top-0 left-0 z-10"
+          : "bg-transparent absolute top-0 left-0 z-10"
       }`}
     >
       <Logo transparent={transparent} sticky={sticky} />

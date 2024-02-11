@@ -1,11 +1,15 @@
 "use client";
 import { delayedFadeInUp, fadeIn, fadeInUp } from "@/lib/animations/variants";
 import { motion } from "framer-motion";
+import Link from "next/link";
 interface ContactBoxProps {
   title: string;
+  link?: boolean;
+  email?: boolean;
+  tel?: boolean;
   content: string[];
 }
-const ContactBox = ({ title, content }: ContactBoxProps) => {
+const ContactBox = ({ title, content, link, tel, email }: ContactBoxProps) => {
   return (
     <motion.div
       variants={delayedFadeInUp}
@@ -20,7 +24,17 @@ const ContactBox = ({ title, content }: ContactBoxProps) => {
           className="body-normal max-w-[371px] text-black"
           key={`${item} - ${i}`}
         >
-          {item}
+          {link &&
+            (tel ? (
+              <a className="underline" href={`tel:${item}`}>
+                {item}
+              </a>
+            ) : (
+              <a className="underline" href={`mailto:${item}`}>
+                {item}
+              </a>
+            ))}
+          {!link && item}
         </p>
       ))}
     </motion.div>

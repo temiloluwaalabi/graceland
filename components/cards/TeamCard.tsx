@@ -4,7 +4,7 @@ import { motion } from "framer-motion";
 interface TeamCardProps {
   name: string;
   position: string;
-  occu: string;
+  occu?: string;
   image: string;
 }
 const TeamCard = ({ image, name, position, occu }: TeamCardProps) => {

@@ -37,12 +37,8 @@ const ServicesPage = () => {
               best."
             titleClass="mr-8 mmd:mr-8 xl:mr-28 h5-semibold"
             descClass="mr-8 mmd:mr-8 xl:mr-28"
-            textDesc="TMS Therapy is a neuromodulation treatment cleared
-          by the US Food and Drug Administration (FDA) for
-          patients suffering from depression who have not
-          achieved satisfactory improvement from prior anti-
-          depressant medication and psychotherapy.
-          TMS stands for “transcranial magnetic stimulation”"
+            textDesc="Transcranial Magnetic Stimulation (TMS) Therapy
+            is a neuromodulation treatment for patients suffering from depression who have not achieved satisfactory improvement from prior anti-depressant medication and psychotherapy."
             btnTitle="Book an Appointment"
             btnLink="/appointment"
           />

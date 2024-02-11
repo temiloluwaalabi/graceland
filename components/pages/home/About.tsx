@@ -35,6 +35,7 @@ const About = ({ nextSectionRef }: ScrollDownIconProps) => {
         variants={slideInRight}
         initial="hidden"
         whileInView="visible"
+        viewport={{ once: true }}
         className="relative w-full"
       >
         <TextBox
