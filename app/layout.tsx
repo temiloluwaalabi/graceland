@@ -14,6 +14,18 @@ const archivo = Archivo({
 
 export const metadata: Metadata = {
   title: "Graceland Psychiatry",
+  openGraph: {
+    title: "Graceland Psychiatry",
+    url: "https://gracelandpsychiatry.vercel.app/",
+    siteName: "Graceland Psychiatry",
+    images: {
+      url: "https://res.cloudinary.com/demw7uh0v/image/upload/v1707689030/Graceland%20Psychiatry%20web%20design/icon%20folder/studio-cd44e52f656df813746bb8bb5f793fe7-5xto9wz0_cekeud.jpg",
+      width: 1200,
+      height: 630,
+    },
+    locale: "en_US",
+    type: "website",
+  },
   description:
     "Graceland Psychiatry is a team of Physician Psychiatrists, Physician Assistants, Psychiatric Nurse Practitioners and Nurses led by Femi Popoola, MD, MS.",
   // icons: {
