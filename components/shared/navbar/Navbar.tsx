@@ -103,7 +103,7 @@ const Navbar = ({ transparent }: NavbarProps) => {
           Patient Portal
         </Button>
         <div className="">
-          <MobileNav transparent={!transparent} />
+          <MobileNav sticky={sticky} transparent={!transparent} />
         </div>
       </div>
     </nav>

@@ -12,6 +12,7 @@ import Link from "next/link";
 
 interface MobileNavProps {
   transparent?: boolean;
+  sticky?: boolean;
 }
 interface ContentProps extends MobileNavProps {
   otherClasses?: string;
@@ -41,13 +42,18 @@ const NavContent = () => {
   );
 };
 
-const MobileNav = ({ transparent }: MobileNavProps) => {
-  const icon = !transparent ? "hamburger.png" : "hamburger.svg";
+const MobileNav = ({ transparent, sticky }: MobileNavProps) => {
+  const iconHam = sticky
+    ? "hamburger.png"
+    : !transparent
+    ? "hamburger.png"
+    : "hamburger.svg";
+  // const icon = !transparent ? "hamburger.png" : "hamburger.svg";
   return (
     <Sheet>
       <SheetTrigger asChild className="">
         <Image
-          src={`/assets/icons/${icon}`}
+          src={`/assets/icons/${iconHam}`}
           width={21.684}
           height={16.263}
           alt="hamburger"

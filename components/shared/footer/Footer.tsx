@@ -16,7 +16,7 @@ const Footer = () => {
             width={225}
             height={73}
             alt="logo"
-            className="object-cover w-auto h-auto"
+            className="object-coverw-[120px] lg:w-auto h-auto "
             src={`https://res.cloudinary.com/demw7uh0v/image/upload/v1705423835/Graceland%20Psychiatry%20web%20design/icon%20folder/Graceland_psychiatry_logo_apzdpx.png`}
           />
         </Link>

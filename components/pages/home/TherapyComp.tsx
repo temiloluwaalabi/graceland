@@ -6,7 +6,7 @@ import { HomeTherapyContent } from "@/constants";
 import { PhoneCallIcon } from "lucide-react";
 import Image from "next/image";
 import { motion } from "framer-motion";
-import { slideInLeft, slideInRight } from "@/lib/animations/variants";
+import { fadeInUp, slideInLeft, slideInRight } from "@/lib/animations/variants";
 const TherapyComponent = () => {
   return (
     <section className="padding flex flex-col lg:flex-row gap-y-[50px] gap-[13px] justify-between relative">
@@ -47,9 +47,10 @@ const TherapyComponent = () => {
         />
       </motion.div>
       <motion.div
-        variants={slideInRight}
+        variants={fadeInUp}
         initial="hidden"
         whileInView="visible"
+        viewport={{ once: true }}
         className="relative w-full lg:w-7/12 h-[200px] xs:h-[250px] sm:h-[350px] md:h-[450px] lg:h-[708px] z-10"
       >
         <Image
