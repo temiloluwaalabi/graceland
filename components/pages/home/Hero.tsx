@@ -21,10 +21,10 @@ const Hero = ({ nextSectionRef }: ScrollDownIconProps) => {
       <div className="absolute w-full bottom-0 left-0 flex items-center justify-end h-[600px] lg:h-full bg-red-900 z-0 mix-blend-hard-light overflow-hidden">
         <Image
           fill
-          src="https://res.cloudinary.com/demw7uh0v/image/upload/v1705761466/Graceland%20Psychiatry%20web%20design/269a260c3d7598028b04e703c12526ab_vmhxtp.png"
+          src="https://res.cloudinary.com/demw7uh0v/image/upload/v1707847754/Rectangle_11_ahc4zy.png"
           priority
           alt="hero image"
-          className="object-cover w-auto h-auto translate-x-[30%]"
+          className="object-cover w-auto h-auto "
         />
       </div>
 

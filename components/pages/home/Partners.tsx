@@ -1,14 +1,26 @@
 "use client";
 import PartnerImage from "@/components/shared/PartnerImage";
-import { Partners } from "@/constants";
+import {
+  Carousel,
+  CarouselContent,
+  CarouselItem,
+  CarouselNext,
+  CarouselPrevious,
+} from "@/components/ui/carousel";
+import Autoplay from "embla-carousel-autoplay";
+
 import { fadeIn, fadeInUp } from "@/lib/animations/variants";
 import { motion } from "framer-motion";
+import React from "react";
 interface PartnersComponentProps {
   title: string;
   partners: string[];
 }
 
 const PartnersComponent = ({ title, partners }: PartnersComponentProps) => {
+  const plugin = React.useRef(
+    Autoplay({ delay: 2000, stopOnInteraction: true })
+  );
   return (
     <section className="px-[20px] py-[30px] sm:px-[64px] sm:py-[10px] flex flex-col items-center justify-center gap-[50px]">
       <motion.h5
@@ -20,7 +32,27 @@ const PartnersComponent = ({ title, partners }: PartnersComponentProps) => {
       >
         {title}
       </motion.h5>
-      <motion.div
+      <Carousel
+        plugins={[plugin.current]}
+        onMouseEnter={plugin.current.stop}
+        onMouseLeave={plugin.current.reset}
+        opts={{ align: "start" }}
+        className="w-full "
+      >
+        <CarouselContent>
+          {partners.map((partner, index) => (
+            <CarouselItem
+              key={index}
+              className="basis-1/2 md:basis-1/3 lg:basis-1/5"
+            >
+              <PartnerImage image={partner} />
+            </CarouselItem>
+          ))}
+        </CarouselContent>
+        <CarouselPrevious className="hidden md:flex" />
+        <CarouselNext className="hidden md:flex" />
+      </Carousel>
+      {/* <motion.div
         variants={fadeIn}
         initial="hidden"
         whileInView="visible"
@@ -32,7 +64,7 @@ const PartnersComponent = ({ title, partners }: PartnersComponentProps) => {
             <PartnerImage image={partner} />
           </div>
         ))}
-      </motion.div>
+      </motion.div> */}
     </section>
   );
 };

@@ -8,10 +8,20 @@ import TherapyComponent from "@/components/pages/home/TherapyComp";
 import PartnerImage from "@/components/shared/PartnerImage";
 import Navbar from "@/components/shared/navbar/Navbar";
 import { Partners, PaymentMethod } from "@/constants";
-import { useRef, useState, useEffect } from "react";
+import React, { useRef, useState, useEffect } from "react";
 import { motion } from "framer-motion";
 import { delayedFadeInUp, fadeInUp } from "@/lib/animations/variants";
+import {
+  Carousel,
+  CarouselContent,
+  CarouselItem,
+  CarouselNext,
+  CarouselPrevious,
+} from "@/components/ui/carousel";
+import Autoplay from "embla-carousel-autoplay";
+
 export default function Home() {
+  const plug = React.useRef(Autoplay({ delay: 2000, stopOnInteraction: true }));
   const nextSectionRef = useRef<HTMLDivElement>(null);
 
   const [mounted, setMounted] = useState(false);
@@ -51,18 +61,23 @@ export default function Home() {
         >
           Accepted payment methods
         </motion.h5>
-        <motion.div
-          variants={delayedFadeInUp}
-          initial="hidden"
-          whileInView="visible"
-          className="flex justify-center gap-[50px] lg:gap-[174px] flex-wrap w-full"
+        <Carousel
+          plugins={[plug.current]}
+          onMouseEnter={plug.current.stop}
+          onMouseLeave={plug.current.reset}
+          opts={{ align: "start" }}
+          className="w-full "
         >
-          {PaymentMethod.map((payment) => (
-            <div key={payment}>
-              <PartnerImage image={payment} />
-            </div>
-          ))}
-        </motion.div>
+          <CarouselContent>
+            {PaymentMethod.map((payment, index) => (
+              <CarouselItem key={index} className=" md:basis-1/2 lg:basis-1/3">
+                <PartnerImage image={payment} />
+              </CarouselItem>
+            ))}
+          </CarouselContent>
+          <CarouselPrevious className="hidden md:flex" />
+          <CarouselNext className="hidden md:flex" />
+        </Carousel>
       </section>
     </main>
   );
