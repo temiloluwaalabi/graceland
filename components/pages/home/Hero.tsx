@@ -18,6 +18,7 @@ const Hero = ({ nextSectionRef }: ScrollDownIconProps) => {
   };
   return (
     <section className="bg-black w-full h-[600px] lg:h-auto flex flex-col justify-center items-center pt-[30px] xxs:pt-[70px] xs:pt-[75px] mmd:pt-[150px] overflow-hidden relative">
+      <div className="absolute top-0 z-10 left-0 bg-black/45 w-full h-full" />
       <div className="absolute w-full bottom-0 left-0 flex items-center justify-end h-[600px] lg:h-full bg-red-900 z-0 mix-blend-hard-light overflow-hidden">
         <Image
           fill
