@@ -26,7 +26,7 @@ import { useToast } from "../ui/use-toast";
 
 const ContactForm = () => {
   const [isPending, startTransition] = useTransition();
-  const [loadind, setLoadind] = useState<boolean>(false);
+  const [loading, setLoading] = useState<boolean>(false);
   const [error, setError] = useState<string | undefined>("");
   const [success, setSuccess] = useState<string | undefined>("");
 
@@ -46,7 +46,7 @@ const ContactForm = () => {
 
   // Define a submit handler
   const onSubmit = (values: z.infer<typeof ContactFormSchema>) => {
-    setLoadind(true);
+    setLoading(true);
     setError("");
     setSuccess("");
     startTransition(() => {
@@ -69,7 +69,7 @@ const ContactForm = () => {
         }
         console.log(data);
       });
-      setLoadind(false);
+      setLoading(false);
       form.reset();
     });
   };
@@ -262,7 +262,7 @@ const ContactForm = () => {
         />
         <Button
           type="submit"
-          disabled={loadind}
+          disabled={loading}
           className="bg-primary-500 w-fit text-white btn-medium flex items-center justify-center gap-[18px] px-[16.357px] mmd:px-[36px] py-[9.087px] mmd:py-[20px] rounded-[200px]"
         >
           Send Message
