@@ -35,14 +35,14 @@ export const Contact = async (values: z.infer<typeof ContactFormSchema>) => {
   );
 
   const transporter = nodemailer.createTransport({
-    host: "smtp.gmail.com",
-    port: 465,
+    host: process.env.EMAIL_HOST,
+    port: Number(process.env.EMAIL_PORT),
     secure: true,
     auth: {
       // user: 'temiloluwaalabi33@gmail.com',
       // pass: 'vmrr nbfz daun sjlz'
       user: process.env.GMAIL_EMAIL_ADDRESS,
-      pass: process.env.GMAIL_APP_PASSWORD,
+      pass: process.env.GMAIL_APP_PASSWORD, //password TODO
     },
   });
 
@@ -53,8 +53,8 @@ export const Contact = async (values: z.infer<typeof ContactFormSchema>) => {
   //define email options
 
   const adminMailOptions = {
-    from: "temiloluwaalabi33@gmail.com",
-    to: "adelekealabi52@gmail.com",
+    from: process.env.GMAIL_EMAIL_ADDRESS,
+    to: process.env.GMAIL_ADMIN_EMAIL_ADDRESS,
     subject: "New Contact Form Submission",
     html: `
     <div style="font-family: Arial, sans-serif; max-width: 600px; margin: 0 auto; background-color: #f0f8ff; padding: 20px;">
@@ -77,7 +77,7 @@ export const Contact = async (values: z.infer<typeof ContactFormSchema>) => {
     }
   });
   const userMailOptions = {
-    from: "temiloluwaalabi33@gmail.com",
+    from: process.env.GMAIL_EMAIL_ADDRESS,
     to: email,
     subject: "Thank you for contacting us",
     html: `
