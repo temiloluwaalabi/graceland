@@ -42,7 +42,7 @@ export const Contact = async (values: z.infer<typeof ContactFormSchema>) => {
       // user: 'temiloluwaalabi33@gmail.com',
       // pass: 'vmrr nbfz daun sjlz'
       user: process.env.GMAIL_EMAIL_ADDRESS,
-      pass: process.env.GMAIL_APP_PASSWORD, //password TODO
+      pass: process.env.GMAIL_APP_PASSWORD,
     },
   });
 
