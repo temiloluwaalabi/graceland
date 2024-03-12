@@ -159,9 +159,7 @@ const ContactForm = () => {
                         mode="single"
                         selected={field.value}
                         onSelect={field.onChange}
-                        disabled={(date) =>
-                          date > new Date() || date < new Date("1900-01-01")
-                        }
+                        disabled={(date) => date < new Date()}
                         initialFocus
                       />
                     </PopoverContent>
@@ -175,7 +173,7 @@ const ContactForm = () => {
                   /> */}
                 </FormControl>
                 <FormDescription className="body-medium mt-[-20px] text-black/50">
-                  Your date of birth is used to calculate your age.
+                  You will receive a call from us on this day.
                 </FormDescription>
                 <FormMessage className="text-red-500" />
               </FormItem>
