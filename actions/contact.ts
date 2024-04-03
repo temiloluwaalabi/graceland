@@ -35,7 +35,7 @@ export const Contact = async (values: z.infer<typeof ContactFormSchema>) => {
   );
 
   const transporter = nodemailer.createTransport({
-    host: "mail.gracelandpsychiatry.com",
+    host: "mail.gracelandpsychiatry.com", //I needed to add this directly as it wasn't being read correctly from the env for a reason idk.
     port: Number(process.env.EMAIL_PORT),
     secure: true,
     auth: {
