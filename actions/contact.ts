@@ -35,12 +35,10 @@ export const Contact = async (values: z.infer<typeof ContactFormSchema>) => {
   );
 
   const transporter = nodemailer.createTransport({
-    host: process.env.EMAIL_HOST,
+    host: "mail.gracelandpsychiatry.com",
     port: Number(process.env.EMAIL_PORT),
     secure: true,
     auth: {
-      // user: 'temiloluwaalabi33@gmail.com',
-      // pass: 'vmrr nbfz daun sjlz'
       user: process.env.GMAIL_EMAIL_ADDRESS,
       pass: process.env.GMAIL_APP_PASSWORD,
     },
