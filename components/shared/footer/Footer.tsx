@@ -6,6 +6,12 @@ import Link from "next/link";
 import Image from "next/image";
 import { Separator } from "@/components/ui/separator";
 import { delayedFadeInUp, fadeInUp } from "@/lib/animations/variants";
+import {
+  LocateFixedIcon,
+  MailIcon,
+  MapPinIcon,
+  PhoneCallIcon,
+} from "lucide-react";
 
 const Footer = () => {
   return (
@@ -30,23 +36,54 @@ const Footer = () => {
         >
           <h4 className="text-primary-500 h6-semibold">Contact</h4>
           <div className="flex flex-col gap-5">
-            <p className="link-medium text-white ">
-              Call/Text: <Link href="tel:+12108685801">210-868-5801</Link>
-            </p>
-            <p className="link-medium text-white mr-4">
-              Email:{" "}
-              <Link href="mailto:contact@gracelandpsychiatry.com">
-                contact@graceland
-                <br className="sx:hidden" />
-                psychiatry.com
+            <div className="flex gap-2">
+              <PhoneCallIcon className="text-primary-500 shrink-0" />
+              <p className="link-medium text-primary-500 cursor-pointer hover:brightness-75">
+                <Link className="text-white" href="tel:+12108685801">
+                  210-868-5801
+                </Link>
+              </p>
+            </div>
+
+            <div className="flex gap-2">
+              <MailIcon className="text-primary-500 shrink-0" />
+              <Link
+                className="text-white link-medium cursor-pointer hover:brightness-75 mr-4"
+                href="mailto:contact@gracelandpsychiatry.com"
+              >
+                <p
+                  style={{
+                    overflowWrap: "anywhere",
+                  }}
+                >
+                  contact@gracelandpsychiatry.com
+                </p>
               </Link>
-            </p>
-            <p className="link-medium text-white ">
-              11212 State Hwy 151, Plaza 2, Suite 120, San Antonio, TX 78251
-            </p>
-            <p className="link-medium text-white ">
-              2411 NE Interstate 410 Loop, Suite 114 San Antonio, TX 78217, USA
-            </p>
+            </div>
+            <div className="flex flex-col gap-1">
+              <p className="text-primary-500 underline text-lg">Texas</p>
+              <div className="flex gap-2">
+                <MapPinIcon className="text-primary-500 shrink-0" />
+                <p className="link-medium text-white">
+                  11212 State Hwy 151, Plaza 2, Suite 120, San Antonio, TX 78251
+                </p>
+              </div>
+              <div className="flex gap-2">
+                <MapPinIcon className="text-primary-500 shrink-0" />
+                <p className="link-medium text-white">
+                  2411 NE Interstate 410 Loop, Suite 114 San Antonio, TX 78217
+                </p>
+              </div>
+            </div>
+            <div className="flex flex-col gap-1">
+              <p className="text-primary-500 underline text-lg">Missouri</p>
+              <div className="flex gap-2">
+                <MapPinIcon className="text-primary-500 shrink-0" />
+                <p className="link-medium text-white">
+                  619 N Providence Road, Columbia, MO 65203
+                </p>
+              </div>
+            </div>
           </div>
         </motion.div>
         {FooterLinks.map((footerLink, index) => (
