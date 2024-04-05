@@ -20,7 +20,7 @@ const Logo = ({ transparent, sticky }: LogoProps) => {
   return (
     <Link
       href="/"
-      className={`w-[150px] h-[40px] sm:h-[45px] mmd:w-[194.54px] mmd:h-[70px] relative transition-max-width ${
+      className={`w-[185px] h-[70px] sm:h-[80px] sm:w-[220px] mmd:w-[240px] mmd:h-[100px] relative transition-max-width ${
         sticky === true ? "h-[35px] mmd:h-[50px]" : ""
       } `}
     >

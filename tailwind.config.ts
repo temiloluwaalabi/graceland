@@ -76,7 +76,11 @@ const config = {
         xxs:"280px",
         sx:"350px",
         xs: "420px",
-        mmd:"800px"
+        mmd:"800px",
+        lg: "1024px",
+        xl: "1280px",
+        "1xl": "1440px",
+        "2xl": "1536px",
       },
       keyframes: {
         "accordion-down": {

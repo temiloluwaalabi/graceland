@@ -74,7 +74,7 @@ const Navbar = ({ transparent }: NavbarProps) => {
   }, []);
   return (
     <nav
-      className={`backdrop-blur flex justify-between items-center px-[20px] py-[29px] mmd:px-[77px] mmd:py-[30px] z-50 w-full ${
+      className={`backdrop-blur flex justify-between items-center px-[20px] py-[29px] mmd:px-[30px] lg:px-[70px] mmd:py-[30px] z-50 w-full ${
         sticky
           ? "!fixed top-0 left-0 z-[30] !bg-primary-500 transition-all h-[80px]"
           : ""
@@ -88,11 +88,11 @@ const Navbar = ({ transparent }: NavbarProps) => {
       <div className="hidden mmd:flex ">
         <NavContent
           transparent={transparent}
-          otherClasses={`flex gap-[60px]`}
+          otherClasses={`flex gap-[20px] mmd:gap-[40px] lg:gap-[60px]`}
           sticky={sticky}
         />
       </div>
-      <div className="flex items-center justify-center">
+      <div className="flex items-center justify-center mmd:hidden">
         <Button
           variant="outline"
           size="lg"
