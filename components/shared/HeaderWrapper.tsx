@@ -7,7 +7,7 @@ interface HeadingProps {
 }
 const HeaderWrapper = ({ title, description }: HeadingProps) => {
   return (
-    <section className="flex w-full items-start pt-[90px] lg:pt-[270px] justify-center h-[800px] bg-gradient-to-b from-black to-white bg-opacity-[0.69] backdrop-blur-four flex-shrink-0 z-0">
+    <section className="flex w-full items-center justify-center h-[400px] md:h-[500px] lg:h-[650px] bg-gradient-to-b from-black to-white bg-opacity-[0.69]  backdrop-blur-four flex-shrink-0 z-0">
       <div className="flex flex-col justify-center items-center gap-[15px] md:gap-[20px] text-white mt-3 md:mt-10">
         <motion.h1
           variants={fadeInUp}

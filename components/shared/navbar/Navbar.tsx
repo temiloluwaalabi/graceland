@@ -37,8 +37,8 @@ const NavContent = ({ transparent, otherClasses, sticky }: ContentProps) => {
                   ? `${sticky && "text-secondary-dark_blue "} text-primary-500`
                   : `text-white ${sticky && "hover:!text-secondary-dark_blue"}`
                 : isActive
-                ? `${sticky && "text-white "} text-primary-500`
-                : "text-black"
+                  ? `${sticky && "text-white "} text-primary-500`
+                  : "text-black"
             }`}
           >
             <p
@@ -85,14 +85,14 @@ const Navbar = ({ transparent }: NavbarProps) => {
       }`}
     >
       <Logo transparent={transparent} sticky={sticky} />
-      <div className="hidden mmd:flex ">
+      <div className="hidden lg:flex ">
         <NavContent
           transparent={transparent}
           otherClasses={`flex gap-[20px] mmd:gap-[40px] lg:gap-[60px]`}
           sticky={sticky}
         />
       </div>
-      <div className="flex items-center justify-center mmd:hidden">
+      <div className="flex items-center justify-center lg:hidden">
         <Button
           variant="outline"
           size="lg"

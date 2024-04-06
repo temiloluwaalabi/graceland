@@ -29,7 +29,7 @@ const ContactPage = () => {
         description="Your bridge to compassionate mental health care"
       />
       <Container extraClass="">
-        <div className="bg-white relative mt-[-560px] md:mt-[-72%] mmd:mt-[-35%] xl:mt-[-18%] rounded-[80px] shadow-custom flex flex-col lg:flex-row h-full items-start justify-between px-[55px] lg:px-[115px] py-[30px] lg:py-[92px] ">
+        <div className="bg-white relative mt-[-10%] rounded-[80px] shadow-custom flex flex-col lg:flex-row h-full items-start justify-between px-[55px] lg:px-[115px] py-[30px] lg:py-[92px] ">
           <div className="flex flex-col space-y-4 ">
             <ContactBox title="Texas Address" content={texas} />
             <ContactBox title="Call/Text" link tel content={number} />

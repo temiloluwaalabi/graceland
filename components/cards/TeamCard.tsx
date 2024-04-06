@@ -5,9 +5,10 @@ interface TeamCardProps {
   name: string;
   position: string;
   occu?: string;
+  occuTwo?: string;
   image: string;
 }
-const TeamCard = ({ image, name, position, occu }: TeamCardProps) => {
+const TeamCard = ({ image, name, position, occu, occuTwo }: TeamCardProps) => {
   const divStyle = {
     backgroundImage: `url(${image})`,
     backgroundColor: "rgba(211, 211, 211, 0.5)", // Light gray with 50% opacity
@@ -28,9 +29,9 @@ const TeamCard = ({ image, name, position, occu }: TeamCardProps) => {
           whileInView="visible"
           viewport={{ once: true }}
           transition={{ duration: 0.6 }}
-          className="h4-semibold"
+          className="text-[30px] xxs:text-[17px] sx:text-[22px] xs:text-[28px] sm:text-[32px]  font-semibold leading-[1.1em]"
         >
-          {name}
+          {name} <span className="text-[16px]">{position}</span>
         </motion.h3>
         <>
           <motion.h6
@@ -38,11 +39,11 @@ const TeamCard = ({ image, name, position, occu }: TeamCardProps) => {
             initial="hidden"
             whileInView="visible"
             viewport={{ once: true }}
-            className="base-medium max-w-[329px]"
+            className="base-medium"
           >
-            <span>{position}</span>
+            <span>{occu}.</span>
             <br />
-            <span>{occu}</span>
+            <span>{occuTwo}</span>
           </motion.h6>
         </>
       </div>

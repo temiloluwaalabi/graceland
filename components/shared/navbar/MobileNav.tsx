@@ -46,8 +46,8 @@ const MobileNav = ({ transparent, sticky }: MobileNavProps) => {
   const iconHam = sticky
     ? "hamburger.png"
     : !transparent
-    ? "hamburger.png"
-    : "hamburger.svg";
+      ? "hamburger.png"
+      : "hamburger.svg";
   // const icon = !transparent ? "hamburger.png" : "hamburger.svg";
   return (
     <Sheet>
@@ -57,12 +57,12 @@ const MobileNav = ({ transparent, sticky }: MobileNavProps) => {
           width={21.684}
           height={16.263}
           alt="hamburger"
-          className="cursor-pointer mmd:hidden flex"
+          className="cursor-pointer lg:hidden flex"
         />
       </SheetTrigger>
       <SheetContent
         side="left"
-        className="mmd:hidden overflow-y-auto border-none"
+        className="lg:hidden overflow-y-auto border-none"
       >
         <Image
           width={150}

@@ -19,7 +19,7 @@ const ServicesPage = () => {
         description="Discover a compassionate approach to comprehensive
         mental health services tailored to your well-being"
       />
-      <section className="relative px-[24px] py-[30px] sm:px-[64px] sm:py-[80px] flex flex-col items-center gap-[52px] mmd:flex-row overflow-hidden mt-[-560px] md:mt-[-72%] mmd:mt-[-35%] xl:mt-[-12%]">
+      <section className="relative mt-[-10%] px-[24px] py-[30px] sm:px-[64px] sm:py-[80px] flex flex-col items-center gap-[52px] mmd:flex-row overflow-hidden ">
         <div className=" w-full">
           <div className="">
             <Image

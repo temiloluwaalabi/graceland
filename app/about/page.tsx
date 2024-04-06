@@ -10,8 +10,7 @@ const AboutPage = () => {
       <Container extraClass="flex flex-col-reverse mmd:flex-row items-center justify-between gap-8">
         <div className="flex-1">
           <TextBox
-            textTitle="GraceLand
-          Psychiatry."
+            textTitle="Femi Popoola, MD, MS, Medical Doctor."
             titleClass="mr-4 mmd:mr-8 xl:mr-28 h1-bold"
             descClass="mr-8 mmd:mr-8 xl:mr-28"
             textDesc={`Graceland Psychiatry is a team of Physician Psychiatrists,
@@ -20,7 +19,7 @@ const AboutPage = () => {
           Navy veteran and a physician psychiatrist who is double
           board-certified in General Psychiatry and Child and
           Adolescent Psychiatry. He is known for his sound clinical
-          judgement, empathy and ability to connect with his patients.y.
+          judgement, empathy and ability to connect with his patients.
               `}
             btnTitle="Book an Appointment"
             btnLink="/appointment"

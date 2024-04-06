@@ -24,15 +24,15 @@ export const Contact = async (values: z.infer<typeof ContactFormSchema>) => {
       error: "Invalid Fields",
     };
   }
-  const { fullname, telephone, dob, comments, email, subject } = values;
-  const formattedDateOfBirth = new Date(values.dob).toLocaleDateString(
-    "en-US",
-    {
-      year: "numeric",
-      month: "long",
-      day: "numeric",
-    }
-  );
+  const { fullname, telephone, comments, email, subject } = values;
+  // const formattedDateOfBirth = new Date(values.dob).toLocaleDateString(
+  //   "en-US",
+  //   {
+  //     year: "numeric",
+  //     month: "long",
+  //     day: "numeric",
+  //   }
+  // );
 
   const transporter = nodemailer.createTransport({
     host: "mail.gracelandpsychiatry.com", //I needed to add this directly as it wasn't being read correctly from the env for a reason idk.
@@ -61,7 +61,6 @@ export const Contact = async (values: z.infer<typeof ContactFormSchema>) => {
     <p><strong>Email:</strong> ${email}</p>
     <p><strong>Subject:</strong> ${subject}</p>
     <p><strong>Telephone:</strong> ${telephone}</p>
-    <p><strong>Booking Date:</strong> ${formattedDateOfBirth}</p>
     <p><strong>Comments:</strong> ${comments}</p>
   </div>
     `,
@@ -83,7 +82,6 @@ export const Contact = async (values: z.infer<typeof ContactFormSchema>) => {
       <h2>Thank you for contacting us</h2>
       <p><strong>Fullname:</strong> ${fullname}</p>
       <p><strong>Subject:</strong> ${subject}</p>
-      <p><strong>Booking Date:</strong> ${formattedDateOfBirth}</p>
       <p><strong>Comments:</strong> ${comments}</p>
     </div>
   `,

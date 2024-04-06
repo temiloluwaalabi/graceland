@@ -161,7 +161,8 @@ export const TeamMembers = [
   {
     name: "Femi Popoola",
     position: "MD, MS",
-    occu: "Board-Certified General Psychiatrist Board-Certified Child and Adolescent Psychiatrist",
+    occu: `Board-Certified General Psychiatrist`,
+    occuTwo: " Board-Certified Child and Adolescent Psychiatrist",
     image:
       "https://res.cloudinary.com/demw7uh0v/image/upload/v1705424856/Graceland%20Psychiatry%20web%20design/Dr_Femi_picture_jnjczc.jpg",
   },
@@ -169,6 +170,7 @@ export const TeamMembers = [
     name: "Brandon Brewer",
     position: "MD",
     occu: "Child and Adolescent Psychiatrist",
+    occuTwo: "",
     image:
       "https://res.cloudinary.com/demw7uh0v/image/upload/v1705762871/Graceland%20Psychiatry%20web%20design/brewer_ccnc0b.png",
   },
@@ -176,6 +178,8 @@ export const TeamMembers = [
     name: "Jordan Davis",
     position: "MSN, PMHNP-BC",
     occu: "Psychiatric Nurse Practitioner",
+    occuTwo: "",
+
     image:
       "https://res.cloudinary.com/demw7uh0v/image/upload/v1705762848/Graceland%20Psychiatry%20web%20design/davis_fzhsrr.png",
   },
@@ -183,6 +187,8 @@ export const TeamMembers = [
     name: "Raquel Vallejo-Moore",
     position: "MSHP, PA-C",
     occu: "Psychiatric Physician Assistant",
+    occuTwo: "",
+
     image:
       "https://res.cloudinary.com/demw7uh0v/image/upload/v1705762869/Graceland%20Psychiatry%20web%20design/98de07d34d91289abafd39b5d8875ca2_lvsfdm.png",
   },
@@ -190,6 +196,8 @@ export const TeamMembers = [
     name: "Taiwo Okubanjo",
     position: "PMHNP-BC, FNP-BC, APRN",
     occu: "Psychiatric Nurse Practitioner",
+    occuTwo: "",
+
     image:
       "https://res.cloudinary.com/demw7uh0v/image/upload/v1705761680/Graceland%20Psychiatry%20web%20design/taiwo_srl56b.png",
   },
@@ -197,6 +205,8 @@ export const TeamMembers = [
     name: "Rodney Ho",
     position: "PH.D., PA-C",
     occu: "Psychiatric Physician Assistant",
+    occuTwo: "",
+
     image:
       "https://res.cloudinary.com/demw7uh0v/image/upload/v1707676445/0515868e67e4161b47fb51d9c2c8dad4_vmx1wb.jpg",
   },
@@ -210,13 +220,18 @@ export const TeamMembers = [
   {
     name: "Michael Davis",
     position: "MSN, PMHNP-BC",
-    occu: "PA-C, M.S. CAQQ (Psychiatry)",
+    occu: "PA-C, M.S. CAQ (Psychiatry)",
+    occuTwo: "",
+
     image:
       "https://res.cloudinary.com/demw7uh0v/image/upload/v1705762850/Graceland%20Psychiatry%20web%20design/michael_nhzwde.png",
   },
   {
     name: "David Mauro",
     position: "MD",
+    occu: "Board-Certified General Psychiatrist",
+    occuTwo: "",
+
     image:
       "https://res.cloudinary.com/demw7uh0v/image/upload/v1705763019/Graceland%20Psychiatry%20web%20design/black_cr6fu4.png",
   },

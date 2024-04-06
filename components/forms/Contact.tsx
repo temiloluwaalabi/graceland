@@ -37,7 +37,6 @@ const ContactForm = () => {
     defaultValues: {
       fullname: "",
       telephone: "",
-      dob: new Date(),
       email: "",
       subject: "",
       comments: "",
@@ -128,82 +127,30 @@ const ContactForm = () => {
           />
           <FormField
             control={form.control}
-            name="dob"
+            name="email"
             render={({ field }) => (
               <FormItem className="flex w-full flex-col gap-[20px]">
                 <FormLabel className="h6-semibold">
-                  Meeting Date <span className="text-primary-500">*</span>
+                  Email <span className="text-primary-500">*</span>
                 </FormLabel>
                 <FormControl className="mt-3.5">
-                  <Popover>
-                    <PopoverTrigger asChild>
-                      <FormControl>
-                        <Button
-                          variant={"outline"}
-                          className={cn(
-                            "w-full pl-3 text-left no-focus body-normal min-h-[66px] border border-black cursor-pointer bg-[#f2f2f2] rounded-[64.5px] px-[40px]",
-                            !field.value && "text-muted-foreground"
-                          )}
-                        >
-                          {field.value ? (
-                            format(field.value, "PPP")
-                          ) : (
-                            <span>Pick a date</span>
-                          )}
-                          <CalendarIcon className="ml-auto h-4 w-4 opacity-50" />
-                        </Button>
-                      </FormControl>
-                    </PopoverTrigger>
-                    <PopoverContent className="w-auto p-0" align="start">
-                      <Calendar
-                        mode="single"
-                        selected={field.value}
-                        onSelect={field.onChange}
-                        disabled={(date) => date < new Date()}
-                        initialFocus
-                      />
-                    </PopoverContent>
-                  </Popover>
-
-                  {/* <Input
+                  <Input
                     disabled={isPending}
-                    type="date"
-                    className="no-focus body-normal min-h-[66px] border border-black cursor-pointer bg-[#f2f2f2] rounded-[64.5px] px-[40px]"
+                    placeholder="user@website.com"
+                    type="email"
+                    className="no-focus body-normal min-h-[66px] border border-black bg-[#f2f2f2] rounded-[64.5px] px-[40px]"
                     {...field}
-                  /> */}
+                  />
                 </FormControl>
                 <FormDescription className="body-medium mt-[-20px] text-black/50">
-                  You will receive a call from us on this day.
+                  Your Email
                 </FormDescription>
                 <FormMessage className="text-red-500" />
               </FormItem>
             )}
           />
         </div>
-        <FormField
-          control={form.control}
-          name="email"
-          render={({ field }) => (
-            <FormItem className="flex w-full flex-col gap-[20px]">
-              <FormLabel className="h6-semibold">
-                Email <span className="text-primary-500">*</span>
-              </FormLabel>
-              <FormControl className="mt-3.5">
-                <Input
-                  disabled={isPending}
-                  placeholder="user@website.com"
-                  type="email"
-                  className="no-focus body-normal min-h-[66px] border border-black bg-[#f2f2f2] rounded-[64.5px] px-[40px]"
-                  {...field}
-                />
-              </FormControl>
-              <FormDescription className="body-medium mt-[-20px] text-black/50">
-                Your Email
-              </FormDescription>
-              <FormMessage className="text-red-500" />
-            </FormItem>
-          )}
-        />
+
         <div className="flex flex-col gap-[20px] py-10">
           <h3 className="h3-bold text-primary-500">How Can We Help You?</h3>
           <p className="body-normal">
