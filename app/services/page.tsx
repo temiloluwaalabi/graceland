@@ -19,7 +19,7 @@ const ServicesPage = () => {
         description="Discover a compassionate approach to comprehensive
         mental health services tailored to your well-being"
       />
-      <section className="relative mt-[-10%] px-[24px] py-[30px] sm:px-[64px] sm:py-[80px] flex flex-col items-center gap-[52px] mmd:flex-row overflow-hidden ">
+      <section className="relative mt-[-15%] px-[24px] py-[30px] sm:px-[64px] sm:py-[80px] flex flex-col items-center gap-[52px] mmd:flex-row overflow-hidden ">
         <div className=" w-full">
           <div className="">
             <Image
@@ -40,7 +40,7 @@ const ServicesPage = () => {
             textDesc="Transcranial Magnetic Stimulation (TMS) Therapy
             is a neuromodulation treatment for patients suffering from depression who have not achieved satisfactory improvement from prior anti-depressant medication and psychotherapy."
             btnTitle="Book an Appointment"
-            btnLink="/appointment"
+            btnLink="/contact"
           />
         </div>
       </section>
@@ -53,6 +53,7 @@ const ServicesPage = () => {
               desc={service.desc}
               otherClasses={service.otherClasses}
               serviceLink={service.serviceLink}
+              show={service.showbtn}
               image={service.image}
             />
           </div>

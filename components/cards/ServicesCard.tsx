@@ -6,6 +6,7 @@ import { PhoneCallIcon } from "lucide-react";
 import { delayedFadeInUp, fadeIn, fadeInUp } from "@/lib/animations/variants";
 
 interface ServicesCardProps {
+  show?: boolean;
   backgd: string;
   title: string;
   desc: string;
@@ -15,6 +16,7 @@ interface ServicesCardProps {
 }
 const ServicesCard = ({
   backgd,
+  show,
   title,
   desc,
   otherClasses,
@@ -50,12 +52,14 @@ const ServicesCard = ({
           >
             {desc}
           </motion.p>
-          <CustomButton
-            title="Learn More"
-            btnLink={serviceLink}
-            icon={PhoneCallIcon}
-            btnClass={otherClasses}
-          />
+          {show && (
+            <CustomButton
+              title="Learn More"
+              btnLink={serviceLink}
+              icon={PhoneCallIcon}
+              btnClass={otherClasses}
+            />
+          )}
         </div>
         <motion.div
           variants={fadeIn}

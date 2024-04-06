@@ -243,6 +243,7 @@ export const ServicesContent = [
     title: "Psychiatric Evaluation and Testing",
     desc: "We specialize in conducting thorough psychiatric evaluation for children and adults",
     otherClasses: "bg-primary-500 text-white",
+    showbtn: true,
     serviceLink: "/services/psychiatric-evaluation-and-testing",
     image:
       "https://res.cloudinary.com/demw7uh0v/image/upload/v1705763675/Graceland%20Psychiatry%20web%20design/5ab6f78a0c23f23ab0baa346428f2817_xaokvy.png",
@@ -252,6 +253,7 @@ export const ServicesContent = [
     title: "Neuropsychological Testing For ADHD",
     desc: "We offer ADHD testing service for children and adults through complete psychiatric evaluation and neuropsychological testing using T.O.V.A",
     otherClasses: "bg-white text-red-900",
+    showbtn: true,
     serviceLink: "/services/neuropsychological-testing-for-adhd",
     image:
       "https://res.cloudinary.com/demw7uh0v/image/upload/v1707676445/9af9b610bef6ede05f1ccfe5ed444b1e_kqbdel.jpg",
@@ -270,6 +272,7 @@ export const ServicesContent = [
     title: "Vitamins and Supplements",
     desc: "We recommend vitamins and supplements that may be helpful as adjuncts in the treatment of certain mental health disorders",
     otherClasses: "bg-white text-[#FFC400]",
+    showbtn: true,
     serviceLink: "/services/vitamins-and-supplements",
     image:
       "https://res.cloudinary.com/demw7uh0v/image/upload/v1705761539/Graceland%20Psychiatry%20web%20design/fdaf735a2ad7e993bfc65c58d5ee591d_cpqmro.png",
@@ -297,7 +300,8 @@ export const ServicesContent = [
     title: "Spravato Nasal Spray",
     desc: "Intranasal Esketamine for rapid resolution of treatment-resistant depression and suicidal thoughts",
     otherClasses: "bg-white text-[#0C6]",
-    serviceLink: "/services/spravato-nasal-spray",
+    showbtn: true,
+    serviceLink: "https://www.spravato.com/",
     image:
       "https://res.cloudinary.com/demw7uh0v/image/upload/v1705763688/Graceland%20Psychiatry%20web%20design/316ef21a010a5c4d0bf0ddb9102e8997_vlqroc.png",
   },
