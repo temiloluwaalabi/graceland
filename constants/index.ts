@@ -233,7 +233,16 @@ export const TeamMembers = [
     occuTwo: "",
 
     image:
-      "https://res.cloudinary.com/demw7uh0v/image/upload/v1705763019/Graceland%20Psychiatry%20web%20design/black_cr6fu4.png",
+      "https://res.cloudinary.com/demw7uh0v/image/upload/v1712471390/PHOTO-2024-02-21-17-31-58_kjgdu8.jpg",
+  },
+  {
+    name: "Jerilyn Brown",
+    position: "PMHNP-BC, APRN    ",
+    occu: "Psychiatric Nurse Practitioner    ",
+    occuTwo: "",
+
+    image:
+      "https://res.cloudinary.com/demw7uh0v/image/upload/v1712441840/IMG_5416_i58xjx.jpg",
   },
 ];
 
