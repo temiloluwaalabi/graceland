@@ -21,7 +21,7 @@ const TextBox = ({
   descClass,
 }: TextBoxProps) => {
   return (
-    <div className="flex flex-col gap-[30px]">
+    <div className="flex flex-col gap-[15px]">
       <motion.h4
         variants={fadeInUp}
         initial="hidden"

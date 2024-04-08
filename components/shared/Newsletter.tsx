@@ -21,7 +21,7 @@ const Newsletter = () => {
           variants={fadeInUp}
           initial="hidden"
           whileInView="visible"
-          transition={{ duration: 0.6, delay: 0.9 }}
+          transition={{ duration: 0.6, delay: 0.6 }}
         >
           <CustomButton
             icon={PhoneCallIcon}

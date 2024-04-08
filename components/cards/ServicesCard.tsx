@@ -31,7 +31,7 @@ const ServicesCard = ({
         }}
         className={` rounded-[60px] p-[30px] lg:p-[60px] flex flex-col items-center lg:flex-row w-full gap-y-[20px]`}
       >
-        <div className="flex w-full lg:w-[50%] flex-col gap-[20px] pr-10 lg:pr-20">
+        <div className="flex w-full lg:w-[50%] flex-col gap-[20px] xl:pr-10 lg:pr-20">
           <motion.h3
             variants={fadeInUp}
             initial="hidden"
