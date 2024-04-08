@@ -41,7 +41,7 @@
     @apply xxs:text-[16px] text-[20px] font-medium leading-[26px];
   }
   .base-medium {
-    @apply text-[12px] xs:text-[13px] sm:text-[14px] md:text-[18px] font-medium leading-normal;
+    @apply text-[13px] xs:text-[14px] sm:text-[15px] md:text-[18px] font-medium leading-normal;
   }
   .base-semibold {
     @apply text-[18px] font-semibold leading-normal;
