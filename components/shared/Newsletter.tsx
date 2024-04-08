@@ -8,7 +8,7 @@ import { fadeInUp } from "@/lib/animations/variants";
 const Newsletter = () => {
   return (
     <section className="padding">
-      <div className="bg-black relative flex flex-col items-center justify-center h-[633px] max-lg:h-[400px] gap-10 p-4 text-white rounded-[50px]">
+      <div className="bg-black relative flex flex-col items-center justify-center h-[633px] max-lg:h-[400px] gap-10 p-4 text-white rounded-[50px] mb-6">
         <TitleBox
           title="Book an Appointment"
           desc="Ready to take the first step towards improved mental

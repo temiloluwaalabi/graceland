@@ -4,7 +4,7 @@ import BoxIcon from "@/components/shared/IconBox";
 import ServiceHeader from "@/components/shared/ServiceHeader";
 import TitleBox from "@/components/shared/TitleBox";
 import Navbar from "@/components/shared/navbar/Navbar";
-import { PhoneCallIcon } from "lucide-react";
+import { MailCheckIcon, PhoneCallIcon } from "lucide-react";
 import Image from "next/image";
 
 const PsychiatricTesting = () => {
@@ -25,7 +25,7 @@ const PsychiatricTesting = () => {
         title="Vitamins and Supplements"
         backgroundImage="https://res.cloudinary.com/demw7uh0v/image/upload/v1705763675/Graceland%20Psychiatry%20web%20design/5ab6f78a0c23f23ab0baa346428f2817_xaokvy.png"
       />
-      <Container extraClass="flex flex-col lg:flex-row gap-[40px] items-center justify-center mt-[30px] lg:mt-[80px]">
+      <Container extraClass="flex flex-col lg:flex-row gap-[40px] items-center justify-center mt-[15px] lg:mt-[80px]">
         <div className="flex flex-col gap-5 w-full md:pr-10">
           <h3 className="h3-bold">Vitamins and Supplements</h3>
           <p className="body-normal">
@@ -35,13 +35,14 @@ const PsychiatricTesting = () => {
           </p>
           <CustomButton
             title="Book an Appointment"
-            btnLink="appointment"
+            btnLink="/contact"
             btnClass="bg-primary-500 text-white mt-[10px]"
-            icon={PhoneCallIcon}
+            icon={MailCheckIcon}
+            showIcon
           />
         </div>
         <div
-          className="w-full flex justify-center mt-[30px]
+          className="w-full flex justify-center mt-[15px]
         "
         >
           <Image
@@ -53,8 +54,8 @@ const PsychiatricTesting = () => {
           />
         </div>
       </Container>
-      <Container extraClass="flex flex-col lg:flex-row-reverse gap-[36px] items-center justify-center mt-[50px] lg:mt-[80px]">
-        <div className="flex flex-col gap-5 w-full pl-[40px]">
+      <Container extraClass="flex flex-col lg:flex-row-reverse gap-[36px] items-center justify-center mt-[15px] lg:mt-[80px]">
+        <div className="flex flex-col gap-5 w-full  xl:pl-[40px]">
           {evaluationContent.map((content) => (
             <div key={content.title}>
               <BoxIcon
@@ -67,7 +68,7 @@ const PsychiatricTesting = () => {
           ))}
         </div>
         <div
-          className="w-full flex justify-start mt-[30px]
+          className="w-full flex justify-start mt-[15px]
         "
         >
           <div className="relative w-full flex items-center">
@@ -81,7 +82,7 @@ const PsychiatricTesting = () => {
           </div>
         </div>
       </Container>
-      <Container extraClass="flex flex-col lg:flex-row gap-[36px] items-center justify-center mt-[30px] lg:mt-[80px]">
+      <Container extraClass="flex flex-col lg:flex-row gap-[36px] items-center justify-center mt-[15px] lg:mt-[80px]">
         <div className="flex flex-col gap-5 w-full">
           <BoxIcon
             icon="https://res.cloudinary.com/demw7uh0v/image/upload/v1705761658/Graceland%20Psychiatry%20web%20design/verified_1_of7boi.png"
@@ -107,8 +108,8 @@ const PsychiatricTesting = () => {
           </div>
         </div>
       </Container>
-      <Container extraClass="flex flex-col lg:flex-row-reverse gap-[36px] items-center justify-center mt-[50px] lg:mt-[80px]">
-        <div className="flex flex-col gap-5 w-full pl-[40px]">
+      <Container extraClass="flex flex-col lg:flex-row-reverse gap-[36px] items-center justify-center mt-[20px] lg:mt-[80px]">
+        <div className="flex flex-col gap-5 w-full xl:pl-[40px]">
           <BoxIcon
             icon="https://res.cloudinary.com/demw7uh0v/image/upload/v1705761658/Graceland%20Psychiatry%20web%20design/verified_1_of7boi.png"
             title="Who Makes Sure That Vitamins and
@@ -119,7 +120,7 @@ const PsychiatricTesting = () => {
           />
         </div>
         <div
-          className="w-full flex justify-center mt-[30px]
+          className="w-full flex justify-center mt-[15px]
         "
         >
           <div className="relative w-full flex md:justify-center items-center">
@@ -133,7 +134,7 @@ const PsychiatricTesting = () => {
           </div>
         </div>
       </Container>
-      <Container extraClass="flex flex-col lg:flex-row gap-[36px] items-center justify-center mt-[30px] lg:mt-[80px]">
+      <Container extraClass="flex flex-col lg:flex-row gap-[36px] items-center justify-center mt-[15px] lg:mt-[80px]">
         <div className="flex flex-col gap-5 w-full">
           <BoxIcon
             icon="https://res.cloudinary.com/demw7uh0v/image/upload/v1705761658/Graceland%20Psychiatry%20web%20design/verified_1_of7boi.png"

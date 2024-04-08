@@ -4,7 +4,7 @@ import BoxIcon from "@/components/shared/IconBox";
 import ServiceHeader from "@/components/shared/ServiceHeader";
 import TitleBox from "@/components/shared/TitleBox";
 import Navbar from "@/components/shared/navbar/Navbar";
-import { PhoneCallIcon } from "lucide-react";
+import { MailCheckIcon, PhoneCallIcon } from "lucide-react";
 import Image from "next/image";
 
 const PsychiatricTesting = () => {
@@ -36,9 +36,10 @@ const PsychiatricTesting = () => {
           </p>
           <CustomButton
             title="Book an Appointment"
-            btnLink="appointment"
+            btnLink="/contact"
             btnClass="bg-primary-500 text-white mt-[10px]"
-            icon={PhoneCallIcon}
+            icon={MailCheckIcon}
+            showIcon
           />
         </div>
         <div

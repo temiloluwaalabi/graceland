@@ -3,7 +3,7 @@ import CustomButton from "@/components/shared/CustomButton";
 import ServiceHeader from "@/components/shared/ServiceHeader";
 import TitleBox from "@/components/shared/TitleBox";
 import Navbar from "@/components/shared/navbar/Navbar";
-import { PhoneCallIcon } from "lucide-react";
+import { MailCheckIcon, PhoneCallIcon } from "lucide-react";
 import Image from "next/image";
 
 const PsychiatricTesting = () => {
@@ -15,7 +15,7 @@ const PsychiatricTesting = () => {
         Testing for ADHD"
         backgroundImage="https://res.cloudinary.com/demw7uh0v/image/upload/v1706044113/048453a41771d38908435c0e9c83274d_1_mucuc6.png"
       />
-      <Container extraClass="flex flex-col lg:flex-row gap-[36px] items-center justify-center mt-[30px] lg:mt-[80px]">
+      <Container extraClass="flex flex-col lg:flex-row gap-[36px] items-center justify-center mt-[15px] lg:mt-[80px]">
         <div className="flex flex-col gap-5 w-full">
           <h3 className="h3-bold">Neuropsychological Testing For ADHD</h3>
           <p className="body-normal">
@@ -33,7 +33,8 @@ const PsychiatricTesting = () => {
             title="Book an Appointment"
             btnLink="/contact"
             btnClass="bg-primary-500 text-white mt-[10px]"
-            icon={PhoneCallIcon}
+            icon={MailCheckIcon}
+            showIcon
           />
         </div>
         <div
@@ -51,7 +52,7 @@ const PsychiatricTesting = () => {
           </div>
         </div>
       </Container>
-      <Container extraClass="flex flex-col lg:flex-row-reverse gap-[36px] items-center justify-center mt-[50px] lg:mt-[80px]">
+      <Container extraClass="flex flex-col lg:flex-row-reverse gap-[36px] items-center justify-center mt-[30px] lg:mt-[80px]">
         <div className="flex flex-col gap-5 w-full xl:pl-[40px]">
           <h3 className="h3-bold">Unveiling the Complexity of ADHD</h3>
           <p className="body-normal">
@@ -79,7 +80,7 @@ const PsychiatricTesting = () => {
           />
         </div>
       </Container>
-      <Container extraClass="flex flex-col-reverse lg:flex-row-reverse gap-x-[52px] gap-y-[30px] mt-[30px] lg:mt-[80px] items-center justify-center">
+      <Container extraClass="flex flex-col-reverse lg:flex-row-reverse gap-x-[52px] gap-y-[15px] mt-[15px] lg:mt-[80px] items-center justify-center">
         <div className="w-full">
           <Image
             src="https://res.cloudinary.com/demw7uh0v/image/upload/v1706044116/a1f0d944f11a74b34f2441a29119e442_1_dlqain.png"
