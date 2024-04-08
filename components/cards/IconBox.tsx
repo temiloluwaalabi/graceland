@@ -26,12 +26,12 @@ const IconBox = ({ boxDesc, BoxTitle, icon, serviceLink }: ServicesProps) => {
         </div>
         <h5 className="h5-semibold text-black">{BoxTitle}</h5>
         <p className="body-medium">{boxDesc}</p>
-        <Link
+        {/* <Link
           className="link-semibold text-primary-500 underline"
           href={serviceLink}
         >
           Read More
-        </Link>
+        </Link> */}
       </motion.div>
     </div>
   );
