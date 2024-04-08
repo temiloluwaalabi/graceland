@@ -26,7 +26,7 @@ const Newsletter = () => {
           <CustomButton
             icon={PhoneCallIcon}
             title="Book an Appointment"
-            btnLink="contact"
+            btnLink="/contact"
             btnClass=" bg-primary-500 text-white"
           />
         </motion.div>

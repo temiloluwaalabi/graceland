@@ -17,7 +17,7 @@ const CustomButton = ({
   showIcon,
 }: CustomButtonProps) => {
   return (
-    <Link href={btnLink} className="z-10" target="_blank">
+    <Link href={btnLink} className="z-10">
       <button
         className={cn(
           "btn-medium flex items-center justify-center gap-[18px] px-[16.357px] mmd:px-[36px] py-[9.087px] mmd:py-[20px] rounded-[200px]",

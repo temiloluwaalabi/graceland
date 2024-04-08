@@ -31,7 +31,7 @@ const PsychiatricTesting = () => {
           </p>
           <CustomButton
             title="Book an Appointment"
-            btnLink="appointment"
+            btnLink="/contact"
             btnClass="bg-primary-500 text-white mt-[10px]"
             icon={PhoneCallIcon}
           />
@@ -52,7 +52,7 @@ const PsychiatricTesting = () => {
         </div>
       </Container>
       <Container extraClass="flex flex-col lg:flex-row-reverse gap-[36px] items-center justify-center mt-[50px] lg:mt-[80px]">
-        <div className="flex flex-col gap-5 w-full pl-[40px]">
+        <div className="flex flex-col gap-5 w-full xl:pl-[40px]">
           <h3 className="h3-bold">Unveiling the Complexity of ADHD</h3>
           <p className="body-normal">
             ADHD involves a number of symptoms seen in other disorders, so it is
