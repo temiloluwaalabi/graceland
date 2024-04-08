@@ -22,7 +22,7 @@ const AboutPage = () => {
           judgement, empathy and ability to connect with his patients.
               `}
             btnTitle="Book an Appointment"
-            btnLink="/appointment"
+            btnLink="/contact"
           />
         </div>
         <div className="relative w-full xl:w-[610px] h-[400px] md:h-[655px] flex items-end justify-end ">

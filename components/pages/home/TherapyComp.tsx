@@ -41,7 +41,7 @@ const TherapyComponent = () => {
         </div>
         <CustomButton
           title="Book an Appointment"
-          btnLink="appointment"
+          btnLink="contact"
           btnClass=" bg-primary-500 text-white"
           icon={PhoneCallIcon}
         />
