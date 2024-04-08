@@ -57,12 +57,12 @@ const MobileNav = ({ transparent, sticky }: MobileNavProps) => {
           width={21.684}
           height={16.263}
           alt="hamburger"
-          className="cursor-pointer lg:hidden flex"
+          className="cursor-pointer xl:hidden flex"
         />
       </SheetTrigger>
       <SheetContent
         side="left"
-        className="lg:hidden overflow-y-auto border-none"
+        className="xl:hidden overflow-y-auto border-none"
       >
         <Image
           width={150}

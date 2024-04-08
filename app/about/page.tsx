@@ -7,7 +7,7 @@ const AboutPage = () => {
   return (
     <>
       <Navbar transparent={false} />
-      <Container extraClass="flex flex-col-reverse mmd:flex-row items-center justify-between gap-8">
+      <Container extraClass="flex flex-col-reverse xl:flex-row items-center justify-between gap-8">
         <div className="flex-1">
           <TextBox
             textTitle="Femi Popoola, MD, MS, Medical Doctor."
@@ -25,7 +25,7 @@ const AboutPage = () => {
             btnLink="/appointment"
           />
         </div>
-        <div className="relative w-full md:w-[610px] h-[400px] md:h-[655px] flex items-end justify-end ">
+        <div className="relative w-full xl:w-[610px] h-[400px] md:h-[655px] flex items-end justify-end ">
           <Image
             fill
             src="https://res.cloudinary.com/demw7uh0v/image/upload/v1705424856/Graceland%20Psychiatry%20web%20design/Dr_Femi_picture_jnjczc.jpg"

@@ -85,23 +85,30 @@ const Navbar = ({ transparent }: NavbarProps) => {
       }`}
     >
       <Logo transparent={transparent} sticky={sticky} />
-      <div className="hidden lg:flex ">
+      <div className="hidden xl:flex ">
         <NavContent
           transparent={transparent}
           otherClasses={`flex gap-[20px] mmd:gap-[40px] lg:gap-[60px]`}
           sticky={sticky}
         />
       </div>
-      <div className="flex items-center justify-center lg:hidden">
-        <Button
-          variant="outline"
-          size="lg"
-          className={`ml-auto xl:flex hidden rounded-[200px] bg-transparent font-archivo body-medium ${
-            transparent ? "border-white text-white" : "border-black text-black"
-          }`}
+      <div className="flex items-center justify-center ">
+        <Link
+          target="_blank"
+          href="https://phr.charmtracker.com/login.sas?FACILITY_ID=6272ed02550f148ad5039bdc4d23fede7640ec47ce4b24b62e62fe42203ae47d7a68c4657f2ee8b2"
         >
-          Patient Portal
-        </Button>
+          <Button
+            variant="outline"
+            size="lg"
+            className={`ml-auto xl:flex hidden rounded-[200px] bg-transparent font-archivo body-medium ${
+              transparent
+                ? "border-white text-white"
+                : "border-black text-black"
+            }`}
+          >
+            Patient Portal
+          </Button>
+        </Link>
         <div className="">
           <MobileNav sticky={sticky} transparent={!transparent} />
         </div>

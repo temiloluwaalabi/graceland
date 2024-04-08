@@ -40,7 +40,7 @@ const Hero = ({ nextSectionRef }: ScrollDownIconProps) => {
           variants={stagger}
           initial="hidden"
           animate="visible"
-          className="flex flex-row items-center justify-center gap-x-[18.174px] mmd:gap-x-10 gap-y-4 mt-1"
+          className="flex flex-row items-center justify-center gap-x-[18.174px] mmd:gap-x-10 gap-y-4 mt-6"
         >
           <motion.div
             variants={fadeInUp}
