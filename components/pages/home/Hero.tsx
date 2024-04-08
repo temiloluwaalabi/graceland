@@ -2,7 +2,7 @@
 import CustomButton from "@/components/shared/CustomButton";
 import Heading from "@/components/shared/Heading";
 import useSmoothScroll from "@/hooks/useSmoothScroll";
-import { ChevronDown, PhoneCallIcon } from "lucide-react";
+import { ChevronDown, MailCheckIcon, PhoneCallIcon } from "lucide-react";
 import Image from "next/image";
 import { motion } from "framer-motion";
 import { fadeInUp, stagger, staggerChildren } from "@/lib/animations/variants";
@@ -50,7 +50,8 @@ const Hero = ({ nextSectionRef }: ScrollDownIconProps) => {
               title="Book an Appointment"
               btnLink="contact"
               btnClass="bg-primary-500 text-white"
-              icon={PhoneCallIcon}
+              icon={MailCheckIcon}
+              showIcon
             />
           </motion.div>
           <motion.div variants={fadeInUp} transition={{ duration: 0.6 }}>

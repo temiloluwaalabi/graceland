@@ -18,7 +18,7 @@ const Services = () => {
   // }, [controls, inView]);
 
   return (
-    <motion.section className="padding">
+    <motion.section className="padding pt-10">
       <motion.div className="flex flex-col justify-center items-center gap-5">
         <motion.div
           initial={{ opacity: 0, y: 20 }}

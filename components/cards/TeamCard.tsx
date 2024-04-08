@@ -31,7 +31,7 @@ const TeamCard = ({ image, name, position, occu, occuTwo }: TeamCardProps) => {
           transition={{ duration: 0.6 }}
           className="text-[25px] xxs:text-[17px] sx:text-[22px] xs:text-[25px] sm:text-[28px]  font-semibold leading-[1.1em]"
         >
-          {name} <span className="text-[14px]">{position}</span>
+          {name}, {position}
         </motion.h3>
         <>
           <motion.h6

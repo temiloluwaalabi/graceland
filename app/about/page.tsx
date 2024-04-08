@@ -11,7 +11,7 @@ const AboutPage = () => {
         <div className="flex-1">
           <TextBox
             textTitle="Femi Popoola, MD, MS, Medical Director."
-            titleClass="mr-4 mmd:mr-8 xl:mr-28 max-w-[80%] h3-bold"
+            titleClass="mr-4 mmd:mr-8 xl:mr-28 max-w-[85%] mmd:max-w-[65%] h3-bold"
             descClass="mr-8 mmd:mr-8 xl:mr-28"
             textDesc={`Graceland Psychiatry is a team of Physician Psychiatrists,
           Physician Assistants, Psychiatric Nurse Practitioners and
@@ -25,7 +25,7 @@ const AboutPage = () => {
             btnLink="/contact"
           />
         </div>
-        <div className="relative w-full xl:w-[610px] h-[400px] md:h-[655px] flex items-end justify-end ">
+        <div className="relative w-full xl:w-[610px] h-[250px] xxs:h-[300px] sm:h-[400px] md:h-[655px] flex items-end justify-end ">
           <Image
             fill
             src="https://res.cloudinary.com/demw7uh0v/image/upload/v1705424856/Graceland%20Psychiatry%20web%20design/Dr_Femi_picture_jnjczc.jpg"
