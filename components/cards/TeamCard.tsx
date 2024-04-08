@@ -29,9 +29,9 @@ const TeamCard = ({ image, name, position, occu, occuTwo }: TeamCardProps) => {
           whileInView="visible"
           viewport={{ once: true }}
           transition={{ duration: 0.6 }}
-          className="text-[30px] xxs:text-[17px] sx:text-[22px] xs:text-[28px] sm:text-[32px]  font-semibold leading-[1.1em]"
+          className="text-[25px] xxs:text-[17px] sx:text-[22px] xs:text-[25px] sm:text-[28px]  font-semibold leading-[1.1em]"
         >
-          {name} <span className="text-[16px]">{position}</span>
+          {name} <span className="text-[14px]">{position}</span>
         </motion.h3>
         <>
           <motion.h6

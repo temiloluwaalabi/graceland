@@ -11,6 +11,8 @@ import {
   MailIcon,
   MapPinIcon,
   PhoneCallIcon,
+  PhoneIncomingIcon,
+  Printer,
 } from "lucide-react";
 
 const Footer = () => {
@@ -35,6 +37,21 @@ const Footer = () => {
           className="flex flex-col gap-5 px-2 col-span-6 md:col-span-4 lg:col-span-6 "
         >
           <h4 className="text-primary-500 h6-semibold">Contact</h4>
+          <div className="flex gap-2">
+            <MailIcon className="text-primary-500 shrink-0" />
+            <Link
+              className="text-white link-medium cursor-pointer hover:brightness-75 mr-4"
+              href="mailto:contact@gracelandpsychiatry.com"
+            >
+              <p
+                style={{
+                  overflowWrap: "anywhere",
+                }}
+              >
+                contact@gracelandpsychiatry.com
+              </p>
+            </Link>
+          </div>
           <div className="flex flex-col gap-5">
             <div className="flex gap-2">
               <PhoneCallIcon className="text-primary-500 shrink-0" />
@@ -44,22 +61,15 @@ const Footer = () => {
                 </Link>
               </p>
             </div>
-
             <div className="flex gap-2">
-              <MailIcon className="text-primary-500 shrink-0" />
-              <Link
-                className="text-white link-medium cursor-pointer hover:brightness-75 mr-4"
-                href="mailto:contact@gracelandpsychiatry.com"
-              >
-                <p
-                  style={{
-                    overflowWrap: "anywhere",
-                  }}
-                >
-                  contact@gracelandpsychiatry.com
-                </p>
-              </Link>
+              <Printer className="text-primary-500 shrink-0" />
+              <p className="link-medium text-primary-500 cursor-pointer hover:brightness-75">
+                <Link className="text-white" href="tel:+17262011558">
+                  726-201-1558
+                </Link>
+              </p>
             </div>
+
             <div className="flex flex-col gap-1">
               <p className="text-primary-500 underline text-lg">Texas</p>
               <div className="flex gap-2">
@@ -107,7 +117,7 @@ const Footer = () => {
             transition={{ duration: 0.6 }}
             className="link-medium"
           >
-            © 2023 GraceLand Psychiatry. All Rights Reserved.
+            © 2024 GraceLand Psychiatry. All Rights Reserved.
           </motion.p>
           <motion.div
             variants={delayedFadeInUp}

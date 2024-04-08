@@ -10,7 +10,7 @@ const AboutPage = () => {
       <Container extraClass="flex flex-col-reverse xl:flex-row items-center justify-between gap-8">
         <div className="flex-1">
           <TextBox
-            textTitle="Femi Popoola, MD, MS, Medical Doctor."
+            textTitle="Femi Popoola, MD, MS, Medical Director."
             titleClass="mr-4 mmd:mr-8 xl:mr-28 h1-bold"
             descClass="mr-8 mmd:mr-8 xl:mr-28"
             textDesc={`Graceland Psychiatry is a team of Physician Psychiatrists,
