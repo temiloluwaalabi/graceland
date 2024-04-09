@@ -14,7 +14,7 @@ const archivo = Archivo({
 
 export const metadata: Metadata = {
   title: "Graceland Psychiatry",
-  metadataBase: new URL("https://gracelandpsychiatry.vercel.app"),
+  metadataBase: new URL("https://www.gracelandpsychiatry.com/"),
   keywords: ["Graceland psychiatry", "mental health", "psychaitry"],
   referrer: "origin-when-cross-origin",
   authors: [{ name: "Graceland Psychiatry" }],
@@ -50,9 +50,9 @@ export const metadata: Metadata = {
       "max-snippet": -1,
     },
   },
-  // icons: {
-  //   icon: "/assets/images/site-logo.svg",
-  // },
+  icons: {
+    icon: "/assets/images/site-logo.png",
+  },
 };
 
 export default function RootLayout({
