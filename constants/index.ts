@@ -175,6 +175,24 @@ export const TeamMembers = [
       "https://res.cloudinary.com/demw7uh0v/image/upload/v1705762871/Graceland%20Psychiatry%20web%20design/brewer_ccnc0b.png",
   },
   {
+    name: "David Mauro",
+    position: "MD",
+    occu: "Board-Certified General Psychiatrist",
+    occuTwo: "",
+
+    image:
+      "https://res.cloudinary.com/demw7uh0v/image/upload/v1712471390/PHOTO-2024-02-21-17-31-58_kjgdu8.jpg",
+  },
+  {
+    name: "Michael Davis",
+    position: "MSN, PMHNP-BC",
+    occu: "PA-C, M.S. CAQ (Psychiatry)",
+    occuTwo: "",
+
+    image:
+      "https://res.cloudinary.com/demw7uh0v/image/upload/v1705762850/Graceland%20Psychiatry%20web%20design/michael_nhzwde.png",
+  },
+  {
     name: "Jordan Davis",
     position: "MSN, PMHNP-BC",
     occu: "Psychiatric Nurse Practitioner",
@@ -182,6 +200,25 @@ export const TeamMembers = [
 
     image:
       "https://res.cloudinary.com/demw7uh0v/image/upload/v1705762848/Graceland%20Psychiatry%20web%20design/davis_fzhsrr.png",
+  },
+
+  {
+    name: "Taiwo Okubanjo",
+    position: "PMHNP-BC, FNP-BC, APRN",
+    occu: "Psychiatric Nurse Practitioner",
+    occuTwo: "",
+
+    image:
+      "https://res.cloudinary.com/demw7uh0v/image/upload/v1712670319/Taiwo_Okubanjo_ymytxn.jpg",
+  },
+  {
+    name: "Jerilyn Brown",
+    position: "PMHNP-BC, APRN    ",
+    occu: "Psychiatric Nurse Practitioner    ",
+    occuTwo: "",
+
+    image:
+      "https://res.cloudinary.com/demw7uh0v/image/upload/v1712441840/IMG_5416_i58xjx.jpg",
   },
   {
     name: "Raquel Vallejo-Moore",
@@ -191,15 +228,6 @@ export const TeamMembers = [
 
     image:
       "https://res.cloudinary.com/demw7uh0v/image/upload/v1705762869/Graceland%20Psychiatry%20web%20design/98de07d34d91289abafd39b5d8875ca2_lvsfdm.png",
-  },
-  {
-    name: "Taiwo Okubanjo",
-    position: "PMHNP-BC, FNP-BC, APRN",
-    occu: "Psychiatric Nurse Practitioner",
-    occuTwo: "",
-
-    image:
-      "https://res.cloudinary.com/demw7uh0v/image/upload/v1712670319/Taiwo_Okubanjo_ymytxn.jpg",
   },
   {
     name: "Rodney Ho",
@@ -217,33 +245,6 @@ export const TeamMembers = [
   //   image:
   //     "https://res.cloudinary.com/demw7uh0v/image/upload/v1705761652/Graceland%20Psychiatry%20web%20design/steve_r2mf7p.png",
   // },
-  {
-    name: "Michael Davis",
-    position: "MSN, PMHNP-BC",
-    occu: "PA-C, M.S. CAQ (Psychiatry)",
-    occuTwo: "",
-
-    image:
-      "https://res.cloudinary.com/demw7uh0v/image/upload/v1705762850/Graceland%20Psychiatry%20web%20design/michael_nhzwde.png",
-  },
-  {
-    name: "David Mauro",
-    position: "MD",
-    occu: "Board-Certified General Psychiatrist",
-    occuTwo: "",
-
-    image:
-      "https://res.cloudinary.com/demw7uh0v/image/upload/v1712471390/PHOTO-2024-02-21-17-31-58_kjgdu8.jpg",
-  },
-  {
-    name: "Jerilyn Brown",
-    position: "PMHNP-BC, APRN    ",
-    occu: "Psychiatric Nurse Practitioner    ",
-    occuTwo: "",
-
-    image:
-      "https://res.cloudinary.com/demw7uh0v/image/upload/v1712441840/IMG_5416_i58xjx.jpg",
-  },
 ];
 
 export const ServicesContent = [
