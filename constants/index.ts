@@ -199,7 +199,7 @@ export const TeamMembers = [
     occuTwo: "",
 
     image:
-      "https://res.cloudinary.com/demw7uh0v/image/upload/v1705761680/Graceland%20Psychiatry%20web%20design/taiwo_srl56b.png",
+      "https://res.cloudinary.com/demw7uh0v/image/upload/v1712670319/Taiwo_Okubanjo_ymytxn.jpg",
   },
   {
     name: "Rodney Ho",

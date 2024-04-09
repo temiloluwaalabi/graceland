@@ -11,7 +11,7 @@ const AboutPage = () => {
         <div className="flex-1">
           <TextBox
             textTitle="Femi Popoola, MD, MS, Medical Director."
-            titleClass="mr-4 mmd:mr-8 xl:mr-28 max-w-[85%] mmd:max-w-[65%] h3-bold"
+            titleClass="mr-4 mmd:mr-8 xl:mr-28 max-w-[85%] mmd:max-w-[70%] xl:max-w-[75%] h3-bold"
             descClass="mr-8 mmd:mr-8 xl:mr-28"
             textDesc={`Graceland Psychiatry is a team of Physician Psychiatrists,
           Physician Assistants, Psychiatric Nurse Practitioners and
