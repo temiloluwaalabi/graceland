@@ -3,7 +3,7 @@ import { delayedFadeInUp, fadeInUp } from "@/lib/animations/variants";
 import { motion } from "framer-motion";
 interface TeamCardProps {
   name: string;
-  position: string;
+  position?: string;
   occu?: string;
   occuTwo?: string;
   image: string;
@@ -31,7 +31,8 @@ const TeamCard = ({ image, name, position, occu, occuTwo }: TeamCardProps) => {
           transition={{ duration: 0.6 }}
           className="text-[25px] xxs:text-[17px] sx:text-[22px] xs:text-[25px] sm:text-[28px]  font-semibold leading-[1.1em]"
         >
-          {name}, {position}
+          {name}
+          {position && `, ${position}`}
         </motion.h3>
         <>
           <motion.h6

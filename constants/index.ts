@@ -185,9 +185,9 @@ export const TeamMembers = [
   },
   {
     name: "Michael Davis",
-    position: "MSN, PMHNP-BC",
+    // position: "",
     occu: "PA-C, M.S. CAQ (Psychiatry)",
-    occuTwo: "",
+    // occuTwo: "",
 
     image:
       "https://res.cloudinary.com/demw7uh0v/image/upload/v1705762850/Graceland%20Psychiatry%20web%20design/michael_nhzwde.png",
@@ -200,6 +200,15 @@ export const TeamMembers = [
 
     image:
       "https://res.cloudinary.com/demw7uh0v/image/upload/v1705762848/Graceland%20Psychiatry%20web%20design/davis_fzhsrr.png",
+  },
+  {
+    name: "Joyce Sanni",
+    // position: "",
+    occu: "Psychiatric Nurse Practitioner",
+    // occuTwo: "",
+
+    image:
+      "https://res.cloudinary.com/demw7uh0v/image/upload/v1719614101/WhatsApp_Image_2024-06-28_at_22.40.17_eebdeb61_duqjet.jpg",
   },
 
   {
