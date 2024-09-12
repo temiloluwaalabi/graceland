@@ -187,7 +187,7 @@ export const TeamMembers = [
     name: "Michael Davis",
     // position: "",
     occu: "PA-C, M.S. CAQ (Psychiatry)",
-    // occuTwo: "",
+    occuTwo: "Psychiatric Physician Assistant",
 
     image:
       "https://res.cloudinary.com/demw7uh0v/image/upload/v1705762850/Graceland%20Psychiatry%20web%20design/michael_nhzwde.png",
@@ -239,13 +239,13 @@ export const TeamMembers = [
       "https://res.cloudinary.com/demw7uh0v/image/upload/v1705762869/Graceland%20Psychiatry%20web%20design/98de07d34d91289abafd39b5d8875ca2_lvsfdm.png",
   },
   {
-    name: "Rodney Ho",
-    position: "PH.D., PA-C",
-    occu: "Psychiatric Physician Assistant",
-    occuTwo: "",
+    name: "Chelsea Bates, LPC",
+    // position: "Therapist",
+    occu: "Therapist",
+    // occuTwo: "",
 
     image:
-      "https://res.cloudinary.com/demw7uh0v/image/upload/v1707676445/0515868e67e4161b47fb51d9c2c8dad4_vmx1wb.jpg",
+      "https://res.cloudinary.com/demw7uh0v/image/upload/v1726137648/Graceland%20Psychiatry%20web%20design/IMG_9116_yija5r.jpg",
   },
   // {
   //   name: "Steve Erimwioghae",
@@ -258,7 +258,17 @@ export const TeamMembers = [
 
 export const ServicesContent = [
   {
-    background: "black",
+    background: "#141D3C",
+    title: "Interventional Psychiatry",
+    desc: "Explore advanced treatments in Interventional Psychiatry, offering new hope for complex mental health challenges at Graceland Psychiatry.",
+    otherClasses: "bg-primary-500 text-white",
+    showbtn: true,
+    serviceLink: "/services/interventional-psychiatry",
+    image:
+      "https://res.cloudinary.com/demw7uh0v/image/upload/v1726128418/Graceland%20Psychiatry%20web%20design/interventional-psychiatry-1600x732_bin8t7.jpg",
+  },
+  {
+    background: "#00739D",
     title: "Psychiatric Evaluation and Testing",
     desc: "We specialize in conducting thorough psychiatric evaluation for children and adults",
     otherClasses: "bg-primary-500 text-white",
@@ -266,6 +276,16 @@ export const ServicesContent = [
     serviceLink: "/services/psychiatric-evaluation-and-testing",
     image:
       "https://res.cloudinary.com/demw7uh0v/image/upload/v1705763675/Graceland%20Psychiatry%20web%20design/5ab6f78a0c23f23ab0baa346428f2817_xaokvy.png",
+  },
+  {
+    background: "#5A759B",
+    title: "Brainview NeuralScan Testing",
+    desc: "What if you were wrongly diagnosed? At Graceland, we employ EEG brain testing to identify biological markers of psychiatric disorders. This improves our diagnostic accuracy and assists us in better understanding how your brain works.",
+    otherClasses: "bg-primary-500 text-white",
+
+    serviceLink: "/services/psychiatric-evaluation-and-testing",
+    image:
+      "https://res.cloudinary.com/demw7uh0v/image/upload/v1726128412/Graceland%20Psychiatry%20web%20design/7xm.xyz310439_udh8k9.jpg",
   },
   {
     background: "#00ACEA",
@@ -287,41 +307,60 @@ export const ServicesContent = [
       "https://res.cloudinary.com/demw7uh0v/image/upload/v1705762899/Graceland%20Psychiatry%20web%20design/cf127f4bf2a83ff60de69330b6576ba8_j0rtdc.png",
   },
   {
-    background: "#D1A101",
+    background: "#338AD4",
     title: "Vitamins and Supplements",
     desc: "We recommend vitamins and supplements that may be helpful as adjuncts in the treatment of certain mental health disorders",
-    otherClasses: "bg-white text-[#FFC400]",
+    otherClasses: "bg-white text-[#338AD4]",
     showbtn: true,
     serviceLink: "/services/vitamins-and-supplements",
     image:
       "https://res.cloudinary.com/demw7uh0v/image/upload/v1705761539/Graceland%20Psychiatry%20web%20design/fdaf735a2ad7e993bfc65c58d5ee591d_cpqmro.png",
   },
+
   {
-    background: "#999",
-    title: "Telehealth",
-    desc: "You may choose to see your doctor from the comfort of your home by taking advantage of our virtual  option",
-    otherClasses: "bg-white text-[#999]",
-    serviceLink: "/services/telehealth",
-    image:
-      "https://res.cloudinary.com/demw7uh0v/image/upload/v1705762872/Graceland%20Psychiatry%20web%20design/b2f649c0d4108587199160130c342855_h6xfub.png",
-  },
-  {
-    background: "#FF4500",
+    background: "#45ABD0",
     title: "TMS Therapy",
     desc: "TMS Therapy is a neuromodulation treatment for patients suffering from treatment-resistant depression",
-    otherClasses: "bg-white text-[#FF4500]",
+    otherClasses: "bg-white text-[#45ABD0]",
     serviceLink: "/services/tms-therapy",
     image:
       "https://res.cloudinary.com/demw7uh0v/image/upload/v1705423830/Graceland%20Psychiatry%20web%20design/Landing%20page%20images/tms_atw0vk.jpg",
   },
   {
-    background: "#0C6",
+    background: "#3F6282",
+    title: "Rejoyn",
+    desc: "The first and only FDA- approved prescription app for the treatment of depression.",
+    otherClasses: "bg-white text-[#3F6282]",
+    serviceLink: "/services/telehealth",
+    image:
+      "https://res.cloudinary.com/demw7uh0v/image/upload/v1726128412/Graceland%20Psychiatry%20web%20design/7xm.xyz229417_vraine.jpg",
+  },
+  {
+    background: "#325E89",
     title: "Spravato Nasal Spray",
     desc: "Intranasal Esketamine for rapid resolution of treatment-resistant depression and suicidal thoughts",
-    otherClasses: "bg-white text-[#0C6]",
+    otherClasses: "bg-white text-[#325E89]",
     showbtn: true,
     serviceLink: "https://www.spravato.com/",
     image:
       "https://res.cloudinary.com/demw7uh0v/image/upload/v1705763688/Graceland%20Psychiatry%20web%20design/316ef21a010a5c4d0bf0ddb9102e8997_vlqroc.png",
+  },
+  {
+    background: "#43707E",
+    title: "Ketamine",
+    desc: "Administered in-office for the treatment of depression, anxiety and PTSD.",
+    otherClasses: "bg-white text-[#43707E]",
+    serviceLink: "/services/telehealth",
+    image:
+      "https://res.cloudinary.com/demw7uh0v/image/upload/v1726128413/Graceland%20Psychiatry%20web%20design/7xm.xyz591440_xzla7e.jpg",
+  },
+  {
+    background: "#22374B",
+    title: "MDMA-Assisted Psychotherapy",
+    desc: "MDMA used alongside psychological intervention can be helpful in moderate or severe PTSD.",
+    otherClasses: "bg-white text-[#22374B]",
+    serviceLink: "/services/telehealth",
+    image:
+      "https://res.cloudinary.com/demw7uh0v/image/upload/v1726128411/Graceland%20Psychiatry%20web%20design/7xm.xyz731021_hy08o3.jpg",
   },
 ];

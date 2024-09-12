@@ -19,7 +19,7 @@ const TeamCard = ({ image, name, position, occu, occuTwo }: TeamCardProps) => {
   return (
     <div
       style={divStyle}
-      className={`w-full h-[380px] sx:h-[441px] mmd:h-[520px] rounded-[57.279px] flex p-6 md:p-10  items-end text-white relative`}
+      className={`w-full h-[380px] sx:h-[441px] mmd:h-[550px] rounded-[57.279px] flex p-6 md:p-10  items-end text-white relative`}
     >
       <div className="w-full h-full absolute top-0 left-0 bg-gradient-to-b from-transparent via-transparent to-black bg-opacity-0 rounded-[57.279px]" />
       <div className=" flex flex-col gap-[10px] z-10 w-full">
