@@ -4,6 +4,7 @@ interface LogoProps {
   transparent?: boolean;
   sticky?: boolean;
 }
+//
 const Logo = ({ transparent, sticky }: LogoProps) => {
   let newLogoPath;
   if (sticky) {
