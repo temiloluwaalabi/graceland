@@ -203,7 +203,7 @@ export const TeamMembers = [
   },
   {
     name: "Joyce Sanni",
-    // position: "",
+    position: "MSN, APRN, PMHNP-BC",
     occu: "Psychiatric Nurse Practitioner",
     // occuTwo: "",
 
