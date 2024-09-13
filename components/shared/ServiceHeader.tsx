@@ -2,12 +2,21 @@
 import { fadeInUp } from "@/lib/animations/variants";
 import Container from "./Container";
 import { motion } from "framer-motion";
+import CustomButton from "./CustomButton";
+import { MailCheckIcon, PhoneCallIcon } from "lucide-react";
 interface ServiceHeaderProps {
   title: string;
   backgroundImage: string;
+  desc?: string;
+  btn?: boolean;
 }
 
-const ServiceHeader = ({ title, backgroundImage }: ServiceHeaderProps) => {
+const ServiceHeader = ({
+  title,
+  backgroundImage,
+  desc,
+  btn,
+}: ServiceHeaderProps) => {
   const divStyle = {
     backgroundImage: `url(${backgroundImage})`,
     backgroundColor: "rgba(211, 211, 211, 0.5)", // Light gray with 50% opacity
@@ -18,10 +27,10 @@ const ServiceHeader = ({ title, backgroundImage }: ServiceHeaderProps) => {
   return (
     <Container extraClass="">
       <div
-        className="h-[250px] sm:h-[380px] mmd:h-[507px] rounded-[56px] flex items-center justify-center px-[15px] relative"
+        className="h-full sm:h-[380px] mmd:h-[507px] rounded-[56px] flex flex-col gap-4 items-center justify-center px-[15px] py-[20px] relative"
         style={divStyle}
       >
-        <div className="w-full h-full absolute top-0 left-0 bg-gradient-to-r from-[rgba(0,0,0,0.60)] rounded-[56px] to-[rgba(0,0,0,0.41)]" />
+        <div className="w-full h-full  absolute top-0 left-0 bg-gradient-to-r from-[rgba(0,0,0,0.60)] rounded-[56px] to-[rgba(0,0,0,0.41)]" />
         <motion.h1
           variants={fadeInUp}
           initial="hidden"
@@ -32,6 +41,27 @@ const ServiceHeader = ({ title, backgroundImage }: ServiceHeaderProps) => {
         >
           {title}
         </motion.h1>
+        {desc && (
+          <motion.p
+            variants={fadeInUp}
+            initial="hidden"
+            whileInView="visible"
+            viewport={{ once: true }}
+            transition={{ duration: 0.9 }}
+            className="base-medium text-center text-white z-10 max-w-prose"
+          >
+            {desc}
+          </motion.p>
+        )}
+        {btn && (
+          <CustomButton
+            title="Book an Appointment"
+            btnLink="contact"
+            btnClass="bg-primary-500 text-white mt-4"
+            icon={MailCheckIcon}
+            showIcon
+          />
+        )}
       </div>
     </Container>
   );

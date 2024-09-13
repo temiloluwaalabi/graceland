@@ -33,6 +33,13 @@ export const servicesContent: ServicesProps[] = [
   },
   {
     icon: "https://res.cloudinary.com/demw7uh0v/image/upload/v1705761644/Graceland%20Psychiatry%20web%20design/neuro_hlogzx.png",
+    BoxTitle: "BrainView NeuralScan Testing",
+    boxDesc:
+      "What if you were wrongly diagnosed? At Graceland, we employ EEG brain testing to identify biological markers of psychiatric disorders.",
+    serviceLink: "/services/brainview-neuralscan-testing",
+  },
+  {
+    icon: "https://res.cloudinary.com/demw7uh0v/image/upload/v1705761644/Graceland%20Psychiatry%20web%20design/neuro_hlogzx.png",
     BoxTitle: "Neuropsychological Testing For ADHD",
     boxDesc:
       "We offer ADHD testing service through complete psychiatric evaluation and neuropsychological testing and T.O.V.A",
@@ -72,6 +79,27 @@ export const servicesContent: ServicesProps[] = [
     boxDesc:
       "Intranasal Esketamine for rapid resolution of treatment-resistant depression and suicidal thoughts",
     serviceLink: "/services/spravato",
+  },
+  {
+    icon: "https://res.cloudinary.com/demw7uh0v/image/upload/v1705761648/Graceland%20Psychiatry%20web%20design/spravato_okyddp.png",
+    BoxTitle: "Ketamine",
+    boxDesc:
+      "Administered in-office for the treatment of depression, anxiety and PTSD. ",
+    serviceLink: "/services/ketamine",
+  },
+  {
+    icon: "https://res.cloudinary.com/demw7uh0v/image/upload/v1705761648/Graceland%20Psychiatry%20web%20design/spravato_okyddp.png",
+    BoxTitle: "Rejoyn",
+    boxDesc:
+      "The first and only FDA-approved prescription app for the treatment of depression.  ",
+    serviceLink: "/services/rejoyn",
+  },
+  {
+    icon: "https://res.cloudinary.com/demw7uh0v/image/upload/v1705761648/Graceland%20Psychiatry%20web%20design/spravato_okyddp.png",
+    BoxTitle: "MDMA-Assisted Psychotherapy",
+    boxDesc:
+      "MDMA used alongside psychological intervention can be helpful in moderate or severe PTSD.",
+    serviceLink: "/services/mdma-assisted-psychotherapy",
   },
 ];
 
@@ -257,16 +285,16 @@ export const TeamMembers = [
 ];
 
 export const ServicesContent = [
-  {
-    background: "#141D3C",
-    title: "Interventional Psychiatry",
-    desc: "Explore advanced treatments in Interventional Psychiatry, offering new hope for complex mental health challenges at Graceland Psychiatry.",
-    otherClasses: "bg-primary-500 text-white",
-    showbtn: true,
-    serviceLink: "/services/interventional-psychiatry",
-    image:
-      "https://res.cloudinary.com/demw7uh0v/image/upload/v1726128418/Graceland%20Psychiatry%20web%20design/interventional-psychiatry-1600x732_bin8t7.jpg",
-  },
+  // {
+  //   background: "#141D3C",
+  //   title: "Interventional Psychiatry",
+  //   desc: "Explore advanced treatments in Interventional Psychiatry, offering new hope for complex mental health challenges at Graceland Psychiatry.",
+  //   otherClasses: "bg-primary-500 text-white",
+  //   showbtn: true,
+  //   serviceLink: "/services/interventional-psychiatry",
+  //   image:
+  //     "https://res.cloudinary.com/demw7uh0v/image/upload/v1726128418/Graceland%20Psychiatry%20web%20design/interventional-psychiatry-1600x732_bin8t7.jpg",
+  // },
   {
     background: "#00739D",
     title: "Psychiatric Evaluation and Testing",
@@ -362,5 +390,14 @@ export const ServicesContent = [
     serviceLink: "/services/telehealth",
     image:
       "https://res.cloudinary.com/demw7uh0v/image/upload/v1726128411/Graceland%20Psychiatry%20web%20design/7xm.xyz731021_hy08o3.jpg",
+  },
+  {
+    background: "#141D3C",
+    title: "BrainView NeuralScan Testing",
+    desc: "What if you were wrongly diagnosed? At Graceland, we employ EEG brain testing to identify biological markers of psychiatric disorders. This improves our diagnostic accuracy and assists us in better understanding how your brain works.",
+    otherClasses: "bg-white text-[#22374B]",
+    serviceLink: "/services/brainview-neuralscan-testing",
+    image:
+      "https://res.cloudinary.com/demw7uh0v/image/upload/v1726264544/Graceland%20Psychiatry%20web%20design/7xm.xyz420273_e4zfkm.jpg",
   },
 ];

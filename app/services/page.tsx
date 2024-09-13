@@ -4,6 +4,7 @@ import PsychiatricComp from "@/components/pages/home/PsychiatricComp";
 import CustomButton from "@/components/shared/CustomButton";
 import HeaderWrapper from "@/components/shared/HeaderWrapper";
 import PartnerImage from "@/components/shared/PartnerImage";
+import ServiceHeader from "@/components/shared/ServiceHeader";
 import TextBox from "@/components/shared/TextBox";
 import Navbar from "@/components/shared/navbar/Navbar";
 import { Separator } from "@/components/ui/separator";
@@ -44,8 +45,9 @@ const ServicesPage = () => {
           />
         </div>
       </section>
+
       <div className="flex flex-col gap-[30px] sm:gap-[50px] mmd:gap-[70px]">
-        {ServicesContent.map((service) => (
+        {ServicesContent.slice(0, 5).map((service) => (
           <div key={service.title}>
             <ServicesCard
               backgd={service.background}
@@ -59,7 +61,29 @@ const ServicesPage = () => {
           </div>
         ))}
       </div>
+      <ServiceHeader
+        title="Interventional Psychiatry"
+        btn
+        desc="Discover how cutting-edge treatments in Interventional Psychiatry are transforming lives. Our specialized approaches offer hope and healing for those facing
+complex mental health challenges. Learn more about the innovative therapies available at Graceland Psychiatry."
+        backgroundImage="https://res.cloudinary.com/demw7uh0v/image/upload/v1726128418/Graceland%20Psychiatry%20web%20design/interventional-psychiatry-1600x732_bin8t7.jpg"
+      />
 
+      <div className="flex flex-col gap-[30px] sm:gap-[50px] mmd:gap-[70px]">
+        {ServicesContent.slice(5).map((service) => (
+          <div key={service.title}>
+            <ServicesCard
+              backgd={service.background}
+              title={service.title}
+              desc={service.desc}
+              otherClasses={service.otherClasses}
+              serviceLink={service.serviceLink}
+              show={service.showbtn}
+              image={service.image}
+            />
+          </div>
+        ))}
+      </div>
       <div className="padding mt-zero">
         <Separator className="mt-[100px] bg-black" />
       </div>

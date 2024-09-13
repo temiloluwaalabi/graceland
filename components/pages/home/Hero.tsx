@@ -40,28 +40,35 @@ const Hero = ({ nextSectionRef }: ScrollDownIconProps) => {
           variants={stagger}
           initial="hidden"
           animate="visible"
-          className="flex flex-row items-center justify-center gap-x-[18.174px] mmd:gap-x-10 gap-y-4 mt-6"
+          className="flex-col flex items-center gap-8"
         >
-          <motion.div
-            variants={fadeInUp}
-            transition={{ duration: 0.6, delay: 0.9 }}
-          >
-            <CustomButton
-              title="Book an Appointment"
-              btnLink="contact"
-              btnClass="bg-primary-500 text-white"
-              icon={MailCheckIcon}
-              showIcon
-            />
-          </motion.div>
-          <motion.div variants={fadeInUp} transition={{ duration: 0.6 }}>
-            <CustomButton
-              title="Contact Us"
-              btnLink="contact"
-              btnClass="bg-transparent border border-white  text-white"
-              icon={PhoneCallIcon}
-              showIcon
-            />
+          <div className="flex flex-row items-center justify-center gap-x-[18.174px] mmd:gap-x-10 gap-y-4 mt-6">
+            <motion.div variants={fadeInUp} transition={{ duration: 0.6 }}>
+              <CustomButton
+                title="Call/Text 210-868-5901"
+                btnLink="tel:+12108685801"
+                btnClass="bg-transparent border border-white  text-white"
+                icon={PhoneCallIcon}
+                showIcon
+              />
+            </motion.div>
+            <motion.div
+              variants={fadeInUp}
+              transition={{ duration: 0.6, delay: 0.9 }}
+            >
+              <CustomButton
+                title="Book an Appointment"
+                btnLink="contact"
+                btnClass="bg-primary-500 text-white"
+                icon={MailCheckIcon}
+                showIcon
+              />
+            </motion.div>
+          </div>
+          <motion.div variants={fadeInUp} transition={{ duration: 0.12 }}>
+            <p className="text-white text-xl">
+              contact@gracelandpsychiatry.com
+            </p>
           </motion.div>
         </motion.div>
       </div>
