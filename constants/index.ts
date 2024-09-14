@@ -42,7 +42,7 @@ export const servicesContent: ServicesProps[] = [
     icon: "https://res.cloudinary.com/demw7uh0v/image/upload/v1705761644/Graceland%20Psychiatry%20web%20design/neuro_hlogzx.png",
     BoxTitle: "Neuropsychological Testing For ADHD",
     boxDesc:
-      "We offer ADHD testing service through complete psychiatric evaluation and neuropsychological testing and T.O.V.A",
+      "We offer ADHD testing service for children and adults through complete psychiatric evaluation and neuropsychological testing using T.O.V.A or BrainView NeuralScan",
     serviceLink: "/services/neuropsychological-testing-for-adhd",
   },
   {
@@ -318,7 +318,7 @@ export const ServicesContent = [
   {
     background: "#00ACEA",
     title: "Neuropsychological Testing For ADHD",
-    desc: "We offer ADHD testing service for children and adults through complete psychiatric evaluation and neuropsychological testing using T.O.V.A",
+    desc: "We offer ADHD testing service for children and adults through complete psychiatric evaluation and neuropsychological testing using T.O.V.A or BrainView NeuralScan",
     otherClasses: "bg-white text-red-900",
     showbtn: true,
     serviceLink: "/services/neuropsychological-testing-for-adhd",
