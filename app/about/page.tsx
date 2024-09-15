@@ -19,7 +19,7 @@ const AboutPage = () => {
           Navy veteran and a physician psychiatrist who is double
           board-certified in General Psychiatry and Child and
           Adolescent Psychiatry. He is known for his sound clinical
-          judgement, empathy and ability to connect with his patients.
+          judgement, empathy and ability to connect with his patients. Our Physicians at Graceland are board-certified in general psychiatry, child and adolescent psychiatry and addiction psychiatry
               `}
             btnTitle="Book an Appointment"
             btnLink="/contact"

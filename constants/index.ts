@@ -391,13 +391,13 @@ export const ServicesContent = [
     image:
       "https://res.cloudinary.com/demw7uh0v/image/upload/v1726128411/Graceland%20Psychiatry%20web%20design/7xm.xyz731021_hy08o3.jpg",
   },
-  {
-    background: "#141D3C",
-    title: "BrainView NeuralScan Testing",
-    desc: "What if you were wrongly diagnosed? At Graceland, we employ EEG brain testing to identify biological markers of psychiatric disorders. This improves our diagnostic accuracy and assists us in better understanding how your brain works.",
-    otherClasses: "bg-white text-[#22374B]",
-    serviceLink: "/services/brainview-neuralscan-testing",
-    image:
-      "https://res.cloudinary.com/demw7uh0v/image/upload/v1726264544/Graceland%20Psychiatry%20web%20design/7xm.xyz420273_e4zfkm.jpg",
-  },
+  // {
+  //   background: "#141D3C",
+  //   title: "BrainView NeuralScan Testing",
+  //   desc: "What if you were wrongly diagnosed? At Graceland, we employ EEG brain testing to identify biological markers of psychiatric disorders. This improves our diagnostic accuracy and assists us in better understanding how your brain works.",
+  //   otherClasses: "bg-white text-[#22374B]",
+  //   serviceLink: "/services/brainview-neuralscan-testing",
+  //   image:
+  //     "https://res.cloudinary.com/demw7uh0v/image/upload/v1726264544/Graceland%20Psychiatry%20web%20design/7xm.xyz420273_e4zfkm.jpg",
+  // },
 ];
