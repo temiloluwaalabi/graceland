@@ -47,7 +47,7 @@ const ServicesPage = () => {
       </section>
 
       <div className="flex flex-col gap-[30px] sm:gap-[50px] mmd:gap-[70px]">
-        {ServicesContent.slice(0, 5).map((service) => (
+        {ServicesContent.slice(0, 6).map((service) => (
           <div key={service.title}>
             <ServicesCard
               backgd={service.background}
@@ -63,6 +63,8 @@ const ServicesPage = () => {
       </div>
       <ServiceHeader
         title="Interventional Psychiatry"
+        extraClass="px-0 lg:px-[77px] my-[50px] lg:my-[100px]"
+        minExtraClass="rounded-none lg:rounded-[56px] "
         btn
         desc="Discover how cutting-edge treatments in Interventional Psychiatry are transforming lives. Our specialized approaches offer hope and healing for those facing
 complex mental health challenges. Learn more about the innovative therapies available at Graceland Psychiatry."
@@ -70,7 +72,7 @@ complex mental health challenges. Learn more about the innovative therapies avai
       />
 
       <div className="flex flex-col gap-[30px] sm:gap-[50px] mmd:gap-[70px]">
-        {ServicesContent.slice(5).map((service) => (
+        {ServicesContent.slice(6).map((service) => (
           <div key={service.title}>
             <ServicesCard
               backgd={service.background}

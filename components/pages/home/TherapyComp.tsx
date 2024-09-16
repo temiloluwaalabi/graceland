@@ -9,7 +9,7 @@ import { motion } from "framer-motion";
 import { fadeInUp, slideInLeft, slideInRight } from "@/lib/animations/variants";
 const TherapyComponent = () => {
   return (
-    <section className="padding flex flex-col lg:flex-row gap-y-[50px] gap-[13px] justify-between relative">
+    <section className="padding flex flex-col-reverse lg:flex-row gap-y-[50px] gap-[13px] justify-between relative">
       <motion.div
         variants={slideInLeft}
         initial="hidden"

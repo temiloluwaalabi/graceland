@@ -29,8 +29,7 @@ const Services = () => {
           <TitleBox
             title="Our Services"
             titleClass="h3-bold text-primary-500 text-center"
-            desc="We diagnose and treat mental health issues in children, adolescents
-            and adults."
+            desc="We offer personalized mental health services, from therapy and counseling to specialized treatment programs. Click read more to learn how we can support your well-being."
             descClass="text-center"
             alignment="flex flex-col items-center justify-center"
           />

@@ -4,11 +4,14 @@ import Container from "./Container";
 import { motion } from "framer-motion";
 import CustomButton from "./CustomButton";
 import { MailCheckIcon, PhoneCallIcon } from "lucide-react";
+import { cn } from "@/lib/utils";
 interface ServiceHeaderProps {
   title: string;
   backgroundImage: string;
   desc?: string;
   btn?: boolean;
+  extraClass?: string;
+  minExtraClass?: string;
 }
 
 const ServiceHeader = ({
@@ -16,6 +19,8 @@ const ServiceHeader = ({
   backgroundImage,
   desc,
   btn,
+  extraClass,
+  minExtraClass,
 }: ServiceHeaderProps) => {
   const divStyle = {
     backgroundImage: `url(${backgroundImage})`,
@@ -25,9 +30,12 @@ const ServiceHeader = ({
     backgroundRepeat: "no-repeat",
   };
   return (
-    <Container extraClass="">
+    <Container extraClass={cn("", extraClass)}>
       <div
-        className="h-full sm:h-[380px] mmd:h-[507px] rounded-[56px] flex flex-col gap-4 items-center justify-center px-[15px] py-[20px] relative"
+        className={cn(
+          "h-full sm:h-[380px] mmd:h-[507px] rounded-[56px] flex flex-col gap-4 items-center justify-center px-[15px] py-[20px] relative",
+          minExtraClass
+        )}
         style={divStyle}
       >
         <div className="w-full h-full  absolute top-0 left-0 bg-gradient-to-r from-[rgba(0,0,0,0.60)] rounded-[56px] to-[rgba(0,0,0,0.41)]" />

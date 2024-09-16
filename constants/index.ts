@@ -275,6 +275,15 @@ export const TeamMembers = [
     image:
       "https://res.cloudinary.com/demw7uh0v/image/upload/v1726137648/Graceland%20Psychiatry%20web%20design/IMG_9116_yija5r.jpg",
   },
+  {
+    name: "Amanda Berry, MSN",
+    position: "APRN, PMHNP-BC",
+    occu: "Psychiatric Nurse Practitioner",
+    occuTwo: "",
+
+    image:
+      "https://res.cloudinary.com/demw7uh0v/image/upload/v1726510637/Graceland%20Psychiatry%20web%20design/IMG_7868_d99tcs.jpg",
+  },
   // {
   //   name: "Steve Erimwioghae",
   //   position: "MSN, PMHNP-BC",
@@ -343,6 +352,16 @@ export const ServicesContent = [
     serviceLink: "/services/vitamins-and-supplements",
     image:
       "https://res.cloudinary.com/demw7uh0v/image/upload/v1705761539/Graceland%20Psychiatry%20web%20design/fdaf735a2ad7e993bfc65c58d5ee591d_cpqmro.png",
+  },
+  {
+    background: "#265580",
+    title: "Telehealth",
+    desc: "You may choose to see your doctor from the comfort of your home by taking advantage of our virtual tele health option",
+    otherClasses: "bg-white text-[#338AD4]",
+    showbtn: true,
+    serviceLink: "/services/telehealth",
+    image:
+      "https://res.cloudinary.com/demw7uh0v/image/upload/v1705762872/Graceland%20Psychiatry%20web%20design/b2f649c0d4108587199160130c342855_h6xfub.png",
   },
 
   {
