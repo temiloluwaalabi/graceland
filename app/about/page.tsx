@@ -13,13 +13,19 @@ const AboutPage = () => {
             textTitle="Femi Popoola, MD, MS, Medical Director."
             titleClass="mr-4 mmd:mr-8 xl:mr-28 max-w-[85%] mmd:max-w-[70%] xl:max-w-[75%] 2xl:max-w-[65%] h3-bold"
             descClass="mr-8 mmd:mr-8 xl:mr-28"
-            textDesc={`Graceland Psychiatry is a team of Physician Psychiatrists,
-          Physician Assistants, Psychiatric Nurse Practitioners and
-          Nurses led by Femi Popoola, MD, MS. He is a United States
-          Navy veteran and a physician psychiatrist who is double
-          board-certified in General Psychiatry and Child and
-          Adolescent Psychiatry. He is known for his sound clinical
-          judgement, empathy and ability to connect with his patients. Our Physicians at Graceland are board-certified in general psychiatry, child and adolescent psychiatry and addiction psychiatry
+            textDesc={`Graceland Psychiatry is a team of Physicans,
+Physician Assistants, Nurses, Psychiatric Nurse 
+Practitioners and Therapists led by Femi Popoola,
+MD, MS. He is a United States Navy veteran and
+a physician psychiatrist who is double board - 
+certified in General Psychiatry and Child and 
+Adolescent Psychiatry.  He is known for his
+sound clinical judgement, empathy and ability
+to connect with his patients.
+ 
+Our Physicians at Graceland are board-certified
+in General Psychiatry, Child and Adolescent
+Psychiatry, and Addiction Psychiatry.
               `}
             btnTitle="Book an Appointment"
             btnLink="/contact"
