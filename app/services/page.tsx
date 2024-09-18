@@ -63,8 +63,8 @@ const ServicesPage = () => {
       </div>
       <ServiceHeader
         title="Interventional Psychiatry"
-        extraClass="px-0 lg:px-[77px] my-[50px] lg:my-[100px]"
-        minExtraClass="rounded-none lg:rounded-[56px] "
+        extraClass="!px-0 md:!px-[77px] my-[50px] lg:my-[100px]"
+        minExtraClass="rounded-none md:rounded-[56px] "
         btn
         desc="Discover how cutting-edge treatments in Interventional Psychiatry are transforming lives. Our specialized approaches offer hope and healing for those facing
 complex mental health challenges. Learn more about the innovative therapies available at Graceland Psychiatry."
