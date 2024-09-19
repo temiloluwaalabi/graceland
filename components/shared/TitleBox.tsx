@@ -1,11 +1,13 @@
 "use client";
-import { fadeInUp } from "@/lib/animations/variants";
+import { fadeIn, fadeInUp } from "@/lib/animations/variants";
 import { motion } from "framer-motion";
+import Link from "next/link";
 interface TitleBoxProps {
   title: string;
   desc: string;
   alignment: string;
   titleClass?: string;
+  btn?: boolean;
   descClass?: string;
 }
 const TitleBox = ({
@@ -13,6 +15,7 @@ const TitleBox = ({
   desc,
   alignment,
   titleClass,
+  btn,
   descClass,
 }: TitleBoxProps) => {
   return (
@@ -37,6 +40,18 @@ const TitleBox = ({
       >
         {desc}
       </motion.p>
+
+      {btn && (
+        <motion.div
+          variants={fadeIn}
+          initial="hidden"
+          whileInView="visible"
+          viewport={{ once: true }}
+          className="body-medium flex items-center mt-4 justify-center gap-[18px] px-[36px] py-[10px] md:py-[12px] rounded-[200px] bg-primary-500 text-white"
+        >
+          <Link href="/services">Read More</Link>
+        </motion.div>
+      )}
     </div>
   );
 };

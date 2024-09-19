@@ -30,8 +30,9 @@ const Services = () => {
             title="Our Services"
             titleClass="h3-bold text-primary-500 text-center"
             desc="We offer personalized mental health services, from therapy and counseling to specialized treatment programs. Click read more to learn how we can support your well-being."
-            descClass="text-center"
+            descClass="text-center max-w-[800px]"
             alignment="flex flex-col items-center justify-center"
+            btn
           />
         </motion.div>
 

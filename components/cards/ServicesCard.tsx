@@ -29,7 +29,7 @@ const ServicesCard = ({
         style={{
           background: `${backgd}`,
         }}
-        className={` rounded-[60px] p-[30px] lg:p-[60px] flex flex-col items-center justify-between lg:flex-row w-full gap-y-[20px]`}
+        className={` rounded-[60px] p-[30px] lg:p-[60px] flex flex-col-reverse items-center justify-between lg:flex-row w-full gap-y-[20px]`}
       >
         <div className="flex w-full lg:w-[50%] flex-col gap-[20px] xl:pr-10 lg:pr-20">
           <motion.h3
@@ -48,7 +48,7 @@ const ServicesCard = ({
             whileInView="visible"
             viewport={{ once: true }}
             transition={{ duration: 0.6 }}
-            className="body-medium text-white mb-[10px]"
+            className="text-sm lg:text-base font-normal text-white mb-[10px]"
           >
             {desc}
           </motion.p>
