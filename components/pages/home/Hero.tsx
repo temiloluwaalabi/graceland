@@ -45,7 +45,7 @@ const Hero = ({ nextSectionRef }: ScrollDownIconProps) => {
           <div className="flex flex-row items-center justify-center gap-x-[18.174px] mmd:gap-x-10 gap-y-4 mt-6">
             <motion.div variants={fadeInUp} transition={{ duration: 0.6 }}>
               <CustomButton
-                title="Call/Text 210-868-5901"
+                title="Call/Text 210-868-5801"
                 btnLink="tel:+12108685801"
                 btnClass="bg-transparent border border-white  text-white"
                 icon={PhoneCallIcon}
