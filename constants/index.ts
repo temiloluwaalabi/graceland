@@ -267,15 +267,6 @@ export const TeamMembers = [
       "https://res.cloudinary.com/demw7uh0v/image/upload/v1705762869/Graceland%20Psychiatry%20web%20design/98de07d34d91289abafd39b5d8875ca2_lvsfdm.png",
   },
   {
-    name: "Chelsea Bates, LPC",
-    // position: "Therapist",
-    occu: "Therapist",
-    // occuTwo: "",
-
-    image:
-      "https://res.cloudinary.com/demw7uh0v/image/upload/v1726137648/Graceland%20Psychiatry%20web%20design/IMG_9116_yija5r.jpg",
-  },
-  {
     name: "Amanda Berry, MSN",
     position: "APRN, PMHNP-BC",
     occu: "Psychiatric Nurse Practitioner",
