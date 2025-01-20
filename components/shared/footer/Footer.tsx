@@ -84,6 +84,12 @@ const Footer = () => {
                   2411 NE Interstate 410 Loop, Suite 114 San Antonio, TX 78217
                 </p>
               </div>
+              <div className="flex gap-2">
+                <MapPinIcon className="text-primary-500 shrink-0" />
+                <p className="link-medium text-white">
+                  790 Generations Drive, Suite 210, New Braunfels, TX 78130
+                </p>
+              </div>
             </div>
             <div className="flex flex-col gap-1">
               <p className="text-primary-500 underline text-lg">Missouri</p>
