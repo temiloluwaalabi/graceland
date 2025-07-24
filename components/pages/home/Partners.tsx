@@ -22,7 +22,7 @@ const PartnersComponent = ({ title, partners }: PartnersComponentProps) => {
     Autoplay({ delay: 2000, stopOnInteraction: true })
   );
   return (
-    <section className="px-[20px] py-[30px] sm:px-[64px] sm:py-[10px] flex flex-col items-center justify-center gap-[50px]">
+    <section className="flex flex-col items-center justify-center gap-[50px] px-[20px] py-[30px] sm:px-[64px] sm:py-[10px]">
       <motion.h5
         variants={fadeInUp}
         initial="hidden"
@@ -37,7 +37,7 @@ const PartnersComponent = ({ title, partners }: PartnersComponentProps) => {
         onMouseEnter={plugin.current.stop}
         onMouseLeave={plugin.current.reset}
         opts={{ align: "start" }}
-        className="w-full "
+        className="w-full"
       >
         <CarouselContent>
           {partners.map((partner, index) => (

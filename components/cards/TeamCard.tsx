@@ -19,17 +19,17 @@ const TeamCard = ({ image, name, position, occu, occuTwo }: TeamCardProps) => {
   return (
     <div
       style={divStyle}
-      className={`w-full h-[380px] sx:h-[441px] mmd:h-[550px] rounded-[57.279px] flex p-6 md:p-10  items-end text-white relative`}
+      className={`sx:h-[441px] mmd:h-[550px] relative flex h-[380px] w-full items-end rounded-[57.279px] p-6 text-white md:p-10`}
     >
-      <div className="w-full h-full absolute top-0 left-0 bg-gradient-to-b from-transparent via-transparent to-black bg-opacity-0 rounded-[57.279px]" />
-      <div className=" flex flex-col gap-[10px] z-10 w-full">
+      <div className="bg-opacity-0 absolute top-0 left-0 h-full w-full rounded-[57.279px] bg-gradient-to-b from-transparent via-transparent to-black" />
+      <div className="z-10 flex w-full flex-col gap-[10px]">
         <motion.h3
           variants={fadeInUp}
           initial="hidden"
           whileInView="visible"
           viewport={{ once: true }}
           transition={{ duration: 0.6 }}
-          className="text-[25px] xxs:text-[17px] sx:text-[22px] xs:text-[25px] sm:text-[28px]  font-semibold leading-[1.1em]"
+          className="xxs:text-[17px] sx:text-[22px] xs:text-[25px] text-[25px] leading-[1.1em] font-semibold sm:text-[28px]"
         >
           {name}
           {position && `, ${position}`}

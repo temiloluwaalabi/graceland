@@ -51,7 +51,7 @@ export default function Home() {
       {/* Psychiatric Care */}
       <PsychiatricComp />
       {/* Payment Method */}
-      <section className="px-[20px] sm:px-[64px] pt-[30px] mmd:pt-[90px] flex flex-col items-center justify-center gap-[50px]">
+      <section className="mmd:pt-[90px] flex flex-col items-center justify-center gap-[50px] px-[20px] pt-[30px] sm:px-[64px]">
         <motion.h5
           variants={fadeInUp}
           initial="hidden"
@@ -66,11 +66,11 @@ export default function Home() {
           onMouseEnter={plug.current.stop}
           onMouseLeave={plug.current.reset}
           opts={{ align: "start" }}
-          className="w-full "
+          className="w-full"
         >
           <CarouselContent>
             {PaymentMethod.map((payment, index) => (
-              <CarouselItem key={index} className=" md:basis-1/2 lg:basis-1/3">
+              <CarouselItem key={index} className="md:basis-1/2 lg:basis-1/3">
                 <PartnerImage image={payment} />
               </CarouselItem>
             ))}

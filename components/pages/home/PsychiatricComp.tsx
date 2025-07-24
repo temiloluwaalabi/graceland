@@ -9,15 +9,15 @@ import { motion } from "framer-motion";
 import { fadeInUp } from "@/lib/animations/variants";
 const PsychiatricComp = () => {
   return (
-    <section className="bg-black flex flex-col lg:flex-row relative">
+    <section className="relative flex flex-col bg-black lg:flex-row">
       <Image
         src="https://res.cloudinary.com/demw7uh0v/image/upload/v1705761533/Graceland%20Psychiatry%20web%20design/Ellipse_33_1_hvz5g4.png"
         width={240}
         height={578}
         alt="Curve"
-        className="object-cover w-auto h-auto absolute left-0 top-0 z-0 translate-y-[-36%]"
+        className="absolute top-0 left-0 z-0 h-auto w-auto translate-y-[-36%] object-cover"
       />
-      <div className="flex flex-col gap-[30px] px-[32px] lg:px-[65px] py-[57px] lg:py-[107px] w-full lg:w-6/12">
+      <div className="flex w-full flex-col gap-[30px] px-[32px] py-[57px] lg:w-6/12 lg:px-[65px] lg:py-[107px]">
         <TitleBox
           title="Transparent &
             Affordable
@@ -64,7 +64,7 @@ const PsychiatricComp = () => {
           />
         </motion.div>
       </div>
-      <div className="bg-[url('https://res.cloudinary.com/demw7uh0v/image/upload/v1705423830/Graceland%20Psychiatry%20web%20design/Landing%20page%20images/payment_gjy6sf.jpg')] w-full h-[450px] lg:h-auto lg:w-6/12 bg-center bg-no-repeat bg-cover"></div>
+      <div className="h-[450px] w-full bg-[url('https://res.cloudinary.com/demw7uh0v/image/upload/v1705423830/Graceland%20Psychiatry%20web%20design/Landing%20page%20images/payment_gjy6sf.jpg')] bg-cover bg-center bg-no-repeat lg:h-auto lg:w-6/12"></div>
     </section>
   );
 };

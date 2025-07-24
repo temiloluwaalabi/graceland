@@ -19,7 +19,7 @@ const Services = () => {
 
   return (
     <motion.section className="padding pt-10">
-      <motion.div className="flex flex-col justify-center items-center gap-5">
+      <motion.div className="flex flex-col items-center justify-center gap-5">
         <motion.div
           initial={{ opacity: 0, y: 20 }}
           whileInView={{ opacity: 1, y: 0 }}
@@ -41,7 +41,7 @@ const Services = () => {
           whileInView={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.9, delay: 0.6 }}
           viewport={{ once: true }}
-          className="pt-[30px] lg:pt-[120px] w-full flex flex-row justify-center items-center flex-wrap gap-x-20 gap-y-[30px] lg:gap-y-[100px]"
+          className="flex w-full flex-row flex-wrap items-center justify-center gap-x-20 gap-y-[30px] pt-[30px] lg:gap-y-[100px] lg:pt-[120px]"
         >
           {/* Icon Box */}
           {servicesContent.map((item) => (

@@ -17,14 +17,14 @@ import {
 
 const Footer = () => {
   return (
-    <section className="bg-black padding flex flex-col gap-[55px] md:gap-[127px]">
-      <div className="grid grid-cols-1 md:grid-cols-6 lg:grid-cols-12  gap-[35px] md:gap-[40px] xl:gap-[80px]">
+    <section className="padding flex flex-col gap-[55px] bg-black md:gap-[127px]">
+      <div className="grid grid-cols-1 gap-[35px] md:grid-cols-6 md:gap-[40px] lg:grid-cols-12 xl:gap-[80px]">
         <Link href="/" className="col-span-6 md:col-span-2 lg:col-span-2">
           <Image
             width={225}
             height={73}
             alt="logo"
-            className="object-coverw-[120px] lg:w-auto h-auto "
+            className="object-coverw-[120px] h-auto lg:w-auto"
             src={`https://res.cloudinary.com/demw7uh0v/image/upload/v1705423835/Graceland%20Psychiatry%20web%20design/icon%20folder/Graceland_psychiatry_logo_apzdpx.png`}
           />
         </Link>
@@ -34,13 +34,13 @@ const Footer = () => {
           whileInView="visible"
           viewport={{ once: true }}
           transition={{ duration: 0.6 }}
-          className="flex flex-col gap-5 px-2 col-span-6 md:col-span-4 lg:col-span-6 "
+          className="col-span-6 flex flex-col gap-5 px-2 md:col-span-4 lg:col-span-6"
         >
           <h4 className="text-primary-500 h6-semibold">Contact</h4>
           <div className="flex gap-2">
             <MailIcon className="text-primary-500 shrink-0" />
             <Link
-              className="text-white link-medium cursor-pointer hover:brightness-75 mr-4"
+              className="link-medium mr-4 cursor-pointer text-white hover:brightness-75"
               href="mailto:contact@gracelandpsychiatry.com"
             >
               <p
@@ -71,7 +71,7 @@ const Footer = () => {
             </div>
 
             <div className="flex flex-col gap-1">
-              <p className="text-primary-500 underline text-lg">Texas</p>
+              <p className="text-primary-500 text-lg underline">Texas</p>
               <div className="flex gap-2">
                 <MapPinIcon className="text-primary-500 shrink-0" />
                 <p className="link-medium text-white">
@@ -92,7 +92,7 @@ const Footer = () => {
               </div>
             </div>
             <div className="flex flex-col gap-1">
-              <p className="text-primary-500 underline text-lg">Missouri</p>
+              <p className="text-primary-500 text-lg underline">Missouri</p>
               <div className="flex gap-2">
                 <MapPinIcon className="text-primary-500 shrink-0" />
                 <p className="link-medium text-white">
@@ -105,7 +105,7 @@ const Footer = () => {
         {FooterLinks.map((footerLink, index) => (
           <div
             key={footerLink.title}
-            className={`w-full py-4 md:py-0 xxs:col-span-6 sm:col-span-3 lg:col-span-2`}
+            className={`xxs:col-span-6 w-full py-4 sm:col-span-3 md:py-0 lg:col-span-2`}
           >
             <FooterWidget title={footerLink.title} links={footerLink.links} />
           </div>
@@ -114,7 +114,7 @@ const Footer = () => {
 
       <div className="flex flex-col gap-[41px]">
         <Separator className="bg-white" />
-        <div className="text-white flex flex-col md:flex-row gap-y-5 items-center justify-between">
+        <div className="flex flex-col items-center justify-between gap-y-5 text-white md:flex-row">
           <motion.p
             variants={fadeInUp}
             initial="hidden"

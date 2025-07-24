@@ -16,7 +16,7 @@ interface ServiceContainerProps {
 const ServiceContainer = () => {
   return (
     <Container extraClass="flex flex-col lg:flex-row gap-[36px] items-center justify-center">
-      <div className="flex flex-col gap-5 w-full">
+      <div className="flex w-full flex-col gap-5">
         <h3 className="h3-bold">Psychiatric Evaluation and Testing</h3>
         <p className="body-normal">
           At Graceland Psychiatry, our evaluations are customized and tailored
@@ -33,23 +33,20 @@ const ServiceContainer = () => {
           icon={PhoneCallIcon}
         />
       </div>
-      <div
-        className="w-full flex relative
-        "
-      >
+      <div className="relative flex w-full">
         <Image
           src="https://res.cloudinary.com/demw7uh0v/image/upload/v1706022182/9dc24467105bfb1d65a85c1c275db18f_1_usbgqu.png"
           alt="Psychiatric Image One"
           height={440}
           width={393}
-          className="w-[360px] md:w-[393px] h-[350px] md:h-[440px] object-cover rounded-[58px]"
+          className="h-[350px] w-[360px] rounded-[58px] object-cover md:h-[440px] md:w-[393px]"
         />
         <Image
           src="https://res.cloudinary.com/demw7uh0v/image/upload/v1706022186/33815933870c4a5f1aaf6a2a3b084785_1_gxgthm.png"
           alt="Psychiatric Image One"
           height={440}
           width={393}
-          className="hidden md:flex w-[360px] md:w-[393px] h-[440px] object-cover rounded-[58px] absolute bottom-0 left-0 rotate-[8deg] translate-x-[0%] md:translate-x-[40%]"
+          className="absolute bottom-0 left-0 hidden h-[440px] w-[360px] translate-x-[0%] rotate-[8deg] rounded-[58px] object-cover md:flex md:w-[393px] md:translate-x-[40%]"
         />
       </div>
     </Container>

@@ -1,13 +1,13 @@
-import type { Config } from "tailwindcss"
+import type { Config } from "tailwindcss";
 
 const config = {
   darkMode: ["class"],
   content: [
-    './pages/**/*.{ts,tsx}',
-    './components/**/*.{ts,tsx}',
-    './app/**/*.{ts,tsx}',
-    './src/**/*.{ts,tsx}',
-	],
+    "./pages/**/*.{ts,tsx}",
+    "./components/**/*.{ts,tsx}",
+    "./app/**/*.{ts,tsx}",
+    "./src/**/*.{ts,tsx}",
+  ],
   prefix: "",
   theme: {
     container: {
@@ -64,8 +64,8 @@ const config = {
           foreground: "hsl(var(--card-foreground))",
         },
       },
-      boxShadow:{
-        custom: '6.294px 18px 46.156px 0px rgba(0, 172, 234, 0.10)'
+      boxShadow: {
+        custom: "6.294px 18px 46.156px 0px rgba(0, 172, 234, 0.10)",
       },
       borderRadius: {
         lg: "var(--radius)",
@@ -73,10 +73,10 @@ const config = {
         sm: "calc(var(--radius) - 4px)",
       },
       screens: {
-        xxs:"280px",
-        sx:"350px",
+        xxs: "280px",
+        sx: "350px",
         xs: "420px",
-        mmd:"800px",
+        mmd: "800px",
         lg: "1024px",
         xl: "1280px",
         "1xl": "1440px",
@@ -99,6 +99,6 @@ const config = {
     },
   },
   plugins: [require("tailwindcss-animate")],
-} satisfies Config
+} satisfies Config;
 
-export default config
+export default config;

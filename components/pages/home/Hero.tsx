@@ -17,19 +17,19 @@ const Hero = ({ nextSectionRef }: ScrollDownIconProps) => {
     scrollToSection(nextSectionRef);
   };
   return (
-    <section className="bg-black w-full h-[600px] lg:h-auto flex flex-col justify-center items-center pt-[30px] xxs:pt-[70px] xs:pt-[75px] mmd:pt-[150px] overflow-hidden relative">
-      <div className="absolute top-0 z-10 left-0 bg-black/45 w-full h-full" />
-      <div className="absolute w-full bottom-0 left-0 flex items-center justify-end h-[600px] lg:h-full bg-red-900 z-0 mix-blend-hard-light overflow-hidden">
+    <section className="xxs:pt-[70px] xs:pt-[75px] mmd:pt-[150px] relative flex h-[600px] w-full flex-col items-center justify-center overflow-hidden bg-black pt-[30px] lg:h-auto">
+      <div className="absolute top-0 left-0 z-10 h-full w-full bg-black/45" />
+      <div className="absolute bottom-0 left-0 z-0 flex h-[600px] w-full items-center justify-end overflow-hidden bg-red-900 mix-blend-hard-light lg:h-full">
         <Image
           fill
           src="https://res.cloudinary.com/demw7uh0v/image/upload/v1707847754/Rectangle_11_ahc4zy.png"
           priority
           alt="hero image"
-          className="object-cover w-auto h-auto "
+          className="h-auto w-auto object-cover"
         />
       </div>
 
-      <div className="z-10 mb-auto h-full flex flex-col justify-center px-[20px] gap-[15px] md:gap-[26px]">
+      <div className="z-10 mb-auto flex h-full flex-col justify-center gap-[15px] px-[20px] md:gap-[26px]">
         <Heading
           title={`Embrace Great Care,
             Great Mind, Great Life!`}
@@ -40,9 +40,9 @@ const Hero = ({ nextSectionRef }: ScrollDownIconProps) => {
           variants={stagger}
           initial="hidden"
           animate="visible"
-          className="flex-col flex items-center gap-8"
+          className="flex flex-col items-center gap-8"
         >
-          <div className="flex flex-row items-center justify-center gap-x-[18.174px] mmd:gap-x-10 gap-y-4 mt-6">
+          <div className="mmd:gap-x-10 mt-6 flex flex-row items-center justify-center gap-x-[18.174px] gap-y-4">
             <motion.div variants={fadeInUp} transition={{ duration: 0.6 }}>
               <CustomButton
                 title="Call/Text 210-868-5801"
@@ -66,14 +66,14 @@ const Hero = ({ nextSectionRef }: ScrollDownIconProps) => {
             </motion.div>
           </div>
           <motion.div variants={fadeInUp} transition={{ duration: 0.12 }}>
-            <p className="text-white text-xl">
+            <p className="text-xl text-white">
               contact@gracelandpsychiatry.com
             </p>
           </motion.div>
         </motion.div>
       </div>
       <div
-        className="w-[98px] h-[98px] flex items-center justify-center cursor-pointer z-20 mt-5 mb-14"
+        className="z-20 mt-5 mb-14 flex h-[98px] w-[98px] cursor-pointer items-center justify-center"
         onClick={handleClick}
       >
         <ChevronDown width={67.293} height={64.615} color="white" />

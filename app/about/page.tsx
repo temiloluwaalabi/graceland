@@ -31,12 +31,12 @@ Psychiatry, and Addiction Psychiatry.
             btnLink="/contact"
           />
         </div>
-        <div className="relative w-full xl:w-[610px] h-[250px] xxs:h-[300px] sm:h-[400px] md:h-[655px] flex items-end justify-end ">
+        <div className="xxs:h-[300px] relative flex h-[250px] w-full items-end justify-end sm:h-[400px] md:h-[655px] xl:w-[610px]">
           <Image
             fill
             src="https://res.cloudinary.com/demw7uh0v/image/upload/v1705424856/Graceland%20Psychiatry%20web%20design/Dr_Femi_picture_jnjczc.jpg"
             alt="About Image"
-            className="object-cover object-top w-auto h-auto rounded-[36px] md:rounded-[54px]"
+            className="h-auto w-auto rounded-[36px] object-cover object-top md:rounded-[54px]"
           />
         </div>
       </Container>

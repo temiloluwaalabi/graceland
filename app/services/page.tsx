@@ -20,8 +20,8 @@ const ServicesPage = () => {
         description="Discover a compassionate approach to comprehensive
         mental health services tailored to your well-being"
       />
-      <section className="relative mt-[-15%] xl:mt-[-10%] px-[24px] py-[30px] sm:px-[64px] sm:py-[80px] flex flex-col items-center gap-[52px] mmd:flex-row overflow-hidden ">
-        <div className=" w-full">
+      <section className="mmd:flex-row relative mt-[-15%] flex flex-col items-center gap-[52px] overflow-hidden px-[24px] py-[30px] sm:px-[64px] sm:py-[80px] xl:mt-[-10%]">
+        <div className="w-full">
           <div className="">
             <Image
               width={672}
@@ -46,7 +46,7 @@ const ServicesPage = () => {
         </div>
       </section>
 
-      <div className="flex flex-col gap-[30px] sm:gap-[50px] mmd:gap-[70px]">
+      <div className="mmd:gap-[70px] flex flex-col gap-[30px] sm:gap-[50px]">
         {ServicesContent.slice(0, 6).map((service) => (
           <div key={service.title}>
             <ServicesCard
@@ -71,7 +71,7 @@ complex mental health challenges. Learn more about the innovative therapies avai
         backgroundImage="https://res.cloudinary.com/demw7uh0v/image/upload/v1726128418/Graceland%20Psychiatry%20web%20design/interventional-psychiatry-1600x732_bin8t7.jpg"
       />
 
-      <div className="flex flex-col gap-[30px] sm:gap-[50px] mmd:gap-[70px]">
+      <div className="mmd:gap-[70px] flex flex-col gap-[30px] sm:gap-[50px]">
         {ServicesContent.slice(6).map((service) => (
           <div key={service.title}>
             <ServicesCard
@@ -99,9 +99,9 @@ complex mental health challenges. Learn more about the innovative therapies avai
         <PsychiatricComp />
       </div>
       {/* Payment Method */}
-      <section className="px-[20px] sm:px-[64px] pt-[30px] mmd:pt-[90px] flex flex-col items-center justify-center gap-[50px]">
+      <section className="mmd:pt-[90px] flex flex-col items-center justify-center gap-[50px] px-[20px] pt-[30px] sm:px-[64px]">
         <h5 className="h5-semibold">Accepted payment methods</h5>
-        <div className="flex justify-center gap-[50px] lg:gap-[174px] flex-wrap w-full">
+        <div className="flex w-full flex-wrap justify-center gap-[50px] lg:gap-[174px]">
           {PaymentMethod.map((payment) => (
             <div key={payment}>
               <PartnerImage image={payment} />

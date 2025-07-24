@@ -11,10 +11,10 @@ interface ScrollDownIconProps {
 const About = ({ nextSectionRef }: ScrollDownIconProps) => {
   return (
     <section
-      className="relative px-[24px] py-[30px] sm:px-[64px] sm:py-[80px] flex flex-col items-center gap-[52px] mmd:flex-row overflow-hidden"
+      className="mmd:flex-row relative flex flex-col items-center gap-[52px] overflow-hidden px-[24px] py-[30px] sm:px-[64px] sm:py-[80px]"
       ref={nextSectionRef}
     >
-      <div className=" w-full">
+      <div className="w-full">
         <motion.div
           variants={slideInLeft}
           initial="hidden"
@@ -56,7 +56,7 @@ const About = ({ nextSectionRef }: ScrollDownIconProps) => {
           width={578}
           height={578}
           src="https://res.cloudinary.com/demw7uh0v/image/upload/v1705761536/Graceland%20Psychiatry%20web%20design/Ellipse_33_hionsa.png"
-          className="object-contain absolute w-[578px] h-[578px] top-0 right-0 translate-x-[32%] xs:translate-x-[35%] md:translate-x-[48%] translate-y-[-10%] md:translate-y-[-10%] mmd:translate-y-[-1%] xl:translate-y-[-25%]"
+          className="xs:translate-x-[35%] mmd:translate-y-[-1%] absolute top-0 right-0 h-[578px] w-[578px] translate-x-[32%] translate-y-[-10%] object-contain md:translate-x-[48%] md:translate-y-[-10%] xl:translate-y-[-25%]"
           alt="Curved Bg"
         />
       </motion.div>

@@ -21,8 +21,8 @@ const Logo = ({ transparent, sticky }: LogoProps) => {
   return (
     <Link
       href="/"
-      className={`w-[185px] h-[70px] sm:h-[80px] sm:w-[220px] mmd:w-[240px] lg:w-[280px] mmd:h-[100px] relative transition-max-width ${
-        sticky === true ? "h-[35px] mmd:h-[72px]" : ""
+      className={`mmd:w-[240px] mmd:h-[100px] transition-max-width relative h-[70px] w-[185px] sm:h-[80px] sm:w-[220px] lg:w-[280px] ${
+        sticky === true ? "mmd:h-[72px] h-[35px]" : ""
       } `}
     >
       <Image
@@ -30,7 +30,7 @@ const Logo = ({ transparent, sticky }: LogoProps) => {
         fill={true}
         alt="logo"
         sizes="(max-width: 800px) 194.54px"
-        className="object-contain w-auto h-auto"
+        className="h-auto w-auto object-contain"
       />
     </Link>
   );

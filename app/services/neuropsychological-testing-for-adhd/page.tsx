@@ -16,7 +16,7 @@ const PsychiatricTesting = () => {
         backgroundImage="https://res.cloudinary.com/demw7uh0v/image/upload/v1706044113/048453a41771d38908435c0e9c83274d_1_mucuc6.png"
       />
       <Container extraClass="flex flex-col lg:flex-row gap-[36px] items-center justify-center mt-[15px] lg:mt-[80px]">
-        <div className="flex flex-col gap-5 w-full">
+        <div className="flex w-full flex-col gap-5">
           <h3 className="h3-bold">Neuropsychological Testing For ADHD</h3>
           <p className="body-normal">
             Attention-deficit hyperactivity disorder (often called ADHD, and
@@ -37,23 +37,20 @@ const PsychiatricTesting = () => {
             showIcon
           />
         </div>
-        <div
-          className="w-full flex justify-center
-        "
-        >
+        <div className="flex w-full justify-center">
           <div className="relative">
             <Image
               src="https://res.cloudinary.com/demw7uh0v/image/upload/v1706873543/nuero-one_ue3cvc.png"
               alt="Psychiatric Image One"
               height={440}
               width={393}
-              className="w-full h-full object-cover rounded-[58px] z-10"
+              className="z-10 h-full w-full rounded-[58px] object-cover"
             />
           </div>
         </div>
       </Container>
       <Container extraClass="flex flex-col lg:flex-row-reverse gap-[36px] items-center justify-center mt-[30px] lg:mt-[80px]">
-        <div className="flex flex-col gap-5 w-full xl:pl-[40px]">
+        <div className="flex w-full flex-col gap-5 xl:pl-[40px]">
           <h3 className="h3-bold">Unveiling the Complexity of ADHD</h3>
           <p className="body-normal">
             ADHD involves a number of symptoms seen in other disorders, so it is
@@ -67,16 +64,13 @@ const PsychiatricTesting = () => {
             distracted in class.
           </p>
         </div>
-        <div
-          className="w-full flex relative
-        "
-        >
+        <div className="relative flex w-full">
           <Image
             src="https://res.cloudinary.com/demw7uh0v/image/upload/v1706873544/neuro-two_gacmk8.png"
             alt="Psychiatric Image One"
             height={440}
             width={393}
-            className="w-full h-full object-cover rounded-[58px]"
+            className="h-full w-full rounded-[58px] object-cover"
           />
         </div>
       </Container>
@@ -87,10 +81,10 @@ const PsychiatricTesting = () => {
             alt="Evaluation Image"
             width={645}
             height={623}
-            className="h-[350px] lg:h-[623px] w-full lg:w[645px] object-cover rounded-[53px]"
+            className="lg:w[645px] h-[350px] w-full rounded-[53px] object-cover lg:h-[623px]"
           />
         </div>
-        <div className="w-full flex flex-col gap-5">
+        <div className="flex w-full flex-col gap-5">
           <TitleBox
             title="ADHD Treatment"
             titleClass="h3-bold text-black"

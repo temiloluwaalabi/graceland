@@ -12,7 +12,7 @@ const TeamPage = () => {
         description="We boast of a dedicated team of mental health professionals who are committed to the overall well-being of our clients"
       />
       <section className="padding mb-zero">
-        <div className="mt-[-15%] xl:mt-[-10%] grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-x-[20px] md:gap-x-[32px] xl:gap-x-[34px]  gap-y-[30px] md:gap-y-[70px] xl:gap-y-[90px]">
+        <div className="mt-[-15%] grid grid-cols-1 gap-x-[20px] gap-y-[30px] md:grid-cols-2 md:gap-x-[32px] md:gap-y-[70px] lg:grid-cols-3 xl:mt-[-10%] xl:gap-x-[34px] xl:gap-y-[90px]">
           {TeamMembers.map((member) => (
             <div key={member.name}>
               <TeamCard

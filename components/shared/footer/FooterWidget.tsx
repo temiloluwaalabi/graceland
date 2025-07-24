@@ -12,7 +12,7 @@ interface FooterWidgetProps {
 }
 const FooterWidget = ({ title, links }: FooterWidgetProps) => {
   return (
-    <div className="flex flex-col gap-5 px-2 ">
+    <div className="flex flex-col gap-5 px-2">
       <motion.h4
         variants={fadeInUp}
         initial="hidden"
@@ -32,7 +32,7 @@ const FooterWidget = ({ title, links }: FooterWidgetProps) => {
       >
         {links.map((link) => (
           <Link
-            className="link-medium text-white cursor-pointer hover:brightness-75"
+            className="link-medium cursor-pointer text-white hover:brightness-75"
             href={link.link ? link.link : "#"}
             key={link.name}
           >

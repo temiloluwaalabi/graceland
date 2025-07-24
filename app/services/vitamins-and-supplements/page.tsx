@@ -26,7 +26,7 @@ const PsychiatricTesting = () => {
         backgroundImage="https://res.cloudinary.com/demw7uh0v/image/upload/v1705763675/Graceland%20Psychiatry%20web%20design/5ab6f78a0c23f23ab0baa346428f2817_xaokvy.png"
       />
       <Container extraClass="flex flex-col lg:flex-row gap-[40px] items-center justify-center mt-[15px] lg:mt-[80px]">
-        <div className="flex flex-col gap-5 w-full md:pr-10">
+        <div className="flex w-full flex-col gap-5 md:pr-10">
           <h3 className="h3-bold">Vitamins and Supplements</h3>
           <p className="body-normal">
             Vitamins and nutritional supplements include a very wide range of
@@ -41,21 +41,18 @@ const PsychiatricTesting = () => {
             showIcon
           />
         </div>
-        <div
-          className="w-full flex justify-center mt-[15px]
-        "
-        >
+        <div className="mt-[15px] flex w-full justify-center">
           <Image
             src="https://res.cloudinary.com/demw7uh0v/image/upload/v1706873544/vitamin-one_yryrfw.png"
             alt="Psychiatric Image One"
             height={440}
             width={393}
-            className="w-full h-full object-cover rounded-[58px]"
+            className="h-full w-full rounded-[58px] object-cover"
           />
         </div>
       </Container>
       <Container extraClass="flex flex-col lg:flex-row-reverse gap-[36px] items-center justify-center mt-[15px] lg:mt-[80px]">
-        <div className="flex flex-col gap-5 w-full  xl:pl-[40px]">
+        <div className="flex w-full flex-col gap-5 xl:pl-[40px]">
           {evaluationContent.map((content) => (
             <div key={content.title}>
               <BoxIcon
@@ -67,23 +64,20 @@ const PsychiatricTesting = () => {
             </div>
           ))}
         </div>
-        <div
-          className="w-full flex justify-start mt-[15px]
-        "
-        >
-          <div className="relative w-full flex items-center">
+        <div className="mt-[15px] flex w-full justify-start">
+          <div className="relative flex w-full items-center">
             <Image
               src="https://res.cloudinary.com/demw7uh0v/image/upload/v1706873544/vitamin-two_pdktb9.png"
               alt="Psychiatric Image One"
               height={440}
               width={393}
-              className="w-full h-full object-cover rounded-[58px]"
+              className="h-full w-full rounded-[58px] object-cover"
             />
           </div>
         </div>
       </Container>
       <Container extraClass="flex flex-col lg:flex-row gap-[36px] items-center justify-center mt-[15px] lg:mt-[80px]">
-        <div className="flex flex-col gap-5 w-full">
+        <div className="flex w-full flex-col gap-5">
           <BoxIcon
             icon="https://res.cloudinary.com/demw7uh0v/image/upload/v1705761658/Graceland%20Psychiatry%20web%20design/verified_1_of7boi.png"
             title="Are Vitamins and
@@ -93,23 +87,20 @@ const PsychiatricTesting = () => {
             serviceTitle
           />
         </div>
-        <div
-          className="w-full flex justify-center mt-[30px]
-        "
-        >
-          <div className="relative w-full flex md:justify-center items-center">
+        <div className="mt-[30px] flex w-full justify-center">
+          <div className="relative flex w-full items-center md:justify-center">
             <Image
               src="https://res.cloudinary.com/demw7uh0v/image/upload/v1706873542/vitamin-three_zjuw0z.png"
               alt="Psychiatric Image One"
               height={440}
               width={393}
-              className="w-full h-full object-cover rounded-[58px]"
+              className="h-full w-full rounded-[58px] object-cover"
             />
           </div>
         </div>
       </Container>
       <Container extraClass="flex flex-col lg:flex-row-reverse gap-[36px] items-center justify-center mt-[20px] lg:mt-[80px]">
-        <div className="flex flex-col gap-5 w-full xl:pl-[40px]">
+        <div className="flex w-full flex-col gap-5 xl:pl-[40px]">
           <BoxIcon
             icon="https://res.cloudinary.com/demw7uh0v/image/upload/v1705761658/Graceland%20Psychiatry%20web%20design/verified_1_of7boi.png"
             title="Who Makes Sure That Vitamins and
@@ -119,23 +110,20 @@ const PsychiatricTesting = () => {
             serviceTitle
           />
         </div>
-        <div
-          className="w-full flex justify-center mt-[15px]
-        "
-        >
-          <div className="relative w-full flex md:justify-center items-center">
+        <div className="mt-[15px] flex w-full justify-center">
+          <div className="relative flex w-full items-center md:justify-center">
             <Image
               src="https://res.cloudinary.com/demw7uh0v/image/upload/v1706873543/vitamin-four_kets3i.png"
               alt="Psychiatric Image One"
               height={440}
               width={393}
-              className="w-full h-full object-cover rounded-[58px]"
+              className="h-full w-full rounded-[58px] object-cover"
             />
           </div>
         </div>
       </Container>
       <Container extraClass="flex flex-col lg:flex-row gap-[36px] items-center justify-center mt-[15px] lg:mt-[80px]">
-        <div className="flex flex-col gap-5 w-full">
+        <div className="flex w-full flex-col gap-5">
           <BoxIcon
             icon="https://res.cloudinary.com/demw7uh0v/image/upload/v1705761658/Graceland%20Psychiatry%20web%20design/verified_1_of7boi.png"
             title="Is a Balanced Diet Better Than
@@ -144,17 +132,14 @@ const PsychiatricTesting = () => {
             serviceTitle
           />
         </div>
-        <div
-          className="w-full flex justify-center mt-[30px]
-        "
-        >
-          <div className="relative w-full flex md:justify-center items-center">
+        <div className="mt-[30px] flex w-full justify-center">
+          <div className="relative flex w-full items-center md:justify-center">
             <Image
               src="https://res.cloudinary.com/demw7uh0v/image/upload/v1706873543/vitamin-five_mvs5fa.png"
               alt="Psychiatric Image One"
               height={440}
               width={393}
-              className="w-full h-full object-cover rounded-[58px]"
+              className="h-full w-full rounded-[58px] object-cover"
             />
           </div>
         </div>
@@ -166,10 +151,10 @@ const PsychiatricTesting = () => {
             alt="Evaluation Image"
             width={645}
             height={623}
-            className="h-[350px] lg:h-[623px] w-full lg:w[645px] object-cover rounded-[53px]"
+            className="lg:w[645px] h-[350px] w-full rounded-[53px] object-cover lg:h-[623px]"
           />
         </div>
-        <div className="w-full flex flex-col gap-5">
+        <div className="flex w-full flex-col gap-5">
           <TitleBox
             title="What our Specialists do"
             titleClass="h3-bold text-black"

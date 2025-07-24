@@ -28,7 +28,7 @@ const TextBox = ({
         whileInView="visible"
         viewport={{ once: true }}
         transition={{ duration: 0.6 }}
-        className={`${titleClass}  mt-1`}
+        className={`${titleClass} mt-1`}
       >
         {textTitle}
       </motion.h4>
@@ -50,7 +50,7 @@ const TextBox = ({
             initial="hidden"
             whileInView="visible"
             viewport={{ once: true }}
-            className="body-medium flex items-center justify-center gap-[18px] px-[36px] py-[15px] md:py-[20px] rounded-[200px] bg-primary-500 text-white"
+            className="body-medium bg-primary-500 flex items-center justify-center gap-[18px] rounded-[200px] px-[36px] py-[15px] text-white md:py-[20px]"
           >
             {btnTitle}
           </motion.button>

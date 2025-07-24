@@ -20,32 +20,27 @@ const NotFoundPage: React.FC = () => {
     router.back();
   };
   return (
-    <div
-      className="flex flex-col itemc
-         justify-center h-screen bg-gray-100"
-    >
+    <div className="itemc flex h-screen flex-col justify-center bg-gray-100">
       <div className="text-center">
-        <h1 className="text-4xl font-bold mb-4">
+        <h1 className="mb-4 text-4xl font-bold">
           {getPageName()} - Coming Soon!!
         </h1>
         <p className="text-gray-600">
           We&apos;re working on something awesome. Stay tuned!
         </p>
-        <p className="text-red-500 mt-4">
+        <p className="mt-4 text-red-500">
           Page not found: <code>{pathname}</code>
         </p>
         <div className="mt-6 space-x-4">
           <button
-            className="px-4 py-2 bg-primary-500 text-white rounded
-                    "
+            className="bg-primary-500 rounded px-4 py-2 text-white"
             onClick={goBack}
           >
             Go Back
           </button>
 
           <button
-            className="px-4 py-2 bg-green-500 text-white rounded
-                    "
+            className="rounded bg-green-500 px-4 py-2 text-white"
             onClick={() => router.push("/")}
           >
             Go Home

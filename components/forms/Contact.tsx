@@ -90,7 +90,7 @@ const ContactForm = () => {
                 <Input
                   disabled={isPending}
                   placeholder="John Doe"
-                  className="no-focus body-normal min-h-[66px] border border-black bg-[#f2f2f2] rounded-[64.5px] px-[40px]"
+                  className="no-focus body-normal min-h-[66px] rounded-[64.5px] border border-black bg-[#f2f2f2] px-[40px]"
                   {...field}
                 />
               </FormControl>
@@ -101,7 +101,7 @@ const ContactForm = () => {
             </FormItem>
           )}
         />
-        <div className="flex flex-col lg:flex-row justify-between items-center gap-x-20 gap-y-10">
+        <div className="flex flex-col items-center justify-between gap-x-20 gap-y-10 lg:flex-row">
           <FormField
             control={form.control}
             name="telephone"
@@ -114,7 +114,7 @@ const ContactForm = () => {
                   <Input
                     disabled={isPending}
                     placeholder="123-456-789"
-                    className="no-focus body-normal min-h-[66px] border border-black bg-[#f2f2f2] rounded-[64.5px] px-[40px]"
+                    className="no-focus body-normal min-h-[66px] rounded-[64.5px] border border-black bg-[#f2f2f2] px-[40px]"
                     {...field}
                   />
                 </FormControl>
@@ -138,7 +138,7 @@ const ContactForm = () => {
                     disabled={isPending}
                     placeholder="user@website.com"
                     type="email"
-                    className="no-focus body-normal min-h-[66px] border border-black bg-[#f2f2f2] rounded-[64.5px] px-[40px]"
+                    className="no-focus body-normal min-h-[66px] rounded-[64.5px] border border-black bg-[#f2f2f2] px-[40px]"
                     {...field}
                   />
                 </FormControl>
@@ -169,7 +169,7 @@ const ContactForm = () => {
                 <Input
                   disabled={isPending}
                   placeholder="How can we help you?"
-                  className="no-focus body-normal min-h-[66px] border border-black bg-[#f2f2f2] rounded-[64.5px] px-[40px]"
+                  className="no-focus body-normal min-h-[66px] rounded-[64.5px] border border-black bg-[#f2f2f2] px-[40px]"
                   {...field}
                 />
               </FormControl>
@@ -188,7 +188,7 @@ const ContactForm = () => {
               <FormControl className="mt-3.5">
                 <Textarea
                   placeholder="Tell us more"
-                  className="no-focus body-normal min-h-[280px] lg:min-h-[400px] border border-black cursor-pointer py-[40px] bg-[#f2f2f2] rounded-[64.5px] px-[40px]"
+                  className="no-focus body-normal min-h-[280px] cursor-pointer rounded-[64.5px] border border-black bg-[#f2f2f2] px-[40px] py-[40px] lg:min-h-[400px]"
                   {...field}
                 />
                 {/* <Input
@@ -208,7 +208,7 @@ const ContactForm = () => {
         <Button
           type="submit"
           disabled={loading}
-          className="bg-primary-500 w-fit text-white btn-medium flex items-center justify-center gap-[18px] px-[16.357px] mmd:px-[36px] py-[9.087px] mmd:py-[20px] rounded-[200px]"
+          className="bg-primary-500 btn-medium mmd:px-[36px] mmd:py-[20px] flex w-fit items-center justify-center gap-[18px] rounded-[200px] px-[16.357px] py-[9.087px] text-white"
         >
           Send Message
         </Button>

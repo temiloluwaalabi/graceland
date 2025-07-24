@@ -33,19 +33,19 @@ const ServiceHeader = ({
     <Container extraClass={cn("", extraClass)}>
       <div
         className={cn(
-          "h-full sm:h-[380px] mmd:h-[507px] rounded-[56px] flex flex-col gap-4 items-center justify-center px-[15px] py-[20px] relative",
+          "mmd:h-[507px] relative flex h-full flex-col items-center justify-center gap-4 rounded-[56px] px-[15px] py-[20px] sm:h-[380px]",
           minExtraClass
         )}
         style={divStyle}
       >
-        <div className="w-full h-full  absolute top-0 left-0 bg-gradient-to-r from-[rgba(0,0,0,0.60)] rounded-[56px] to-[rgba(0,0,0,0.41)]" />
+        <div className="absolute top-0 left-0 h-full w-full rounded-[56px] bg-gradient-to-r from-[rgba(0,0,0,0.60)] to-[rgba(0,0,0,0.41)]" />
         <motion.h1
           variants={fadeInUp}
           initial="hidden"
           whileInView="visible"
           viewport={{ once: true }}
           transition={{ duration: 0.6 }}
-          className="h1-bold text-center text-white z-10"
+          className="h1-bold z-10 text-center text-white"
         >
           {title}
         </motion.h1>
@@ -56,7 +56,7 @@ const ServiceHeader = ({
             whileInView="visible"
             viewport={{ once: true }}
             transition={{ duration: 0.9 }}
-            className="base-medium text-center text-white z-10 max-w-prose"
+            className="base-medium z-10 max-w-prose text-center text-white"
           >
             {desc}
           </motion.p>

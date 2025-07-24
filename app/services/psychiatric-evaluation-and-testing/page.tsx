@@ -24,7 +24,7 @@ const PsychiatricTesting = () => {
         backgroundImage="https://res.cloudinary.com/demw7uh0v/image/upload/v1705763675/Graceland%20Psychiatry%20web%20design/5ab6f78a0c23f23ab0baa346428f2817_xaokvy.png"
       />
       <Container extraClass="flex flex-col lg:flex-row gap-[36px] items-center justify-between mt-[30px] lg:mt-[80px]">
-        <div className="flex flex-col gap-5 w-full">
+        <div className="flex w-full flex-col gap-5">
           <h3 className="h3-bold">Psychiatric Evaluation and Testing</h3>
           <p className="body-normal">
             At Graceland Psychiatry, our evaluations are customized and tailored
@@ -42,17 +42,14 @@ const PsychiatricTesting = () => {
             showIcon
           />
         </div>
-        <div
-          className="w-full flex justify-center
-        "
-        >
-          <div className="flex items-center justify-end relative">
+        <div className="flex w-full justify-center">
+          <div className="relative flex items-center justify-end">
             <Image
               src="https://res.cloudinary.com/demw7uh0v/image/upload/v1706873544/psy-one_ak4i01.png"
               alt="Psychiatric Image One"
               height={440}
               width={393}
-              className="w-full h-full object-cover rounded-[58px]"
+              className="h-full w-full rounded-[58px] object-cover"
             />
           </div>
         </div>
@@ -102,10 +99,10 @@ const PsychiatricTesting = () => {
             alt="Evaluation Image"
             width={645}
             height={746}
-            className="h-[350px] lg:h-[746px] w-full lg:w[645px] object-cover rounded-[53px]"
+            className="lg:w[645px] h-[350px] w-full rounded-[53px] object-cover lg:h-[746px]"
           />
         </div>
-        <div className="w-full flex flex-col gap-5">
+        <div className="flex w-full flex-col gap-5">
           <TitleBox
             title="What is a Psychiatric
           Evaluation?"

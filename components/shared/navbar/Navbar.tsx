@@ -31,20 +31,20 @@ const NavContent = ({ transparent, otherClasses, sticky }: ContentProps) => {
             href={item.route}
             className={`hover:text-primary-500 ${
               sticky && "hover:text-white"
-            }   ${
+            } ${
               transparent
                 ? isActive
-                  ? `${sticky && "text-secondary-dark_blue "} text-primary-500`
+                  ? `${sticky && "text-secondary-dark_blue"} text-primary-500`
                   : `text-white ${sticky && "hover:!text-secondary-dark_blue"}`
                 : isActive
-                  ? `${sticky && "text-white "} text-primary-500`
+                  ? `${sticky && "text-white"} text-primary-500`
                   : "text-black"
             }`}
           >
             <p
               className={`${
                 isActive ? "base-bold" : "base-medium"
-              } hover:base-bold `}
+              } hover:base-bold`}
             >
               {item.label}
             </p>
@@ -74,25 +74,25 @@ const Navbar = ({ transparent }: NavbarProps) => {
   }, []);
   return (
     <nav
-      className={`backdrop-blur flex justify-between items-center px-[20px] py-[10px] mmd:px-[30px] lg:px-[70px] mmd:py-[20px] z-50 w-full ${
+      className={`mmd:px-[30px] mmd:py-[20px] z-50 flex w-full items-center justify-between px-[20px] py-[10px] backdrop-blur lg:px-[70px] ${
         sticky
-          ? "!fixed top-0 left-0 z-[30] !bg-primary-500 transition-all h-[80px]"
+          ? "!bg-primary-500 !fixed top-0 left-0 z-[30] h-[80px] transition-all"
           : ""
-      }  ${
+      } ${
         !transparent
           ? "bg-[rgba(0,0,0,0.05)]"
-          : "bg-transparent absolute top-0 left-0 z-10"
+          : "absolute top-0 left-0 z-10 bg-transparent"
       }`}
     >
       <Logo transparent={transparent} sticky={sticky} />
-      <div className="hidden xl:flex ">
+      <div className="hidden xl:flex">
         <NavContent
           transparent={transparent}
           otherClasses={`flex gap-[20px] mmd:gap-[40px] lg:gap-[60px]`}
           sticky={sticky}
         />
       </div>
-      <div className="flex items-center justify-center ">
+      <div className="flex items-center justify-center">
         <Link
           target="_blank"
           href="https://phr.charmtracker.com/login.sas?FACILITY_ID=6272ed02550f148ad5039bdc4d23fede7640ec47ce4b24b62e62fe42203ae47d7a68c4657f2ee8b2"
@@ -100,7 +100,7 @@ const Navbar = ({ transparent }: NavbarProps) => {
           <Button
             variant="outline"
             size="lg"
-            className={`ml-auto xl:flex hidden rounded-[200px] bg-transparent font-archivo body-medium ${
+            className={`font-archivo body-medium ml-auto hidden rounded-[200px] bg-transparent xl:flex ${
               transparent
                 ? "border-white text-white"
                 : "border-black text-black"

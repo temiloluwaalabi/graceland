@@ -29,9 +29,9 @@ const ServicesCard = ({
         style={{
           background: `${backgd}`,
         }}
-        className={` rounded-[60px] p-[30px] lg:p-[60px] flex flex-col-reverse items-center justify-between lg:flex-row w-full gap-y-[20px]`}
+        className={`flex w-full flex-col-reverse items-center justify-between gap-y-[20px] rounded-[60px] p-[30px] lg:flex-row lg:p-[60px]`}
       >
-        <div className="flex w-full lg:w-[50%] flex-col gap-[20px] xl:pr-10 lg:pr-20">
+        <div className="flex w-full flex-col gap-[20px] lg:w-[50%] lg:pr-20 xl:pr-10">
           <motion.h3
             variants={fadeInUp}
             initial="hidden"
@@ -48,7 +48,7 @@ const ServicesCard = ({
             whileInView="visible"
             viewport={{ once: true }}
             transition={{ duration: 0.6 }}
-            className="text-sm lg:text-base font-normal text-white mb-[10px]"
+            className="mb-[10px] text-sm font-normal text-white lg:text-base"
           >
             {desc}
           </motion.p>
@@ -66,13 +66,13 @@ const ServicesCard = ({
           initial="hidden"
           whileInView="visible"
           viewport={{ once: true }}
-          className="relative w-full lg:w-[645px] h-[254px] sm:h-[400px] lg:h-[655px]"
+          className="relative h-[254px] w-full sm:h-[400px] lg:h-[655px] lg:w-[645px]"
         >
           <Image
             src={image}
             alt={`${title} image`}
             fill
-            className="rounded-[20px] w-full h-full object-cover"
+            className="h-full w-full rounded-[20px] object-cover"
           />
         </motion.div>
       </div>

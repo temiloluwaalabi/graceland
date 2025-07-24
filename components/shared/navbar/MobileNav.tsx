@@ -21,7 +21,7 @@ interface ContentProps extends MobileNavProps {
 const NavContent = () => {
   const pathname = usePathname();
   return (
-    <section className="flex flex-col gap-[30px] mt-[30px]">
+    <section className="mt-[30px] flex flex-col gap-[30px]">
       {headerLinks.map((item) => {
         const isActive =
           (pathname.includes(item.route) && item.route.length > 1) ||
@@ -58,12 +58,12 @@ const MobileNav = ({ transparent, sticky }: MobileNavProps) => {
           width={21.684}
           height={16.263}
           alt="hamburger"
-          className="cursor-pointer xl:hidden flex"
+          className="flex cursor-pointer xl:hidden"
         />
       </SheetTrigger>
       <SheetContent
         side="left"
-        className="xl:hidden overflow-y-auto border-none"
+        className="overflow-y-auto border-none xl:hidden"
       >
         <Image
           width={150}
@@ -84,7 +84,7 @@ const MobileNav = ({ transparent, sticky }: MobileNavProps) => {
             <Button
               variant="default"
               size="sm"
-              className={`flex rounded-lg no-focus focus:border-none bg-primary-500 text-white font-archivo body-medium `}
+              className={`no-focus bg-primary-500 font-archivo body-medium flex rounded-lg text-white focus:border-none`}
             >
               Patient Portal
             </Button>

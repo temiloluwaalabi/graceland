@@ -47,7 +47,7 @@ const TitleBox = ({
           initial="hidden"
           whileInView="visible"
           viewport={{ once: true }}
-          className="body-medium flex items-center mt-4 justify-center gap-[18px] px-[36px] py-[10px] md:py-[12px] rounded-[200px] bg-primary-500 text-white"
+          className="body-medium bg-primary-500 mt-4 flex items-center justify-center gap-[18px] rounded-[200px] px-[36px] py-[10px] text-white md:py-[12px]"
         >
           <Link href="/services">Read More</Link>
         </motion.div>

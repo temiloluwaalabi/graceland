@@ -17,7 +17,7 @@ const PartnerImage = ({ image }: PartnerImageProps) => {
       height={50}
       src={image}
       alt="Partner Image"
-      className="object-contain w-[127px] h-[50px] flex-shrink-0"
+      className="h-[50px] w-[127px] flex-shrink-0 object-contain"
     />
   );
 };
