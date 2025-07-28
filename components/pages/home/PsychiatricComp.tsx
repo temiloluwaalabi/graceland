@@ -10,13 +10,13 @@ import { fadeInUp } from "@/lib/animations/variants";
 const PsychiatricComp = () => {
   return (
     <section className="relative flex flex-col bg-black lg:flex-row">
-      <Image
+      {/* <Image
         src="https://res.cloudinary.com/demw7uh0v/image/upload/v1705761533/Graceland%20Psychiatry%20web%20design/Ellipse_33_1_hvz5g4.png"
         width={240}
         height={578}
         alt="Curve"
         className="absolute top-0 left-0 z-0 h-auto w-auto translate-y-[-36%] object-cover"
-      />
+      /> */}
       <div className="flex w-full flex-col gap-[30px] px-[32px] py-[57px] lg:w-6/12 lg:px-[65px] lg:py-[107px]">
         <TitleBox
           title="Transparent &

@@ -12,13 +12,14 @@ const PartnerImage = ({ image }: PartnerImageProps) => {
     //     className="object-cover w-auto h-auto"
     //   />
     // </div>
-    <Image
-      width={127}
-      height={50}
-      src={image}
-      alt="Partner Image"
-      className="h-[50px] w-[127px] flex-shrink-0 object-contain"
-    />
+    <div className="relative flex h-[50px] w-[190px]">
+      <Image
+        fill
+        src={image}
+        alt="Partner Image"
+        className="absolute object-cover"
+      />
+    </div>
   );
 };
 

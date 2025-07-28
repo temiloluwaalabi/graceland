@@ -50,7 +50,7 @@ const TextBox = ({
             initial="hidden"
             whileInView="visible"
             viewport={{ once: true }}
-            className="body-medium bg-primary-500 flex items-center justify-center gap-[18px] rounded-[200px] px-[36px] py-[15px] text-white md:py-[20px]"
+            className="body-medium bg-primary-500 flex !h-[64px] items-center justify-center gap-[18px] rounded-[200px] px-[36px] py-[15px] text-white md:py-[20px]"
           >
             {btnTitle}
           </motion.button>

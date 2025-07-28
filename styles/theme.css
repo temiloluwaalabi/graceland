@@ -1,10 +1,8 @@
-@tailwind base;
-@tailwind components;
-@tailwind utilities;
+@import "tailwindcss";
 
 @layer utilities {
   .h1-bold {
-    @apply xxs:text-[24px] xs:text-[36px] text-[20px] leading-tight font-bold tracking-[4px] sm:text-[40px] md:text-[55px] lg:text-[70px] xl:text-[74px];
+    @apply xxs:text-[24px] xs:text-[36px] text-[25px] leading-tight font-bold tracking-[4px] sm:text-[40px] md:text-[55px] lg:text-[70px] xl:text-[74px];
   }
   .h2-semibold {
     @apply xxs:text-[28px] xs:text-[30px] text-[15px] leading-tight font-semibold sm:text-[38px] md:text-[50px] lg:text-[64px];
@@ -64,7 +62,4 @@
   .mt-zero {
     padding-top: 0 !important;
   }
-}
-.transition-max-width {
-  transition: max-width 0.3s ease;
 }

@@ -9,13 +9,13 @@ import { motion } from "framer-motion";
 import { fadeInUp, slideInLeft, slideInRight } from "@/lib/animations/variants";
 const TherapyComponent = () => {
   return (
-    <section className="padding relative flex flex-col-reverse justify-between gap-[13px] gap-y-[50px] lg:flex-row">
+    <section className="padding relative grid grid-cols-12 gap-[13px]">
       <motion.div
         variants={slideInLeft}
         initial="hidden"
         whileInView="visible"
         viewport={{ once: true }}
-        className="flex w-full flex-col gap-[20px] pr-[20px] lg:w-6/12"
+        className="col-span-5 flex w-full flex-col gap-[20px] pr-[20px]"
       >
         <TitleBox
           title="TMS Therapy"
@@ -51,13 +51,13 @@ const TherapyComponent = () => {
         initial="hidden"
         whileInView="visible"
         viewport={{ once: true }}
-        className="xs:h-[250px] relative z-10 h-[200px] w-full sm:h-[350px] md:h-[450px] lg:h-[708px] lg:w-7/12"
+        className="relative z-10 col-span-7 h-full w-full"
       >
         <Image
           fill
           src="https://res.cloudinary.com/demw7uh0v/image/upload/v1705423830/Graceland%20Psychiatry%20web%20design/Landing%20page%20images/tms_atw0vk.jpg"
           alt="Therapy Image"
-          className="z-10 h-auto w-auto rounded-[30px] object-cover"
+          className="z-10 h-full w-auto rounded-[30px] object-cover"
         />
       </motion.div>
     </section>

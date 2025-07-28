@@ -8,112 +8,138 @@ import { cn } from "@/lib/utils";
 import MobileNav from "./MobileNav";
 import { Button } from "@/components/ui/button";
 import { useEffect, useState } from "react";
+
 interface NavbarProps {
   transparent?: boolean;
 }
 
-interface ContentProps extends NavbarProps {
-  otherClasses?: string;
+interface NavContentProps extends NavbarProps {
+  className?: string;
   sticky?: boolean;
 }
 
-const NavContent = ({ transparent, otherClasses, sticky }: ContentProps) => {
+const PATIENT_PORTAL_URL =
+  "https://phr.charmtracker.com/login.sas?FACILITY_ID=6272ed02550f148ad5039bdc4d23fede7640ec47ce4b24b62e62fe42203ae47d7a68c4657f2ee8b2";
+const SCROLL_TRIGGER_HEIGHT = 200;
+
+const NavContent = ({
+  transparent = false,
+  className,
+  sticky = false,
+}: NavContentProps) => {
   const pathname = usePathname();
+
+  const getLinkClasses = (route: string) => {
+    const isActive =
+      (pathname.includes(route) && route.length > 1) || pathname === route;
+
+    let classes = "hover:text-primary-500 transition-colors";
+
+    if (sticky) {
+      classes += " hover:text-white";
+    }
+
+    if (transparent) {
+      if (isActive) {
+        classes += ` text-primary-500 ${sticky ? "text-secondary-dark_blue" : ""}`;
+      } else {
+        classes += ` text-white ${sticky ? "hover:!text-secondary-dark_blue" : ""}`;
+      }
+    } else {
+      if (isActive) {
+        classes += ` text-primary-500 ${sticky ? "text-white" : ""}`;
+      } else {
+        classes += " text-black";
+      }
+    }
+
+    return classes;
+  };
+
+  const getTextClasses = (route: string) => {
+    const isActive =
+      (pathname.includes(route) && route.length > 1) || pathname === route;
+    return `${isActive ? "base-bold" : "base-medium"} hover:base-bold transition-all`;
+  };
+
   return (
-    <section className={cn("", otherClasses)}>
-      {headerLinks.map((item) => {
-        const isActive =
-          (pathname.includes(item.route) && item.route.length > 1) ||
-          pathname === item.route;
-        return (
-          <Link
-            key={item.route}
-            href={item.route}
-            className={`hover:text-primary-500 ${
-              sticky && "hover:text-white"
-            } ${
-              transparent
-                ? isActive
-                  ? `${sticky && "text-secondary-dark_blue"} text-primary-500`
-                  : `text-white ${sticky && "hover:!text-secondary-dark_blue"}`
-                : isActive
-                  ? `${sticky && "text-white"} text-primary-500`
-                  : "text-black"
-            }`}
-          >
-            <p
-              className={`${
-                isActive ? "base-bold" : "base-medium"
-              } hover:base-bold`}
-            >
-              {item.label}
-            </p>
-          </Link>
-        );
-      })}
+    <section className={cn("mmd:gap-10 flex gap-5 lg:gap-15", className)}>
+      {headerLinks.map((item) => (
+        <Link
+          key={item.route}
+          href={item.route}
+          className={getLinkClasses(item.route)}
+        >
+          <p className={getTextClasses(item.route)}>{item.label}</p>
+        </Link>
+      ))}
     </section>
   );
 };
 
-const Navbar = ({ transparent }: NavbarProps) => {
-  const [sticky, setSticky] = useState<boolean>(false);
+const Navbar = ({ transparent = false }: NavbarProps) => {
+  const [isSticky, setIsSticky] = useState(false);
 
   useEffect(() => {
     const handleScroll = () => {
-      const srollY = window.scrollY;
-      const triggerHeight = 200;
-
-      setSticky(srollY > triggerHeight);
+      const scrollY = window.scrollY;
+      setIsSticky(scrollY > SCROLL_TRIGGER_HEIGHT);
     };
 
     window.addEventListener("scroll", handleScroll);
-
-    return () => {
-      window.removeEventListener("scroll", handleScroll);
-    };
+    return () => window.removeEventListener("scroll", handleScroll);
   }, []);
+
+  const getNavClasses = () => {
+    let baseClasses =
+      "z-50 flex w-full mt-10 items-center justify-between rounded-full px-5 py-2.5 backdrop-blur mmd:px-7.5 mmd:py-3 lg:px-17.5";
+
+    if (isSticky) {
+      return `w-full backdrop-blur px-5 py-2.5 mmd:px-7.5 mmd:py-10 lg:px-17.5 flex items-center justify-between !bg-primary-500 fixed !top-0 left-0 z-30 h-20 max-w-full rounded-none transition-all duration-300`;
+    }
+
+    if (transparent) {
+      return `${baseClasses} absolute top-0 left-0 z-10 bg-black/40`;
+    }
+
+    return `${baseClasses} bg-black/5`;
+  };
+
+  const getButtonClasses = () => {
+    const baseClasses =
+      "font-archivo body-medium ml-auto hidden rounded-full bg-transparent xl:flex transition-colors";
+
+    if (transparent) {
+      return `${baseClasses} border-white text-white hover:bg-white/10`;
+    }
+
+    return `${baseClasses} border-black text-black hover:bg-black/10`;
+  };
+
   return (
-    <nav
-      className={`mmd:px-[30px] mmd:py-[20px] z-50 flex w-full items-center justify-between px-[20px] py-[10px] backdrop-blur lg:px-[70px] ${
-        sticky
-          ? "!bg-primary-500 !fixed top-0 left-0 z-[30] h-[80px] transition-all"
-          : ""
-      } ${
-        !transparent
-          ? "bg-[rgba(0,0,0,0.05)]"
-          : "absolute top-0 left-0 z-10 bg-transparent"
-      }`}
-    >
-      <Logo transparent={transparent} sticky={sticky} />
-      <div className="hidden xl:flex">
-        <NavContent
-          transparent={transparent}
-          otherClasses={`flex gap-[20px] mmd:gap-[40px] lg:gap-[60px]`}
-          sticky={sticky}
-        />
-      </div>
-      <div className="flex items-center justify-center">
-        <Link
-          target="_blank"
-          href="https://phr.charmtracker.com/login.sas?FACILITY_ID=6272ed02550f148ad5039bdc4d23fede7640ec47ce4b24b62e62fe42203ae47d7a68c4657f2ee8b2"
-        >
-          <Button
-            variant="outline"
-            size="lg"
-            className={`font-archivo body-medium ml-auto hidden rounded-[200px] bg-transparent xl:flex ${
-              transparent
-                ? "border-white text-white"
-                : "border-black text-black"
-            }`}
-          >
-            Patient Portal
-          </Button>
-        </Link>
-        <div className="">
-          <MobileNav sticky={sticky} transparent={!transparent} />
+    <section className={cn("relative mx-10")}>
+      <nav className={getNavClasses()}>
+        <Logo transparent={transparent} sticky={isSticky} />
+
+        <div className="hidden xl:flex">
+          <NavContent transparent={transparent} sticky={isSticky} />
         </div>
-      </div>
-    </nav>
+
+        <div className="flex items-center justify-center gap-4">
+          <Link
+            href={PATIENT_PORTAL_URL}
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            <Button variant="outline" size="lg" className={getButtonClasses()}>
+              Patient Portal
+            </Button>
+          </Link>
+
+          <MobileNav sticky={isSticky} transparent={!transparent} />
+        </div>
+      </nav>
+    </section>
   );
 };
 

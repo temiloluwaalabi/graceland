@@ -7,7 +7,7 @@ import { fadeIn } from "@/lib/animations/variants";
 
 const IconBox = ({ boxDesc, BoxTitle, icon, serviceLink }: ServicesProps) => {
   return (
-    <div className="shadow-custom flex h-auto w-full items-center justify-center rounded-[36px] bg-white px-[30px] py-5 md:w-[500px] md:px-[60px] xl:h-[400px]">
+    <div className="shadow-custom flex h-auto w-full items-center justify-center rounded-[36px] bg-[#BEEEFF] px-[30px] py-5 md:px-[60px] xl:h-[400px]">
       <motion.div
         variants={fadeIn}
         initial="hidden"
@@ -24,14 +24,14 @@ const IconBox = ({ boxDesc, BoxTitle, icon, serviceLink }: ServicesProps) => {
             className="h-[38px] w-[38px] object-contain"
           />
         </div>
-        <h5 className="h5-semibold text-black">{BoxTitle}</h5>
-        <p className="body-medium">{boxDesc}</p>
-        {/* <Link
+        <h5 className="h5-semibold max-w-[350px] text-black">{BoxTitle}</h5>
+        <p className="body-normal">{boxDesc}</p>
+        <Link
           className="link-semibold text-primary-500 underline"
           href={serviceLink}
         >
           Read More
-        </Link> */}
+        </Link>
       </motion.div>
     </div>
   );

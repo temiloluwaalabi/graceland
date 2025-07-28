@@ -5,26 +5,27 @@ import useSmoothScroll from "@/hooks/useSmoothScroll";
 import { ChevronDown, MailCheckIcon, PhoneCallIcon } from "lucide-react";
 import Image from "next/image";
 import { motion } from "framer-motion";
-import { fadeInUp, stagger, staggerChildren } from "@/lib/animations/variants";
+import { fadeInUp, stagger } from "@/lib/animations/variants";
 interface ScrollDownIconProps {
-  nextSectionRef: React.RefObject<HTMLDivElement>;
+  nextSectionRef: React.RefObject<HTMLDivElement | null>;
 }
 
 const Hero = ({ nextSectionRef }: ScrollDownIconProps) => {
   const { scrollToSection } = useSmoothScroll();
 
   const handleClick = () => {
-    scrollToSection(nextSectionRef);
+    scrollToSection(nextSectionRef as React.RefObject<HTMLDivElement>);
   };
   return (
-    <section className="xxs:pt-[70px] xs:pt-[75px] mmd:pt-[150px] relative flex h-[600px] w-full flex-col items-center justify-center overflow-hidden bg-black pt-[30px] lg:h-auto">
+    <section className="xxs:pt-[70px] xs:pt-[75px] mmd:pt-[150px] relative flex h-[700px] w-full flex-col items-center justify-center overflow-hidden bg-black pt-[30px] lg:h-[95vh]">
       <div className="absolute top-0 left-0 z-10 h-full w-full bg-black/45" />
       <div className="absolute bottom-0 left-0 z-0 flex h-[600px] w-full items-center justify-end overflow-hidden bg-red-900 mix-blend-hard-light lg:h-full">
         <Image
           fill
-          src="https://res.cloudinary.com/demw7uh0v/image/upload/v1707847754/Rectangle_11_ahc4zy.png"
+          src="https://res.cloudinary.com/davidleo/image/upload/v1753561038/graceland/desktop-landing_qu0hrc.png"
           priority
           alt="hero image"
+          quality={100}
           className="h-auto w-auto object-cover"
         />
       </div>

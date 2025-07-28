@@ -1,17 +1,11 @@
 import type { Metadata } from "next";
-import { Archivo } from "next/font/google";
 import "./globals.css";
 import Newsletter from "@/components/shared/Newsletter";
 import Footer from "@/components/shared/footer/Footer";
 import BackToTop from "@/components/shared/BackToTop";
 import { Toaster } from "@/components/ui/toaster";
 import NextTopLoader from "nextjs-toploader";
-
-const archivo = Archivo({
-  subsets: ["latin"],
-  weight: ["100", "200", "300", "400", "500", "600", "700", "800", "900"],
-  variable: "--font-archivo",
-});
+import { archivo, MlTR } from "./fonts";
 
 export const metadata: Metadata = {
   title: "Graceland Psychiatry",
@@ -64,7 +58,7 @@ export default function RootLayout({
   return (
     <html lang="en">
       {/* <body className={inter.className}>{children}</body> */}
-      <body className={`${archivo.variable}`}>
+      <body className={`${archivo.variable} ${MlTR.variable}antialiased`}>
         <Toaster />
         <NextTopLoader />
         {children}

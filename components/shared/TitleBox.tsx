@@ -20,26 +20,28 @@ const TitleBox = ({
 }: TitleBoxProps) => {
   return (
     <div className={`${alignment}`}>
-      <motion.h3
-        variants={fadeInUp}
-        initial="hidden"
-        whileInView="visible"
-        viewport={{ once: true }}
-        transition={{ duration: 0.6 }}
-        className={`${titleClass} z-10`}
-      >
-        {title}
-      </motion.h3>
-      <motion.p
-        variants={fadeInUp}
-        initial="hidden"
-        viewport={{ once: true }}
-        whileInView="visible"
-        transition={{ duration: 0.6, delay: 0.3 }}
-        className={`${descClass} body-medium`}
-      >
-        {desc}
-      </motion.p>
+      <div className="flex flex-col items-start gap-4">
+        <motion.h3
+          variants={fadeInUp}
+          initial="hidden"
+          whileInView="visible"
+          viewport={{ once: true }}
+          transition={{ duration: 0.6 }}
+          className={`${titleClass} z-10`}
+        >
+          {title}
+        </motion.h3>
+        <motion.p
+          variants={fadeInUp}
+          initial="hidden"
+          viewport={{ once: true }}
+          whileInView="visible"
+          transition={{ duration: 0.6, delay: 0.3 }}
+          className={`${descClass} body-normal`}
+        >
+          {desc}
+        </motion.p>
+      </div>
 
       {btn && (
         <motion.div

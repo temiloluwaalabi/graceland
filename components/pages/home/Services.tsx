@@ -1,12 +1,8 @@
 "use client";
 import IconBox from "@/components/cards/IconBox";
 import TitleBox from "@/components/shared/TitleBox";
-import { Separator } from "@/components/ui/separator";
 import { servicesContent } from "@/constants";
-import { fadeInUp } from "@/lib/animations/variants";
-import { motion, useAnimation } from "framer-motion";
-import { useEffect } from "react";
-import { useInView } from "react-intersection-observer";
+import { motion } from "framer-motion";
 
 const Services = () => {
   // const controls = useAnimation();
@@ -18,20 +14,21 @@ const Services = () => {
   // }, [controls, inView]);
 
   return (
-    <motion.section className="padding pt-10">
-      <motion.div className="flex flex-col items-center justify-center gap-5">
+    <motion.section className="padding w-full pt-10">
+      <motion.div className="flex w-full flex-col items-center justify-center gap-5">
         <motion.div
           initial={{ opacity: 0, y: 20 }}
           whileInView={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.6 }}
           viewport={{ once: true }}
+          className="w-full"
         >
           <TitleBox
             title="Our Services"
             titleClass="h3-bold text-primary-500 text-center"
             desc="We offer personalized mental health services, from therapy and counseling to specialized treatment programs. Click read more to learn how we can support your well-being."
-            descClass="text-center max-w-[800px]"
-            alignment="flex flex-col items-center justify-center"
+            descClass="text-left max-w-[800px]"
+            alignment="flex items-center justify-between !w-full"
             btn
           />
         </motion.div>
@@ -41,7 +38,7 @@ const Services = () => {
           whileInView={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.9, delay: 0.6 }}
           viewport={{ once: true }}
-          className="flex w-full flex-row flex-wrap items-center justify-center gap-x-20 gap-y-[30px] pt-[30px] lg:gap-y-[100px] lg:pt-[120px]"
+          className="grid grid-cols-2 gap-[30px] pt-[30px] lg:pt-[120px]"
         >
           {/* Icon Box */}
           {servicesContent.map((item) => (
@@ -57,7 +54,7 @@ const Services = () => {
         </motion.div>
       </motion.div>
       {/* Separator */}
-      <Separator className="mt-[100px] bg-black" />
+      {/* <Separator className="mt-[100px] bg-black" /> */}
     </motion.section>
   );
 };

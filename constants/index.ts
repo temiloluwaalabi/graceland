@@ -82,25 +82,32 @@ export const servicesContent: ServicesProps[] = [
   },
   {
     icon: "https://res.cloudinary.com/demw7uh0v/image/upload/v1705761648/Graceland%20Psychiatry%20web%20design/spravato_okyddp.png",
-    BoxTitle: "Ketamine",
+    BoxTitle: "Talk Therapy (Psychotherapy)",
     boxDesc:
-      "Administered in-office for the treatment of depression, anxiety and PTSD. ",
+      "Talk therapy provides a safe, confidential space to explore your thoughts, emotions, and behaviors with a licensed professional.",
     serviceLink: "/services/ketamine",
   },
   {
     icon: "https://res.cloudinary.com/demw7uh0v/image/upload/v1705761648/Graceland%20Psychiatry%20web%20design/spravato_okyddp.png",
-    BoxTitle: "Rejoyn",
+    BoxTitle: "Dual Diagnosis IOP: Substance abuse and mental health",
     boxDesc:
-      "The first and only FDA-approved prescription app for the treatment of depression.  ",
-    serviceLink: "/services/rejoyn",
+      "Structured and intense group setting therapy service available in-person for individuals struggling with substance abuse and mental health issues.",
+    serviceLink: "/services/ketamine",
   },
-  {
-    icon: "https://res.cloudinary.com/demw7uh0v/image/upload/v1705761648/Graceland%20Psychiatry%20web%20design/spravato_okyddp.png",
-    BoxTitle: "MDMA-Assisted Psychotherapy",
-    boxDesc:
-      "MDMA used alongside psychological intervention can be helpful in moderate or severe PTSD.",
-    serviceLink: "/services/mdma-assisted-psychotherapy",
-  },
+  // {
+  //   icon: "https://res.cloudinary.com/demw7uh0v/image/upload/v1705761648/Graceland%20Psychiatry%20web%20design/spravato_okyddp.png",
+  //   BoxTitle: "Rejoyn",
+  //   boxDesc:
+  //     "The first and only FDA-approved prescription app for the treatment of depression.  ",
+  //   serviceLink: "/services/rejoyn",
+  // },
+  // {
+  //   icon: "https://res.cloudinary.com/demw7uh0v/image/upload/v1705761648/Graceland%20Psychiatry%20web%20design/spravato_okyddp.png",
+  //   BoxTitle: "MDMA-Assisted Psychotherapy",
+  //   boxDesc:
+  //     "MDMA used alongside psychological intervention can be helpful in moderate or severe PTSD.",
+  //   serviceLink: "/services/mdma-assisted-psychotherapy",
+  // },
 ];
 
 export const Partners = [
