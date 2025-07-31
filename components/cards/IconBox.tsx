@@ -14,7 +14,7 @@ const IconBox = ({
   serviceLink,
 }: ServicesProps) => {
   return (
-    <div className="shadow-custom flex h-auto !w-full items-center justify-start rounded-[36px] bg-[#BEEEFF] px-[30px] py-5 md:px-[60px] xl:h-[400px]">
+    <div className="shadow-custom flex h-full !w-full items-center justify-start rounded-[36px] bg-[#BEEEFF] px-[30px] py-5 md:px-[60px] xl:h-[400px]">
       <motion.div
         variants={fadeIn}
         initial="hidden"
