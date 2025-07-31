@@ -204,16 +204,16 @@
     @apply xxs:text-[16px] text-[20px] leading-[26px] font-medium;
   }
   .base-medium {
-    @apply xs:text-[14px] text-[13px] leading-normal font-medium sm:text-[15px] 2xl:text-[18px];
+    @apply xs:text-[14px] text-[13px] leading-normal font-medium sm:text-[15px] 2xl:!text-[18px];
   }
   .base-normal {
     @apply xs:text-[14px] text-[13px] leading-normal font-light sm:text-[15px] md:text-[18px];
   }
   .base-semibold {
-    @apply text-[18px] leading-normal font-semibold;
+    @apply xs:text-[14px] text-[13px] leading-normal font-semibold sm:text-[15px] 2xl:!text-[18px];
   }
   .base-bold {
-    @apply text-[18px] leading-normal font-bold;
+    @apply xs:text-[14px] text-[13px] leading-normal font-bold sm:text-[15px] 2xl:!text-[18px];
   }
   .padding {
     @apply px-[24px] py-[20px] sm:px-[64px] sm:py-[80px];

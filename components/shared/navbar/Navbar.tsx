@@ -70,7 +70,7 @@ const NavContent = ({
   };
 
   return (
-    <section className={cn("flex gap-8", className)}>
+    <section className={cn("flex gap-4 2xl:gap-10", className)}>
       {headerLinks.map((item) => (
         <Link
           key={item.route}
@@ -99,7 +99,7 @@ const Navbar = ({ transparent = false }: NavbarProps) => {
 
   const getNavClasses = () => {
     const baseClasses =
-      "z-50 flex w-full mt-6 items-center text-white justify-between rounded-[40px] mmd:rounded-full px-5 py-2.5 bg-black/30 backdrop-blur-[10px] mmd:px-7.5 mmd:py-3 lg:px-17.5";
+      "z-50 flex w-full mt-6 items-center text-white justify-between rounded-[40px] mmd:rounded-full px-5 py-2.5 bg-black/30 backdrop-blur-[10px] mmd:px-7.5 mmd:py-3 2xl:px-17.5";
 
     if (isSticky) {
       return `w-full backdrop-blur px-5 py-2.5 mmd:px-7.5 mmd:py-10 lg:px-17.5 flex items-center justify-between !bg-primary-500 fixed !top-0 left-0 z-50 h-24 max-w-full rounded-none transition-all duration-300`;
@@ -114,7 +114,7 @@ const Navbar = ({ transparent = false }: NavbarProps) => {
 
   const getButtonClasses = () => {
     const baseClasses =
-      "font-archivo body-medium ml-auto cursor-pointer hidden rounded-full bg-transparent xl:flex transition-colors";
+      "font-archivo body-medium ml-auto cursor-pointer hidden rounded-full bg-transparent lg:flex transition-colors";
 
     if (transparent) {
       return `${baseClasses} border-white text-white hover:bg-white/10`;
@@ -128,7 +128,7 @@ const Navbar = ({ transparent = false }: NavbarProps) => {
       <nav className={getNavClasses()}>
         <Logo transparent={transparent} sticky={isSticky} />
 
-        <div className="hidden 2xl:flex">
+        <div className="hidden lg:flex">
           <NavContent transparent={transparent} sticky={isSticky} />
         </div>
 
