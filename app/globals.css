@@ -204,7 +204,7 @@
     @apply xxs:text-[16px] text-[20px] leading-[26px] font-medium;
   }
   .base-medium {
-    @apply xs:text-[14px] text-[13px] leading-normal font-medium sm:text-[15px] md:text-[18px];
+    @apply xs:text-[14px] text-[13px] leading-normal font-medium sm:text-[15px] 2xl:text-[18px];
   }
   .base-normal {
     @apply xs:text-[14px] text-[13px] leading-normal font-light sm:text-[15px] md:text-[18px];

@@ -70,7 +70,7 @@ const NavContent = ({
   };
 
   return (
-    <section className={cn("mmd:gap-10 flex gap-5 lg:gap-15", className)}>
+    <section className={cn("flex gap-8", className)}>
       {headerLinks.map((item) => (
         <Link
           key={item.route}
