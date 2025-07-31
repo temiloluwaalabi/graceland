@@ -46,7 +46,7 @@ const MobileNav = ({ transparent, sticky }: MobileNavProps) => {
     ? "hamburger.png"
     : !transparent
       ? "hamburger.png"
-      : "hamburger.svg";
+      : "hamburger.png";
   // const icon = !transparent ? "hamburger.png" : "hamburger.svg";
   return (
     <Sheet>
