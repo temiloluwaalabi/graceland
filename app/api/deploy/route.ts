@@ -19,7 +19,7 @@ export async function POST(request: NextRequest) {
     if (!deployHookUrl) {
       return NextResponse.json(
         { error: "Deploy hook URL not configured" },
-        { status: 500 },
+        { status: 500 }
       );
     }
 
@@ -56,7 +56,7 @@ export async function POST(request: NextRequest) {
         error: "Failed to trigger deployment",
         details: error instanceof Error ? error.message : "Unknown error",
       },
-      { status: 500 },
+      { status: 500 }
     );
   }
 }
