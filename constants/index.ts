@@ -233,7 +233,7 @@ export const TeamMembers: TeamMember[] = [
       "https://res.cloudinary.com/demw7uh0v/image/upload/v1705424856/Graceland%20Psychiatry%20web%20design/Dr_Femi_picture_jnjczc.jpg",
     categories: ["physician", "mental"],
     content:
-      "Dr. Femi Popoola is a board-certified general psychiatrist and child/adolescent psychiatrist with extensive experience in mental health care for all ages.",
+      "Dr. Femi Popoola is a board-certified general psychiatrist and child/adolescent psychiatrist with extensive experience in mental health care for all ages. He is dedicated to providing compassionate, evidence-based treatment and is committed to helping patients achieve their best mental health outcomes.",
   },
   {
     name: "Brandon Brewer",
@@ -244,7 +244,7 @@ export const TeamMembers: TeamMember[] = [
       "https://res.cloudinary.com/demw7uh0v/image/upload/v1705762871/Graceland%20Psychiatry%20web%20design/brewer_ccnc0b.png",
     categories: ["physician"],
     content:
-      "Dr. Brandon Brewer specializes in child and adolescent psychiatry, providing compassionate care for young patients and their families.",
+      "Dr. Brandon Brewer specializes in child and adolescent psychiatry, providing expert care for young patients and their families. He is passionate about supporting children and teens through their mental health journeys.",
   },
   {
     name: "David Mauro",
@@ -255,7 +255,7 @@ export const TeamMembers: TeamMember[] = [
       "https://res.cloudinary.com/demw7uh0v/image/upload/v1712471390/PHOTO-2024-02-21-17-31-58_kjgdu8.jpg",
     categories: ["physician"],
     content:
-      "Dr. David Mauro is a board-certified general psychiatrist dedicated to helping patients achieve mental wellness through evidence-based treatments.",
+      "Dr. David Mauro is a board-certified general psychiatrist dedicated to helping patients achieve mental wellness through evidence-based treatments and personalized care.",
   },
   {
     name: "Alejandro Sanchez",
@@ -266,7 +266,7 @@ export const TeamMembers: TeamMember[] = [
       "https://res.cloudinary.com/demw7uh0v/image/upload/v1712471390/PHOTO-2024-02-21-17-31-58_kjgdu8.jpg",
     categories: ["physician"],
     content:
-      "Dr. Alejandro Sanchez is a physician psychiatrist committed to providing high-quality psychiatric care to his patients.",
+      "Dr. Alejandro Sanchez is a physician psychiatrist committed to providing high-quality psychiatric care and supporting patients on their path to recovery.",
   },
   {
     name: "Jordan Davis",
@@ -277,7 +277,7 @@ export const TeamMembers: TeamMember[] = [
       "https://res.cloudinary.com/demw7uh0v/image/upload/v1705762848/Graceland%20Psychiatry%20web%20design/davis_fzhsrr.png",
     categories: ["nurse"],
     content:
-      "Jordan Davis is a psychiatric nurse practitioner with a passion for supporting patients in their mental health journeys.",
+      "Jordan Davis is a psychiatric nurse practitioner with a passion for supporting patients in their mental health journeys, focusing on holistic and patient-centered care.",
   },
   {
     name: "Joyce Sanni",
@@ -288,7 +288,7 @@ export const TeamMembers: TeamMember[] = [
       "https://res.cloudinary.com/demw7uh0v/image/upload/v1719614101/WhatsApp_Image_2024-06-28_at_22.40.17_eebdeb61_duqjet.jpg",
     categories: ["nurse"],
     content:
-      "Joyce Sanni is a skilled psychiatric nurse practitioner dedicated to providing compassionate and effective mental health care.",
+      "Joyce Sanni is a skilled psychiatric nurse practitioner dedicated to providing compassionate and effective mental health care for individuals of all ages.",
   },
   {
     name: "Taiwo Okubanjo",
@@ -299,7 +299,7 @@ export const TeamMembers: TeamMember[] = [
       "https://res.cloudinary.com/demw7uh0v/image/upload/v1712670319/Taiwo_Okubanjo_ymytxn.jpg",
     categories: ["nurse"],
     content:
-      "Taiwo Okubanjo is a dual-certified nurse practitioner specializing in psychiatric and family health services.",
+      "Taiwo Okubanjo is a dual-certified nurse practitioner specializing in psychiatric and family health services, committed to supporting patients' mental and physical well-being.",
   },
   {
     name: "Jerilyn Brown",
@@ -310,7 +310,7 @@ export const TeamMembers: TeamMember[] = [
       "https://res.cloudinary.com/demw7uh0v/image/upload/v1712441840/IMG_5416_i58xjx.jpg",
     categories: ["nurse"],
     content:
-      "Jerilyn Brown is a psychiatric nurse practitioner focused on holistic and patient-centered mental health care.",
+      "Jerilyn Brown is a psychiatric nurse practitioner focused on holistic and patient-centered mental health care, helping clients achieve their wellness goals.",
   },
   {
     name: "Raquel Vallejo-Moore",
@@ -321,7 +321,7 @@ export const TeamMembers: TeamMember[] = [
       "https://res.cloudinary.com/demw7uh0v/image/upload/v1705762869/Graceland%20Psychiatry%20web%20design/98de07d34d91289abafd39b5d8875ca2_lvsfdm.png",
     categories: ["nurse"],
     content:
-      "Raquel Vallejo-Moore is a psychiatric physician assistant providing expert support in mental health diagnosis and treatment.",
+      "Raquel Vallejo-Moore is a psychiatric physician assistant providing expert support in mental health diagnosis and treatment for diverse patient needs.",
   },
   {
     name: "Amanda Berry",
@@ -332,18 +332,18 @@ export const TeamMembers: TeamMember[] = [
       "https://res.cloudinary.com/demw7uh0v/image/upload/v1726510637/Graceland%20Psychiatry%20web%20design/IMG_7868_d99tcs.jpg",
     categories: ["nurse"],
     content:
-      "Amanda Berry is a psychiatric nurse practitioner with a commitment to improving mental health outcomes for her patients.",
+      "Amanda Berry is a psychiatric nurse practitioner with a commitment to improving mental health outcomes for her patients through compassionate care.",
   },
   {
-    name: "Brenda Garcia",
+    name: "Dr. Brenda Garcia",
     slug: "brenda-garcia",
     position: "LPC",
     occu: "Therapist",
     image:
-      "https://res.cloudinary.com/demw7uh0v/image/upload/v1726510637/Graceland%20Psychiatry%20web%20design/IMG_7868_d99tcs.jpg",
+      "https://res.cloudinary.com/davidleo/image/upload/v1753771362/graceland/4f3ab6ebfc02e19759c4a74b0de7f7a46caf7c0b_fhet7d.jpg",
     categories: ["therapist"],
     content:
-      "Brenda Garcia is a licensed professional counselor helping clients navigate life's challenges through therapy.",
+      "Brenda Garcia is a licensed professional counselor helping clients navigate life's challenges through therapy, focusing on empowerment and personal growth.",
   },
   {
     name: "Madhuri Govindu",
@@ -351,10 +351,10 @@ export const TeamMembers: TeamMember[] = [
     position: "LPC",
     occu: "Therapist",
     image:
-      "https://res.cloudinary.com/demw7uh0v/image/upload/v1726510637/Graceland%20Psychiatry%20web%20design/IMG_7868_d99tcs.jpg",
+      "https://res.cloudinary.com/davidleo/image/upload/v1753771362/graceland/36533622e51712700072b099de96e9bb6a0ada4f_y6n1r4.jpg",
     categories: ["therapist"],
     content:
-      "Do you carry a heavy emotional burden? Did something bad happen and you feel like you cannot move on? I understand how you feel. I’m here to help you heal, break free, and reclaim your power. I help clients regain control of their own emotions and feel comfortable in your own skin again. I help with overcoming trauma and low self esteem. I am EMDR trained, ADHD certified, Certified Sex Therapist, CBT-TF trained and where talk therapy stops EMDR begins. EMDR, is a state of art therapy designed to desensitize the emotional charge held in traumatic memories. I combine these powerful tools to help you break free from the chains of your past and guide you towards healing and personal empowerment. I’m here, not just as a therapist, but as someone who truly understands the weight of what you’re going through. If you’re ready to start healing, let’s take this journey together, and thrive.",
+      "Madhuri Govindu is an EMDR-trained, ADHD-certified, and sex therapy-certified therapist. She specializes in trauma recovery, self-esteem, and personal empowerment, combining talk therapy and EMDR to help clients heal and thrive.",
   },
   {
     name: "Luis Saldana Loredo",
@@ -362,10 +362,10 @@ export const TeamMembers: TeamMember[] = [
     position: "LPC",
     occu: "Licensed Professional Counselor",
     image:
-      "https://res.cloudinary.com/demw7uh0v/image/upload/v1726510637/Graceland%20Psychiatry%20web%20design/IMG_7868_d99tcs.jpg",
+      "https://res.cloudinary.com/davidleo/image/upload/v1753771372/graceland/4f83493e57f06b93955e21d621feeedc0adcab22_pguvb4.jpg",
     categories: ["therapist"],
     content:
-      "Luis Saldana Loredo M.S., LPC is a Licensed Professional Counselor in the state of Texas and a graduate of the University of Oregon and Capella University. Luis obtained a Master’s of Science in Clinical Psychology with a specialization in Counseling. In addition, Luis is fluent in Spanish. Luis enjoys helping clients explore ways to make changes in their lives and behaviors, which will afford them the opportunity to view their future with hope. Luis has an eclectic approach to working with adults, adolescents, children, and families with a variety of presenting issues such as anxiety, depression, trauma, stress-management, anger management, childhood disorders, relationships issues, emotional and physical abuse, self-esteem, communication, and family conflict. He has experience in administering and scoring and interpreting a variety of psychological assessments. Luis believes the client is the expert in his or her own life experiences and with guidance and working together can help find peace and direction. Luis’ goal is to create a safe, therapeutic environment where the client feels comfortable to explore difficult thoughts, feelings, and behaviors.Luis is passionate about his work and looks forward to helping others reach their goals, assisting individuals in transforming their lives through empowerment in finding unique and personalized solutions",
+      "Luis Saldana Loredo, M.S., LPC, is a Licensed Professional Counselor fluent in Spanish. He helps clients explore positive changes and offers an eclectic approach for adults, adolescents, children, and families facing anxiety, depression, trauma, and more.",
   },
   {
     name: "Marianne Adams",
@@ -373,10 +373,10 @@ export const TeamMembers: TeamMember[] = [
     position: "LPC",
     occu: "Therapist",
     image:
-      "https://res.cloudinary.com/demw7uh0v/image/upload/v1726510637/Graceland%20Psychiatry%20web%20design/IMG_7868_d99tcs.jpg",
+      "https://res.cloudinary.com/davidleo/image/upload/v1753771363/graceland/cbfa41099a98a8611347cfaedaa27eefa34f16ac_i30sxt.jpg",
     categories: ["therapist"],
     content:
-      "I am a board certified clinical mental health therapist with over 5 years of experience working and training in the clinical mental health field. I have worked with clients with a wide range of concerns including depression, anxiety, trauma and stress issues, anger issues, eating disorders, career challenges, bipolar and ADHD. I also helped many people who have experienced physical trauma or emotional abuse. My past experience involves children, adolescents, families and adults. My current focus is primarily working with adolescents and adults. My therapy style is warm and interactive. I believe in treating anyone with respect, sensitivity, and compassion, and I don't believe in stigmatizing labels. My approach combines person-centered, cognitive-behavioral, humanistic, psychodynamic and reality theory. I will tailor our dialog and treatment plan to meet your unique and specific needs! It takes courage to seek a more fulfilling and happier life and to take the first steps towards change. If you are ready to take that step, I am here to support and empower you. I look forward to working with you!",
+      "Marianne Adams is a board-certified clinical mental health therapist with over 5 years of experience. She works with adolescents and adults, using a warm, interactive approach tailored to each client's unique needs.",
   },
   {
     name: "Paul Martinez",
@@ -384,10 +384,10 @@ export const TeamMembers: TeamMember[] = [
     position: "LPC-S",
     occu: "Therapist",
     image:
-      "https://res.cloudinary.com/demw7uh0v/image/upload/v1726510637/Graceland%20Psychiatry%20web%20design/IMG_7868_d99tcs.jpg",
+      "https://res.cloudinary.com/davidleo/image/upload/v1753771361/graceland/34776bbf61e3b3668411b04b0cc68ccaaeea7089_jfcukn.jpg",
     categories: ["therapist"],
     content:
-      "I am a compassionate and caring therapist that is looking to help you find your own path out of the hard times. I use approaches that have been proven to work. We will work on developing tools to help you cope with issues you are dealing with now and further down the road.I use Cognitive Behavioral Approach, EMDR, and many other forms of therapy. I am skilled in dealing with trauma, ADHD, dependency, marriage and family, and other difficult issues.",
+      "Paul Martinez is a compassionate therapist who uses proven approaches like CBT and EMDR. He helps clients develop coping tools for trauma, ADHD, dependency, and family issues.",
   },
   {
     name: "James Romo",
@@ -395,10 +395,32 @@ export const TeamMembers: TeamMember[] = [
     position: "MA, LPC",
     occu: "Licensed Professional Counselor",
     image:
-      "https://res.cloudinary.com/demw7uh0v/image/upload/v1726510637/Graceland%20Psychiatry%20web%20design/IMG_7868_d99tcs.jpg",
+      "https://res.cloudinary.com/davidleo/image/upload/v1753771365/graceland/9f22e6a0127c99b6a3850e5e5ea7049109199e92_f0wnnq.png",
     categories: ["mental"],
     content:
-      "James Romo is a Licensed Professional Counselor, he is the program director for IOP who brings warmth, compassion, and a strong sense of connection to his work with clients. With a Master's degree in Professional Counseling from Stephen F. Austin State University, James has experience working with a wide range of individuals, including college students, adults navigating life transitions, and those managing more complex challenges like severe mental illness or addiction. James believes in creating a safe and supportive space where clients feel truly heard. His approach is flexible and down-to-earth, always focused on helping people build practical tools for coping and growth. Over the years, he has led individual, group, and family counseling sessions in a variety of settings from community mental health centers to addiction treatment programs and even high-pressure corporate environments. Outside of his counseling work, James is also active in his faith community, where he serves as a worship leader. Whether he's playing guitar, connecting with others, or spending time outdoors, he brings the same genuine care and attentiveness to every part of his life. At Graceland Psychiatry, James is excited to walk alongside clients as they explore their goals, overcome challenges, and build lives that feel more balanced and fulfilling.",
+      "James Romo is a Licensed Professional Counselor and IOP program director. He creates a safe, supportive space for clients, helping them build practical tools for coping and growth through individual, group, and family counseling.",
+  },
+  {
+    name: "Paula Lance",
+    slug: "paula-lance",
+    position: "LCDC",
+    occu: "Licensed Professional Counselor",
+    image:
+      "https://res.cloudinary.com/davidleo/image/upload/v1753771361/graceland/34776bbf61e3b3668411b04b0cc68ccaaeea7089_jfcukn.jpg",
+    categories: ["mental"],
+    content:
+      "Paula Lance is a Licensed Chemical Dependency Counselor dedicated to helping clients overcome addiction and mental health challenges through supportive counseling and evidence-based strategies.",
+  },
+  {
+    name: "Maurillio Cortez",
+    slug: "maurillio-cortez",
+    position: "MA, LPC",
+    occu: "Case Manager",
+    image:
+      "https://res.cloudinary.com/davidleo/image/upload/v1753771361/graceland/34776bbf61e3b3668411b04b0cc68ccaaeea7089_jfcukn.jpg",
+    categories: ["mental"],
+    content:
+      "Maurillio Cortez is a Licensed Professional Counselor and case manager who supports clients in navigating mental health resources and building skills for lasting wellness.",
   },
 ];
 
