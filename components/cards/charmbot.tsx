@@ -20,17 +20,3 @@ export default function CharmBot() {
     </>
   );
 }
-
-// Usage in your page or layout:
-// import CharmBot from './components/CharmBot'
-//
-// export default function Layout({ children }) {
-//   return (
-//     <html>
-//       <body>
-//         {children}
-//         <CharmBot />
-//       </body>
-//     </html>
-//   )
-// }

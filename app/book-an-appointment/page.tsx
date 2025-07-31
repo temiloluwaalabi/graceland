@@ -143,14 +143,14 @@ const BookAppointmentPage = () => {
             </div>
 
             <div className="grid gap-6 md:grid-cols-3">
-              {clinics.map((clinic, index) => (
+              {clinics.map((clinic) => (
                 <motion.div
                   key={clinic.id}
                   variants={delayedFadeInUp}
                   initial="hidden"
                   whileInView="visible"
                   viewport={{ once: true }}
-                  custom={index}
+                  // custom={index}
                   className="group cursor-pointer rounded-[20px] border border-gray-100 bg-white p-6 shadow-lg transition-all duration-300 hover:-translate-y-1 hover:shadow-xl"
                   onClick={() => handleClinicSelect(clinic)}
                 >
@@ -176,7 +176,7 @@ const BookAppointmentPage = () => {
                           clipRule="evenodd"
                         />
                       </svg>
-                      <span className="text-sm text-gray-700">
+                      <span className="line-clamp-1 text-sm text-ellipsis text-gray-700">
                         {clinic.address}
                       </span>
                     </div>
