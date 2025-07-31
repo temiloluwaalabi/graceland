@@ -42,13 +42,15 @@ export const servicesContent: ServicesProps[] = [
     boxDesc:
       "We specialize in conducting thorough psychiatric evaluation for children and adults",
     serviceLink: "/services/psychiatric-evaluation-and-testing",
+    hasLink: true,
   },
   {
     icon: "https://res.cloudinary.com/demw7uh0v/image/upload/v1705761644/Graceland%20Psychiatry%20web%20design/neuro_hlogzx.png",
     BoxTitle: "BrainView NeuralScan Testing",
     boxDesc:
       "What if you were wrongly diagnosed? At Graceland, we employ EEG brain testing to identify biological markers of psychiatric disorders.",
-    serviceLink: "/services/brainview-neuralscan-testing",
+    // serviceLink: "/services/brainview-neuralscan-testing",
+    // hasLink: true,
   },
   {
     icon: "https://res.cloudinary.com/demw7uh0v/image/upload/v1705761644/Graceland%20Psychiatry%20web%20design/neuro_hlogzx.png",
@@ -56,13 +58,14 @@ export const servicesContent: ServicesProps[] = [
     boxDesc:
       "We offer ADHD testing service for children and adults through complete psychiatric evaluation and neuropsychological testing using T.O.V.A or BrainView NeuralScan",
     serviceLink: "/services/neuropsychological-testing-for-adhd",
+    hasLink: true,
   },
   {
     icon: "https://res.cloudinary.com/demw7uh0v/image/upload/v1705761642/Graceland%20Psychiatry%20web%20design/meditation_vxjwcl.png",
     BoxTitle: "Medication Management",
     boxDesc:
       "We provide medication management for a wide range of psychiatric disorders",
-    serviceLink: "/services/meditation-management",
+    // serviceLink: "/services/meditation-management",
   },
   {
     icon: "https://res.cloudinary.com/demw7uh0v/image/upload/v1705761642/Graceland%20Psychiatry%20web%20design/vitamins_fn8vky.png",
@@ -70,13 +73,14 @@ export const servicesContent: ServicesProps[] = [
     boxDesc:
       "We recommend vitamins and supplements that may be helpful as adjuncts in the treatment of certain mental health disorders",
     serviceLink: "/services/vitamins-and-supplements",
+    hasLink: true,
   },
   {
     icon: "https://res.cloudinary.com/demw7uh0v/image/upload/v1705761651/Graceland%20Psychiatry%20web%20design/telehealth_qnddmd.png",
     BoxTitle: "Telehealth",
     boxDesc:
       "You may choose to see your doctor from the comfort of your home by taking advantage of our virtual telehealth option ",
-    serviceLink: "/services/telehealth",
+    // serviceLink: "/services/telehealth",
   },
   {
     icon: "https://res.cloudinary.com/demw7uh0v/image/upload/v1705761653/Graceland%20Psychiatry%20web%20design/tmstherapy_axv2dc.png",
@@ -84,6 +88,7 @@ export const servicesContent: ServicesProps[] = [
     boxDesc:
       "TMS Therapy is a neuromodulation treatment cleared by the US Food and Drug Administration (FDA) for patients suffering from treatment-resistant depression",
     serviceLink: "/services/tms-therapy",
+    hasLink: true,
   },
   {
     icon: "https://res.cloudinary.com/demw7uh0v/image/upload/v1705761648/Graceland%20Psychiatry%20web%20design/spravato_okyddp.png",
@@ -91,20 +96,22 @@ export const servicesContent: ServicesProps[] = [
     boxDesc:
       "Intranasal Esketamine for rapid resolution of treatment-resistant depression and suicidal thoughts",
     serviceLink: "/services/spravato",
+    hasLink: true,
   },
   {
     icon: "https://res.cloudinary.com/demw7uh0v/image/upload/v1705761648/Graceland%20Psychiatry%20web%20design/spravato_okyddp.png",
     BoxTitle: "Talk Therapy (Psychotherapy)",
     boxDesc:
       "Talk therapy provides a safe, confidential space to explore your thoughts, emotions, and behaviors with a licensed professional.",
-    serviceLink: "/services/ketamine",
+    // serviceLink: "/services/ketamine",
   },
   {
     icon: "https://res.cloudinary.com/demw7uh0v/image/upload/v1705761648/Graceland%20Psychiatry%20web%20design/spravato_okyddp.png",
     BoxTitle: "Dual Diagnosis IOP: Substance abuse and mental health",
     boxDesc:
       "Structured and intense group setting therapy service available in-person for individuals struggling with substance abuse and mental health issues.",
-    serviceLink: "/services/ketamine",
+    // serviceLink: "/services/ketamine",
+    // hasLink: true,
   },
   // {
   //   icon: "https://res.cloudinary.com/demw7uh0v/image/upload/v1705761648/Graceland%20Psychiatry%20web%20design/spravato_okyddp.png",

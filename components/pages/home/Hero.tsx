@@ -2,6 +2,7 @@
 import { motion } from "framer-motion";
 import { ChevronDown, MailCheckIcon, Phone } from "lucide-react";
 import Image from "next/image";
+// import Link from "next/link";
 
 import CustomButton from "@/components/shared/CustomButton";
 import Heading from "@/components/shared/Heading";
@@ -68,18 +69,21 @@ const Hero = ({ nextSectionRef }: ScrollDownIconProps) => {
             >
               <CustomButton
                 title="Book an Appointment"
-                btnLink="contact"
+                btnLink="/book-an-appointment"
                 btnClass="bg-primary-500 text-white"
                 icon={MailCheckIcon}
                 // showIcon
               />
             </motion.div>
           </div>
-          <motion.div variants={fadeInUp} transition={{ duration: 0.12 }}>
-            <p className="text-sm text-white md:text-base lg:text-xl">
+          {/* <motion.div variants={fadeInUp} transition={{ duration: 0.12 }}>
+            <Link
+              href="mailto:contact@gracelandpsychiatry.com"
+              className="text-sm text-white md:text-base lg:text-xl"
+            >
               contact@gracelandpsychiatry.com
-            </p>
-          </motion.div>
+            </Link>
+          </motion.div> */}
         </motion.div>
       </div>
       <div

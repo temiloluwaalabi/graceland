@@ -49,6 +49,7 @@ const Services = () => {
                 BoxTitle={item.BoxTitle}
                 boxDesc={item.boxDesc}
                 serviceLink={item.serviceLink}
+                hasLink={item.hasLink}
               />
             </motion.div>
           ))}

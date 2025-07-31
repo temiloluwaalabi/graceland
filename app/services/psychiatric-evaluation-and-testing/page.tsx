@@ -38,7 +38,7 @@ const PsychiatricTesting = () => {
           </p>
           <CustomButton
             title="Book an Appointment"
-            btnLink="/contact"
+            btnLink="/book-an-appointment"
             btnClass="bg-primary-500 text-white mt-[10px]"
             icon={MailCheckIcon}
             showIcon

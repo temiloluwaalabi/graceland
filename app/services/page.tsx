@@ -70,7 +70,7 @@ const ServicesPage = () => {
             textDesc="The team here at GraceLand is led by a physician with specialized training in General Psychiatry and Child and Adolescent Psychiatry."
             secondDesc="Our goal is to provide patient-centered care with 100% satisfaction. You can be confident that the best treatment options will be offered throughout your care."
             btnTitle="Book an Appointment"
-            btnLink="/contact"
+            btnLink="/book-an-appointment"
           />
         </div>
       </section>

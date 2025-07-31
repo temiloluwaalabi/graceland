@@ -28,7 +28,7 @@ const ServiceContainer = () => {
         </p>
         <CustomButton
           title="Book an Appointment"
-          btnLink="appointment"
+          btnLink="/book-an-appointment"
           btnClass="bg-primary-500 text-white mt-[10px]"
           icon={PhoneCallIcon}
         />

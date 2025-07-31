@@ -56,7 +56,7 @@ const MobileNav = ({ transparent, sticky }: MobileNavProps) => {
           width={21.684}
           height={16.263}
           alt="hamburger"
-          className="flex cursor-pointer xl:hidden"
+          className="flex cursor-pointer 2xl:hidden"
         />
       </SheetTrigger>
       <SheetContent

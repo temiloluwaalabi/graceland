@@ -6,7 +6,13 @@ import Link from "next/link";
 import { fadeIn } from "@/lib/animations/variants";
 import { ServicesProps } from "@/types";
 
-const IconBox = ({ boxDesc, BoxTitle, icon, serviceLink }: ServicesProps) => {
+const IconBox = ({
+  boxDesc,
+  BoxTitle,
+  icon,
+  hasLink,
+  serviceLink,
+}: ServicesProps) => {
   return (
     <div className="shadow-custom flex h-auto !w-full items-center justify-start rounded-[36px] bg-[#BEEEFF] px-[30px] py-5 md:px-[60px] xl:h-[400px]">
       <motion.div
@@ -31,12 +37,14 @@ const IconBox = ({ boxDesc, BoxTitle, icon, serviceLink }: ServicesProps) => {
         <p className="body-normal line-clamp-2 max-w-[500px] text-ellipsis">
           {boxDesc}
         </p>
-        <Link
-          className="link-semibold text-primary-500 underline"
-          href={serviceLink}
-        >
-          Read More
-        </Link>
+        {hasLink && serviceLink && (
+          <Link
+            className="link-semibold text-primary-500 w-fit !no-underline hover:!underline"
+            href={serviceLink}
+          >
+            Read More
+          </Link>
+        )}
       </motion.div>
     </div>
   );

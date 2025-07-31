@@ -7,7 +7,8 @@ export interface ServicesProps {
   icon: string;
   BoxTitle: string;
   boxDesc: string;
-  serviceLink: string;
+  serviceLink?: string;
+  hasLink?: boolean;
 }
 
 export interface PartnerImage {

@@ -67,7 +67,7 @@ const ServiceHeader = ({
         {btn && (
           <CustomButton
             title="Book an Appointment"
-            btnLink="contact"
+            btnLink="/book-an-appointment"
             btnClass="bg-primary-500 text-white mt-4"
             icon={MailCheckIcon}
             showIcon

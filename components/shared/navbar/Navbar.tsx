@@ -128,7 +128,7 @@ const Navbar = ({ transparent = false }: NavbarProps) => {
       <nav className={getNavClasses()}>
         <Logo transparent={transparent} sticky={isSticky} />
 
-        <div className="hidden xl:flex">
+        <div className="hidden 2xl:flex">
           <NavContent transparent={transparent} sticky={isSticky} />
         </div>
 
