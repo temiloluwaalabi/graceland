@@ -77,11 +77,9 @@ export default function RootLayout({
       <body className={`${archivo.variable} ${MlTR.variable} antialiased`}>
         <Toaster />
         <NextTopLoader />
-        <ClientOnly>
-          {children}
-          <BackToTop />
-          <Footer />
-        </ClientOnly>
+        <ClientOnly>{children}</ClientOnly>
+        <BackToTop />
+        <Footer />
       </body>
     </html>
   );
