@@ -249,7 +249,7 @@ const BookAppointmentPage = () => {
                           {selectedClinic.address}
                         </span>
                       </div>
-                      <div className="flex items-center gap-2 text-gray-600">
+                      {/* <div className="flex items-center gap-2 text-gray-600">
                         <svg
                           className="text-primary-500 h-4 w-4"
                           fill="currentColor"
@@ -258,15 +258,15 @@ const BookAppointmentPage = () => {
                           <path d="M2 3a1 1 0 011-1h2.153a1 1 0 01.986.836l.74 4.435a1 1 0 01-.54 1.06l-1.548.773a11.037 11.037 0 006.105 6.105l.774-1.548a1 1 0 011.059-.54l4.435.74a1 1 0 01.836.986V17a1 1 0 01-1 1h-2C7.82 18 2 12.18 2 5V3z" />
                         </svg>
                         <span className="text-sm">{selectedClinic.phone}</span>
-                      </div>
+                      </div> */}
                     </div>
                   </div>
-                  <div className="text-right">
+                  {/* <div className="text-right">
                     <div className="text-primary-dark-blue inline-flex items-center gap-2 rounded-full bg-green-100 px-3 py-1 text-sm font-medium">
                       <div className="bg-primary-dark-blue h-2 w-2 rounded-full"></div>
                       Available for Booking
                     </div>
-                  </div>
+                  </div> */}
                 </div>
               </div>
             </div>
