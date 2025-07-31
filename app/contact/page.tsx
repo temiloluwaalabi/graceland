@@ -6,6 +6,7 @@ import Image from "next/image";
 import ContactForm from "@/components/forms/Contact";
 import MaxWidthContainer from "@/components/layout/max-width-container";
 import Navbar from "@/components/shared/navbar/Navbar";
+import Newsletter from "@/components/shared/Newsletter";
 import { Separator } from "@/components/ui/separator";
 import { delayedFadeInUp, fadeInUp } from "@/lib/animations/variants";
 const ContactPage = () => {
@@ -71,7 +72,7 @@ const ContactPage = () => {
               </div>
               <div>
                 <h4 className="body-medium text-[#222]">Phone Number</h4>
-                <div className="text-base font-light text-[#909090]">
+                <div className="flex flex-col text-base font-light text-[#909090]">
                   <span>210-868-5801</span>
                   <span>573-606-8644</span>
                 </div>
@@ -139,6 +140,7 @@ const ContactPage = () => {
           </div>
         </div>
       </MaxWidthContainer>
+      <Newsletter />
     </main>
   );
 };

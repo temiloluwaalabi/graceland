@@ -4,6 +4,7 @@ import Image from "next/image";
 
 import ServicesCard from "@/components/cards/ServicesCard";
 import Navbar from "@/components/shared/navbar/Navbar";
+import Newsletter from "@/components/shared/Newsletter";
 import SSServiceHeader from "@/components/shared/SSServiceHeader";
 import TextBox from "@/components/shared/TextBox";
 import { ServicesContent } from "@/constants";
@@ -119,6 +120,7 @@ const ServicesPage = () => {
           ))}
         </div>
       </div>
+      <Newsletter />
     </main>
   );
 };

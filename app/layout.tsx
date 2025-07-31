@@ -2,9 +2,9 @@ import type { Metadata } from "next";
 import "./globals.css";
 import NextTopLoader from "nextjs-toploader";
 
+import CharmBot from "@/components/cards/charmbot";
 import BackToTop from "@/components/shared/BackToTop";
 import Footer from "@/components/shared/footer/Footer";
-import Newsletter from "@/components/shared/Newsletter";
 import { Toaster } from "@/components/ui/toaster";
 
 import { archivo, MlTR } from "./fonts";
@@ -61,10 +61,11 @@ export default function RootLayout({
     <html lang="en">
       {/* <body className={inter.className}>{children}</body> */}
       <body className={`${archivo.variable} ${MlTR.variable}antialiased`}>
+        <CharmBot />
+
         <Toaster />
         <NextTopLoader />
         {children}
-        <Newsletter />
         <BackToTop />
         <Footer />
       </body>

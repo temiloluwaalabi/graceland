@@ -3,7 +3,9 @@ import { motion } from "framer-motion";
 import Image from "next/image";
 import { useState } from "react";
 
+import MaxWidthContainer from "@/components/layout/max-width-container";
 import Navbar from "@/components/shared/navbar/Navbar";
+import { Button } from "@/components/ui/button";
 import { delayedFadeInUp, fadeInUp } from "@/lib/animations/variants";
 
 interface Clinic {
@@ -21,7 +23,7 @@ const clinics: Clinic[] = [
     id: "northeast",
     name: "North East Clinic",
     location: "North East",
-    address: "123 Northeast Blvd, San Antonio, TX 78218",
+    address: "2411 NE Loop 410, Suite 114, San Antonio, TX 78217",
     phone: "(210) 555-0123",
     iframeUrl:
       "https://ehr.charmtracker.com/publicCal.sas?method=getCal&digest=7640ec47ce4b24b63af2f38b429d96020ceb307f0671775bada2c3a3c67628782da6cec48e5020f0a2cf5cdb05f39c3adebf17855dc5f624",
@@ -30,9 +32,9 @@ const clinics: Clinic[] = [
   },
   {
     id: "westoverhills",
-    name: "West Over Hills Clinic",
-    location: "West Over Hills",
-    address: "456 West Over Hills Dr, San Antonio, TX 78251",
+    name: "Westover Hills Clinic",
+    location: "Westover Hills",
+    address: "11212 State Hwy 151, Plaza 2, Suite 120, San Antonio, TX 78251",
     phone: "(210) 555-0456",
     iframeUrl:
       "https://ehr.charmtracker.com/publicCal.sas?method=getCal&digest=7640ec47ce4b24b6fef42d91763e4a031cda16811de569d1ada2c3a3c67628782da6cec48e5020f0a2cf5cdb05f39c3adebf17855dc5f624",
@@ -43,7 +45,7 @@ const clinics: Clinic[] = [
     id: "newbraunfels",
     name: "New Braunfels Clinic",
     location: "New Braunfels",
-    address: "789 Main Street, New Braunfels, TX 78130",
+    address: "790 Generations Drive, Suite 210, New Braunfels, TX 78130",
     phone: "(830) 555-0789",
     iframeUrl:
       "https://ehr.charmtracker.com/publicCal.sas?method=getCal&digest=7640ec47ce4b24b6fef42d91763e4a03146e54a35f9503d7ada2c3a3c67628782da6cec48e5020f0a2cf5cdb05f39c3adebf17855dc5f624",
@@ -113,70 +115,72 @@ const BookAppointmentPage = () => {
         </section>
       </section>
 
-      {!selectedClinic ? (
-        /* Location Selection */
-        <section className="mx-4 py-[40px] sm:mx-6 sm:py-[50px] md:mx-8 md:py-[60px] lg:mx-10 lg:py-[72px]">
-          <div className="mb-8 text-center lg:mb-12">
-            <motion.h2
-              variants={fadeInUp}
-              initial="hidden"
-              whileInView="visible"
-              viewport={{ once: true }}
-              className="h2-semibold text-primary-500 mb-4 text-[24px] sm:text-[28px] md:text-[32px] lg:text-[36px]"
-            >
-              Select Your Preferred Location
-            </motion.h2>
-            <motion.p
-              variants={delayedFadeInUp}
-              initial="hidden"
-              whileInView="visible"
-              viewport={{ once: true }}
-              className="body-normal mx-auto max-w-2xl text-gray-600"
-            >
-              We have multiple convenient locations to serve you better. Choose
-              the clinic that works best for your schedule and location.
-            </motion.p>
-          </div>
-
-          <div className="grid gap-6 md:grid-cols-2 lg:grid-cols-3">
-            {clinics.map((clinic, index) => (
-              <motion.div
-                key={clinic.id}
+      <MaxWidthContainer className="!py-0">
+        {!selectedClinic ? (
+          /* Location Selection */
+          <section className="mx-4 py-[20px] sm:mx-6 sm:py-[20px] md:mx-8 md:py-[30px] lg:mx-10 lg:py-[42px]">
+            <div className="mb-8 text-center lg:mb-12">
+              <motion.h2
+                variants={fadeInUp}
+                initial="hidden"
+                whileInView="visible"
+                viewport={{ once: true }}
+                className="h2-semibold text-primary-500 mb-4 text-[24px] sm:text-[28px] md:text-[32px] lg:text-[36px]"
+              >
+                Select Your Preferred Location
+              </motion.h2>
+              <motion.p
                 variants={delayedFadeInUp}
                 initial="hidden"
                 whileInView="visible"
                 viewport={{ once: true }}
-                custom={index}
-                className="group cursor-pointer rounded-[20px] border border-gray-100 bg-white p-6 shadow-lg transition-all duration-300 hover:-translate-y-1 hover:shadow-xl"
-                onClick={() => handleClinicSelect(clinic)}
+                className="body-normal mx-auto max-w-2xl text-gray-600"
               >
-                <div className="mb-4">
-                  <h3 className="h3-semibold text-primary-500 group-hover:text-primary-600 mb-2 transition-colors">
-                    {clinic.name}
-                  </h3>
-                  <p className="mb-4 text-sm text-gray-600">
-                    {clinic.description}
-                  </p>
-                </div>
+                We have multiple convenient locations to serve you better.
+                Choose the clinic that works best for your schedule and
+                location.
+              </motion.p>
+            </div>
 
-                <div className="mb-6 space-y-2">
-                  <div className="flex items-start gap-2">
-                    <svg
-                      className="text-primary-500 mt-0.5 h-4 w-4 flex-shrink-0"
-                      fill="currentColor"
-                      viewBox="0 0 20 20"
-                    >
-                      <path
-                        fillRule="evenodd"
-                        d="M5.05 4.05a7 7 0 119.9 9.9L10 18.9l-4.95-4.95a7 7 0 010-9.9zM10 11a2 2 0 100-4 2 2 0 000 4z"
-                        clipRule="evenodd"
-                      />
-                    </svg>
-                    <span className="text-sm text-gray-700">
-                      {clinic.address}
-                    </span>
+            <div className="grid gap-6 md:grid-cols-3">
+              {clinics.map((clinic, index) => (
+                <motion.div
+                  key={clinic.id}
+                  variants={delayedFadeInUp}
+                  initial="hidden"
+                  whileInView="visible"
+                  viewport={{ once: true }}
+                  custom={index}
+                  className="group cursor-pointer rounded-[20px] border border-gray-100 bg-white p-6 shadow-lg transition-all duration-300 hover:-translate-y-1 hover:shadow-xl"
+                  onClick={() => handleClinicSelect(clinic)}
+                >
+                  <div className="mb-4">
+                    <h3 className="h3-semibold text-primary-500 group-hover:text-primary-dark-blue mb-2 transition-colors">
+                      {clinic.name}
+                    </h3>
+                    {/* <p className="mb-4 text-sm text-gray-600">
+                    {clinic.description}
+                  </p> */}
                   </div>
-                  <div className="flex items-center gap-2">
+
+                  <div className="mb-6 space-y-2">
+                    <div className="flex items-start gap-2">
+                      <svg
+                        className="text-primary-500 mt-0.5 h-4 w-4 flex-shrink-0"
+                        fill="currentColor"
+                        viewBox="0 0 20 20"
+                      >
+                        <path
+                          fillRule="evenodd"
+                          d="M5.05 4.05a7 7 0 119.9 9.9L10 18.9l-4.95-4.95a7 7 0 010-9.9zM10 11a2 2 0 100-4 2 2 0 000 4z"
+                          clipRule="evenodd"
+                        />
+                      </svg>
+                      <span className="text-sm text-gray-700">
+                        {clinic.address}
+                      </span>
+                    </div>
+                    {/* <div className="flex items-center gap-2">
                     <svg
                       className="text-primary-500 h-4 w-4 flex-shrink-0"
                       fill="currentColor"
@@ -187,86 +191,88 @@ const BookAppointmentPage = () => {
                     <span className="text-sm text-gray-700">
                       {clinic.phone}
                     </span>
+                  </div> */}
                   </div>
-                </div>
 
-                <button className="bg-primary-500 hover:bg-primary-600 w-full rounded-[12px] px-6 py-3 font-semibold text-white transition-all duration-300 group-hover:shadow-md">
-                  Book Appointment
-                </button>
-              </motion.div>
-            ))}
-          </div>
-        </section>
-      ) : (
-        /* Booking Interface */
-        <section className="mx-4 py-[40px] sm:mx-6 sm:py-[50px] md:mx-8 md:py-[60px] lg:mx-10 lg:py-[72px]">
-          {/* Back Button & Clinic Info */}
-          <div className="mb-8">
-            <button
-              onClick={handleBackToSelection}
-              className="text-primary-500 hover:text-primary-600 mb-6 flex items-center gap-2 font-medium transition-colors"
-            >
-              <svg
-                className="h-4 w-4"
-                fill="none"
-                stroke="currentColor"
-                viewBox="0 0 24 24"
+                  <Button className="bg-primary-500 hover:bg-primary-dark-blue w-full cursor-pointer rounded-[12px] px-6 py-3 font-semibold text-white transition-all duration-300 group-hover:shadow-md">
+                    Book Appointment
+                  </Button>
+                </motion.div>
+              ))}
+            </div>
+          </section>
+        ) : (
+          /* Booking Interface */
+          <section className="mx-4 py-[40px] sm:mx-6 sm:py-[50px] md:mx-8 md:py-[60px] lg:mx-10 lg:py-[72px]">
+            {/* Back Button & Clinic Info */}
+            <div className="mb-8">
+              <button
+                onClick={handleBackToSelection}
+                className="text-primary-500 hover:text-primary-600 mb-6 flex items-center gap-2 font-medium transition-colors"
               >
-                <path
-                  strokeLinecap="round"
-                  strokeLinejoin="round"
-                  strokeWidth={2}
-                  d="M15 19l-7-7 7-7"
-                />
-              </svg>
-              Back to Location Selection
-            </button>
+                <svg
+                  className="h-4 w-4"
+                  fill="none"
+                  stroke="currentColor"
+                  viewBox="0 0 24 24"
+                >
+                  <path
+                    strokeLinecap="round"
+                    strokeLinejoin="round"
+                    strokeWidth={2}
+                    d="M15 19l-7-7 7-7"
+                  />
+                </svg>
+                Back to Location Selection
+              </button>
 
-            <div className="mb-8 rounded-[20px] border border-gray-100 bg-white p-6 shadow-lg">
-              <div className="flex flex-col justify-between gap-4 md:flex-row md:items-center">
-                <div>
-                  <h3 className="h3-semibold text-primary-500 mb-2">
-                    {selectedClinic.name}
-                  </h3>
-                  <div className="space-y-1">
-                    <div className="flex items-center gap-2 text-gray-600">
-                      <svg
-                        className="text-primary-500 h-4 w-4"
-                        fill="currentColor"
-                        viewBox="0 0 20 20"
-                      >
-                        <path
-                          fillRule="evenodd"
-                          d="M5.05 4.05a7 7 0 119.9 9.9L10 18.9l-4.95-4.95a7 7 0 010-9.9zM10 11a2 2 0 100-4 2 2 0 000 4z"
-                          clipRule="evenodd"
-                        />
-                      </svg>
-                      <span className="text-sm">{selectedClinic.address}</span>
-                    </div>
-                    <div className="flex items-center gap-2 text-gray-600">
-                      <svg
-                        className="text-primary-500 h-4 w-4"
-                        fill="currentColor"
-                        viewBox="0 0 20 20"
-                      >
-                        <path d="M2 3a1 1 0 011-1h2.153a1 1 0 01.986.836l.74 4.435a1 1 0 01-.54 1.06l-1.548.773a11.037 11.037 0 006.105 6.105l.774-1.548a1 1 0 011.059-.54l4.435.74a1 1 0 01.836.986V17a1 1 0 01-1 1h-2C7.82 18 2 12.18 2 5V3z" />
-                      </svg>
-                      <span className="text-sm">{selectedClinic.phone}</span>
+              <div className="mb-8 rounded-[20px] border border-gray-100 bg-white p-6 shadow-lg">
+                <div className="flex flex-col justify-between gap-4 md:flex-row md:items-center">
+                  <div>
+                    <h3 className="h3-semibold text-primary-500 mb-2">
+                      {selectedClinic.name}
+                    </h3>
+                    <div className="space-y-1">
+                      <div className="flex items-center gap-2 text-gray-600">
+                        <svg
+                          className="text-primary-500 h-4 w-4"
+                          fill="currentColor"
+                          viewBox="0 0 20 20"
+                        >
+                          <path
+                            fillRule="evenodd"
+                            d="M5.05 4.05a7 7 0 119.9 9.9L10 18.9l-4.95-4.95a7 7 0 010-9.9zM10 11a2 2 0 100-4 2 2 0 000 4z"
+                            clipRule="evenodd"
+                          />
+                        </svg>
+                        <span className="text-sm">
+                          {selectedClinic.address}
+                        </span>
+                      </div>
+                      <div className="flex items-center gap-2 text-gray-600">
+                        <svg
+                          className="text-primary-500 h-4 w-4"
+                          fill="currentColor"
+                          viewBox="0 0 20 20"
+                        >
+                          <path d="M2 3a1 1 0 011-1h2.153a1 1 0 01.986.836l.74 4.435a1 1 0 01-.54 1.06l-1.548.773a11.037 11.037 0 006.105 6.105l.774-1.548a1 1 0 011.059-.54l4.435.74a1 1 0 01.836.986V17a1 1 0 01-1 1h-2C7.82 18 2 12.18 2 5V3z" />
+                        </svg>
+                        <span className="text-sm">{selectedClinic.phone}</span>
+                      </div>
                     </div>
                   </div>
-                </div>
-                <div className="text-right">
-                  <div className="inline-flex items-center gap-2 rounded-full bg-green-100 px-3 py-1 text-sm font-medium text-green-700">
-                    <div className="h-2 w-2 rounded-full bg-green-500"></div>
-                    Available for Booking
+                  <div className="text-right">
+                    <div className="text-primary-dark-blue inline-flex items-center gap-2 rounded-full bg-green-100 px-3 py-1 text-sm font-medium">
+                      <div className="bg-primary-dark-blue h-2 w-2 rounded-full"></div>
+                      Available for Booking
+                    </div>
                   </div>
                 </div>
               </div>
             </div>
-          </div>
 
-          {/* Booking Instructions */}
-          <div className="mb-6 rounded-[16px] border border-blue-200 bg-blue-50 p-4">
+            {/* Booking Instructions */}
+            {/* <div className="mb-6 rounded-[16px] border border-blue-200 bg-blue-50 p-4">
             <div className="flex items-start gap-3">
               <svg
                 className="mt-0.5 h-5 w-5 flex-shrink-0 text-blue-500"
@@ -290,32 +296,32 @@ const BookAppointmentPage = () => {
                 </p>
               </div>
             </div>
-          </div>
+          </div> */}
 
-          {/* Booking Iframe */}
-          <div className="overflow-hidden rounded-[20px] border border-gray-200 bg-white shadow-lg">
-            {isLoading ? (
-              <div className="flex h-[600px] items-center justify-center">
-                <div className="text-center">
-                  <div className="border-primary-500 mx-auto mb-4 h-12 w-12 animate-spin rounded-full border-b-2"></div>
-                  <p className="text-gray-600">Loading booking system...</p>
+            {/* Booking Iframe */}
+            <div className="overflow-hidden rounded-[20px] border border-gray-200 bg-white shadow-lg">
+              {isLoading ? (
+                <div className="flex h-[600px] items-center justify-center">
+                  <div className="text-center">
+                    <div className="border-primary-500 mx-auto mb-4 h-12 w-12 animate-spin rounded-full border-b-2"></div>
+                    <p className="text-gray-600">Loading booking system...</p>
+                  </div>
                 </div>
-              </div>
-            ) : (
-              <iframe
-                width="100%"
-                height="1000"
-                src={selectedClinic.iframeUrl}
-                style={{ overflow: "hidden" }}
-                frameBorder="0"
-                title={`Book appointment at ${selectedClinic.name}`}
-                className="w-full"
-              />
-            )}
-          </div>
+              ) : (
+                <iframe
+                  width="100%"
+                  height="1000"
+                  src={selectedClinic.iframeUrl}
+                  style={{ overflow: "hidden" }}
+                  frameBorder="0"
+                  title={`Book appointment at ${selectedClinic.name}`}
+                  className="w-full"
+                />
+              )}
+            </div>
 
-          {/* Help Section */}
-          <div className="mt-8 text-center">
+            {/* Help Section */}
+            {/* <div className="mt-8 text-center">
             <p className="mb-4 text-gray-600">
               Having trouble with booking? Need to reschedule or cancel an
               appointment?
@@ -354,9 +360,10 @@ const BookAppointmentPage = () => {
                 Contact Us
               </a>
             </div>
-          </div>
-        </section>
-      )}
+          </div> */}
+          </section>
+        )}
+      </MaxWidthContainer>
     </main>
   );
 };

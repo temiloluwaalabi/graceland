@@ -4,6 +4,7 @@ import Image from "next/image";
 import Container from "@/components/shared/Container";
 import CustomButton from "@/components/shared/CustomButton";
 import Navbar from "@/components/shared/navbar/Navbar";
+import Newsletter from "@/components/shared/Newsletter";
 import ServiceHeader from "@/components/shared/ServiceHeader";
 import TitleBox from "@/components/shared/TitleBox";
 
@@ -96,6 +97,7 @@ const PsychiatricTesting = () => {
           />
         </div>
       </Container>
+      <Newsletter />
     </>
   );
 };

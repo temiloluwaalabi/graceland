@@ -4,6 +4,7 @@ import React from "react";
 import Container from "@/components/shared/Container";
 import BoxIcon from "@/components/shared/IconBox";
 import Navbar from "@/components/shared/navbar/Navbar";
+import Newsletter from "@/components/shared/Newsletter";
 import SSServiceHeader from "@/components/shared/SSServiceHeader";
 
 export default function SpravatoPage() {
@@ -65,6 +66,7 @@ export default function SpravatoPage() {
           serviceTitle
         />
       </Container>
+      <Newsletter />
     </main>
   );
 }

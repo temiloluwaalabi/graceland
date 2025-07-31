@@ -11,6 +11,7 @@ import PartnersComponent from "@/components/pages/home/Partners";
 import Services from "@/components/pages/home/Services";
 import TherapyComponent from "@/components/pages/home/TherapyComp";
 import Navbar from "@/components/shared/navbar/Navbar";
+import Newsletter from "@/components/shared/Newsletter";
 import PartnerImage from "@/components/shared/PartnerImage";
 import {
   Carousel,
@@ -155,6 +156,7 @@ export default function Home() {
           </Carousel>
         </section>
       </MaxWidthContainer>
+      <Newsletter />
     </main>
   );
 }

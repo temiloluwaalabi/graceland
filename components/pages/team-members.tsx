@@ -8,6 +8,7 @@ import Navbar from "@/components/shared/navbar/Navbar";
 import { TeamMember } from "@/constants";
 import { delayedFadeInUp, fadeInUp } from "@/lib/animations/variants";
 
+import Newsletter from "../shared/Newsletter";
 import { Button } from "../ui/button";
 
 type TeamMemberProps = {
@@ -65,6 +66,7 @@ const TeamMembersPage = ({ member }: TeamMemberProps) => {
           <p className="body-normal">{member.content}</p>
         </div>
       </section>
+      <Newsletter />
     </>
   );
 };

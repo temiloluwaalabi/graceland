@@ -5,6 +5,7 @@ import Image from "next/image";
 import TeamCard from "@/components/cards/TeamCard";
 import MaxWidthContainer from "@/components/layout/max-width-container";
 import Navbar from "@/components/shared/navbar/Navbar";
+import Newsletter from "@/components/shared/Newsletter";
 import { TeamMembers } from "@/constants";
 import { delayedFadeInUp, fadeInUp } from "@/lib/animations/variants";
 
@@ -141,6 +142,7 @@ const TeamPage = () => {
           </div>
         </div>
       </MaxWidthContainer>
+      <Newsletter />
     </>
   );
 };

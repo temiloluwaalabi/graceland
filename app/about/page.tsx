@@ -3,6 +3,7 @@ import { motion } from "framer-motion";
 import Image from "next/image";
 
 import Navbar from "@/components/shared/navbar/Navbar";
+import Newsletter from "@/components/shared/Newsletter";
 import { delayedFadeInUp, fadeInUp } from "@/lib/animations/variants";
 const AboutPage = () => {
   return (
@@ -60,6 +61,7 @@ const AboutPage = () => {
           </h2>
         </div>
       </section>
+      <Newsletter />
     </>
   );
 };
