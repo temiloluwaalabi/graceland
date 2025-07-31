@@ -15,7 +15,7 @@ const Services = () => {
 
   return (
     <motion.section className="w-full">
-      <motion.div className="flex w-full flex-col items-center justify-center gap-5 space-y-[80px]">
+      <motion.div className="flex w-full flex-col items-center justify-center gap-5 space-y-[30px] lg:space-y-[80px]">
         <motion.div
           initial={{ opacity: 0, y: 20 }}
           whileInView={{ opacity: 1, y: 0 }}

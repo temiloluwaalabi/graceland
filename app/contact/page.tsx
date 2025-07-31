@@ -21,10 +21,10 @@ const ContactPage = () => {
   return (
     <main className="space-y-10 bg-white py-4">
       <Navbar transparent={false} />
-      <section className="mx-10">
-        <section className="relative flex h-[480px] w-full flex-col items-center justify-center overflow-hidden rounded-[40px] bg-black/45 py-[150px] pr-[53px] pl-[129px]">
+      <section className="mmd:mx-8 mx-0 mt-4 lg:mx-10">
+        <section className="mmd:rounded-[20px] relative flex h-[300px] w-full flex-col items-center justify-center overflow-hidden bg-black/45 px-[20px] py-[60px] sm:h-[350px] sm:rounded-[25px] sm:px-[30px] sm:py-[80px] md:h-[400px] md:rounded-[30px] md:px-[40px] md:py-[100px] lg:h-[480px] lg:rounded-[40px] lg:py-[150px] lg:pr-[53px] lg:pl-[129px]">
           <div className="absolute top-0 left-0 z-10 h-full w-full bg-black/45" />
-          <div className="absolute bottom-0 left-0 z-0 flex h-[600px] w-full items-center justify-end overflow-hidden mix-blend-hard-light lg:h-full">
+          <div className="absolute bottom-0 left-0 z-0 flex h-[400px] w-full items-center justify-end overflow-hidden sm:h-[450px] md:h-[500px] lg:h-[600px] xl:h-full">
             <Image
               fill
               src="https://res.cloudinary.com/davidleo/image/upload/v1753771560/graceland/947e96ceefa1fbdcbb1dff8a282a716f4bd0f70b_ys6b4t.png"
@@ -34,13 +34,13 @@ const ContactPage = () => {
               className="h-auto w-auto object-cover object-top"
             />
           </div>
-          <div className="z-30 mt-3 flex w-full items-center justify-between gap-[15px] text-white md:mt-10 md:gap-[20px]">
+          <div className="z-30 mt-2 flex w-full flex-col items-center justify-center gap-[10px] text-white sm:mt-3 sm:gap-[12px] md:mt-6 md:gap-[15px] lg:mt-3 lg:flex-row lg:items-center lg:justify-between lg:gap-[15px] xl:mt-10 xl:gap-[20px]">
             <motion.h1
               variants={fadeInUp}
               initial="hidden"
               whileInView="visible"
               viewport={{ once: true }}
-              className="h1-bold text-center"
+              className="h1-bold text-center text-[28px] leading-tight sm:text-[36px] md:text-[44px] lg:text-left lg:text-[52px] xl:text-[60px]"
             >
               Contact Us
             </motion.h1>
@@ -49,7 +49,7 @@ const ContactPage = () => {
               initial="hidden"
               whileInView="visible"
               viewport={{ once: true }}
-              className="body-normal max-w-[535px] text-left"
+              className="body-normal max-w-[90%] text-center text-sm sm:max-w-[400px] sm:text-base md:max-w-[500px] lg:max-w-[535px] lg:text-left"
             >
               Your bridge to compassionate mental health care
             </motion.p>
@@ -58,7 +58,8 @@ const ContactPage = () => {
       </section>
 
       <MaxWidthContainer>
-        <div className="mx-10 !mt-10 grid grid-cols-2 items-start justify-between gap-10">
+        <div className="grid grid-cols-1 items-center justify-center gap-[20px] sm:gap-[25px] md:gap-[30px] lg:grid-cols-2 lg:gap-[36px]">
+          {" "}
           <div className="space-y-6">
             <h2 className="h3-bold max-w-[533px] text-[#222]">
               We'd Love to Hear From You
@@ -132,7 +133,7 @@ const ContactPage = () => {
             </div>
             <Separator />
           </div>
-          <div className="rounded-[34px] bg-[#E5F8FF] p-[55px]">
+          <div className="mmd:p-[55px] rounded-[34px] bg-[#E5F8FF] p-[20px]">
             <ContactForm />
           </div>
         </div>

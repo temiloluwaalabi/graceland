@@ -12,14 +12,14 @@ export default function SpravatoPage() {
       <SSServiceHeader
         title="Spravato® (Esketamine) Therapy for Depression"
         extraClass="!px-0 !py-0 !rounded-none !bg-black"
-        minExtraClass="!rounded-none !h-[905px] !bg-black"
+        minExtraClass="!rounded-none !h-[80vh] lg:!h-[790px] xl:!h-[875px] 2xl:!h-[905px] !bg-black"
         btn
-        titleClass="max-w-[600px]"
+        titleClass="max-w-[90%] sm:max-w-[600px] md:max-w-[700px] lg:max-w-[800px] text-[24px] sm:text-[28px] md:text-[32px] lg:text-[36px] xl:text-[40px]"
         desc="Spravato® at Graceland Psychiatry is an FDA-approved breakthrough treatment for adults battling Treatment-Resistant Depression. Administered as a nasal spray alongside an oral antidepressant, Spravato® works differently from traditional medications by targeting the brain’s glutamate system offering rapid relief where other treatments have failed.Clinical studies show over 60% of patients experience significant improvement, with 52% achieving full remission, all with minimal side effects."
         backgroundImage="https://res.cloudinary.com/davidleo/image/upload/v1753875174/graceland/Frame_1707479034_lijcgk.png"
         layoverClass="rounded-none hidden"
       />
-      <Container extraClass="grid  grid-cols-2 gap-[36px] items-center justify-center ">
+      <Container extraClass="grid grid-cols-1 items-center justify-center gap-[20px] sm:gap-[25px] md:gap-[30px] lg:grid-cols-2 lg:gap-[36px]">
         <div className="relative flex w-full">
           <Image
             src="https://res.cloudinary.com/davidleo/image/upload/v1753771568/graceland/Group_4_hieels.png"
@@ -42,7 +42,7 @@ export default function SpravatoPage() {
           </div>
         </div>
       </Container>
-      <Container extraClass="grid grid-cols-2 gap-10">
+      <Container extraClass="grid grid-cols-1 items-center justify-center gap-[20px] sm:gap-[25px] md:gap-[30px] lg:grid-cols-2 lg:gap-[36px]">
         <BoxIcon
           titleClass="!text-[32px] !font-bold !text-black !max-w-[450px] !leading-[1.2em]"
           descClass="text-[22px] font-normal text-black max-w-[463px]"

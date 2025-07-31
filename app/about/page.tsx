@@ -14,15 +14,15 @@ const AboutPage = () => {
         height={520}
         className="absolute top-0 left-0 -mt-[40%] w-[2000px] object-cover object-top backdrop-blur-[100px]"
       />
-      <section className="grid grid-cols-2 items-center justify-center pt-[180px] pb-[140px] 2xl:pt-[250px]">
-        <div className="z-40 ml-10 w-[823px] rounded-[40px] bg-[#00ACEA]/40 px-[53px] py-[63px] 2xl:ml-60">
+      <section className="mmd:grid-cols-2 grid grid-cols-1 items-center justify-center gap-6 px-10 pt-[160px] pb-[140px] 2xl:pt-[250px]">
+        <div className="mmd:ml-10 mmd:w-[823px] mmd:px-[53px] z-40 rounded-[40px] bg-[#00ACEA]/40 px-6 py-[63px] 2xl:ml-60">
           <motion.h4
             variants={fadeInUp}
             initial="hidden"
             whileInView="visible"
             viewport={{ once: true }}
             transition={{ duration: 0.6 }}
-            className={`text-primary-dark-blue mt-1 text-[40px] leading-[1.1em] font-medium lg:text-[52px] 2xl:text-[70px]`}
+            className={`text-primary-dark-blue mt-1 text-[30px] leading-[1.1em] font-medium lg:text-[52px] 2xl:text-[70px]`}
           >
             Led by Excellence. Driven by Empathy. Focused on You.
           </motion.h4>
@@ -51,10 +51,10 @@ const AboutPage = () => {
               fill
               src="https://res.cloudinary.com/demw7uh0v/image/upload/v1705424856/Graceland%20Psychiatry%20web%20design/Dr_Femi_picture_jnjczc.jpg"
               alt="About Image"
-              className="h-auto w-auto rounded-l-[40px] object-cover object-top"
+              className="mmd:rounded-l-[40px] h-auto w-auto rounded-[40px] object-cover object-top"
             />
           </div>
-          <h2 className="text-primary-dark-blue absolute right-0 mt-4 mr-10 text-right text-[60px] leading-tight font-bold">
+          <h2 className="text-primary-dark-blue mmd:text-[60px] absolute right-0 mt-4 mr-10 text-right text-[35px] leading-tight font-bold">
             Femi Popoola <br /> MD, MS
           </h2>
         </div>

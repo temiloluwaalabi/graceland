@@ -24,9 +24,9 @@ const ServicesCard = ({
   image,
 }: ServicesCardProps) => {
   return (
-    <section className="relative flex h-[500px] w-full flex-col items-center justify-center overflow-hidden rounded-[40px] bg-black/80 py-[150px] pr-[53px] pl-[129px] 2xl:h-[688px]">
+    <section className="mmd:h-[500px] relative flex h-[350px] w-full flex-col items-center justify-center overflow-hidden rounded-[40px] bg-black/80 px-4 py-[150px] 2xl:h-[688px]">
       <div className="bg-primary-500/40 absolute top-0 left-0 z-10 h-full w-full" />
-      <div className="absolute bottom-0 left-0 z-0 flex h-[600px] w-full items-center justify-end overflow-hidden mix-blend-hard-light lg:h-full">
+      <div className="absolute bottom-0 left-0 z-0 flex h-full w-full items-center justify-end overflow-hidden">
         <Image
           fill
           src={image}

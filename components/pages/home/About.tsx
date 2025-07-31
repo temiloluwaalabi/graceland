@@ -20,7 +20,7 @@ const About = ({ nextSectionRef }: ScrollDownIconProps) => {
           initial="hidden"
           whileInView="visible"
           viewport={{ once: true }}
-          className="relative h-[450px] w-full lg:h-[500px] 2xl:h-[597px]"
+          className="relative h-[425px] w-full lg:h-[500px] 2xl:h-[597px]"
         >
           <Image
             fill

@@ -40,7 +40,7 @@ export default function Home() {
       <Navbar transparent={true} />
       {/* Hero Section */}
       <Hero nextSectionRef={nextSectionRef} />
-      <MaxWidthContainer className="relative z-40 rounded-t-[60px] bg-white lg:-mt-14">
+      <MaxWidthContainer className="relative z-40 -mt-14 rounded-t-[60px] bg-white">
         <div>
           {/* About Us Section */}
           <About nextSectionRef={nextSectionRef} />
@@ -62,7 +62,7 @@ export default function Home() {
         </div>
       </MaxWidthContainer>
       <MaxWidthContainer className="bg-gradient-to-b from-white to-[#DEF6FF]">
-        <div className="relative space-y-[180px]">
+        <div className="relative space-y-[40px] lg:space-y-[180px]">
           <Image
             src="https://res.cloudinary.com/davidleo/image/upload/v1753773393/graceland/Frame_1707479076_2_dryhzy.png"
             alt="drop"
@@ -72,9 +72,9 @@ export default function Home() {
           />
           {/* Therapy section */}
           <TherapyComponent />
-          <section className="grid grid-cols-2 gap-[30px]">
+          <section className="mmd:grid-cols-2 grid grid-cols-1 gap-[30px]">
             <div className="flex flex-col justify-between space-y-[30px]">
-              <div className="gradient-border-pseudo space-y-[34px] rounded-[15px] bg-gradient-to-br from-white/40 to-white/0 px-[41px] pt-[61px] backdrop-blur-[45px]">
+              <div className="gradient-border-pseudo space-y-[34px] rounded-[15px] bg-gradient-to-br from-white/40 to-white/0 px-[23px] pt-[34px] backdrop-blur-[45px] lg:px-[41px] lg:pt-[61px]">
                 <h2 className="h3-semibold text-primary-dark-blue">
                   Transparent & Affordable Psychiatric Care
                 </h2>
@@ -82,20 +82,20 @@ export default function Home() {
                   width={1000}
                   height={278}
                   alt="pys"
-                  className="h-[278px] w-full rounded-t-[16px]"
+                  className="h-[158px] w-full rounded-t-[16px] lg:h-[278px]"
                   src="https://res.cloudinary.com/demw7uh0v/image/upload/v1705423830/Graceland%20Psychiatry%20web%20design/Landing%20page%20images/payment_gjy6sf.jpg"
                 />
               </div>
-              <div className="gradient-border-pseudo relative space-y-[34px] rounded-[15px] bg-gradient-to-br from-[#00ACEA66] to-white/0 px-[41px] py-[89px] backdrop-blur-[45px]">
+              <div className="gradient-border-pseudo relative space-y-[34px] rounded-[15px] bg-gradient-to-br from-[#00ACEA66] to-white/0 px-[23px] py-[54px] backdrop-blur-[45px] lg:px-[41px] lg:py-[89px]">
                 <p className="h5-normal text-primary-dark-blue max-w-[364px]">
                   We accept credit and debit cards for self-pay, co-pays and
                   other fees not paid by your insurance
                 </p>
-                <AppUpRight className="!absolute right-0 bottom-0" />
+                <AppUpRight className="!absolute right-0 bottom-0 size-[60px] lg:size-[106px]" />
               </div>
             </div>
             <div className="flex flex-col justify-between space-y-[32px]">
-              <div className="gradient-border-pseudo space-y-[34px] rounded-[15px] bg-gradient-to-br from-[#00ACEA66] to-white/0 px-[41px] py-[89px] backdrop-blur-[45px]">
+              <div className="gradient-border-pseudo space-y-[34px] rounded-[15px] bg-gradient-to-br from-[#00ACEA66] to-white/0 px-[23px] py-[34px] backdrop-blur-[45px] lg:px-[41px] lg:py-[89px]">
                 <h2 className="h3-semibold text-primary-dark-blue max-w-md">
                   Initial Psychiatric Evaluation
                 </h2>

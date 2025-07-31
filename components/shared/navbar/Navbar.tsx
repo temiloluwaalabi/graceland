@@ -46,13 +46,13 @@ const NavContent = ({
     // }
     if (transparent) {
       if (isActive) {
-        classes += ` text-primary-500 ${sticky ? "text-primary-dark-blue" : ""}`;
+        classes += ` text-primary-500 ${sticky ? "text-primary-500" : ""}`;
       } else {
         classes += ` text-white ${sticky ? "hover:!text-secondary-dark_blue" : ""}`;
       }
     } else {
       if (isActive) {
-        classes += ` text-primary-dark-blue ${sticky ? "text-white" : ""}`;
+        classes += ` text-primary-500 ${sticky ? "text-white" : ""}`;
       } else {
         classes += " text-white";
       }
@@ -97,7 +97,7 @@ const Navbar = ({ transparent = false }: NavbarProps) => {
 
   const getNavClasses = () => {
     let baseClasses =
-      "z-50 flex w-full mt-10 items-center text-white justify-between rounded-full px-5 py-2.5 bg-black/40 backdrop-blur-[10px] mmd:px-7.5 mmd:py-3 lg:px-17.5";
+      "z-50 flex w-full mt-6 items-center text-white justify-between rounded-[40px] mmd:rounded-full px-5 py-2.5 bg-black/30 backdrop-blur-[10px] mmd:px-7.5 mmd:py-3 lg:px-17.5";
 
     if (isSticky) {
       return `w-full backdrop-blur px-5 py-2.5 mmd:px-7.5 mmd:py-10 lg:px-17.5 flex items-center justify-between !bg-primary-500 fixed !top-0 left-0 z-50 h-24 max-w-full rounded-none transition-all duration-300`;
@@ -107,22 +107,22 @@ const Navbar = ({ transparent = false }: NavbarProps) => {
       return `${baseClasses} absolute top-0 left-0 z-10 bg-black/40`;
     }
 
-    return `${baseClasses} bg-black/5`;
+    return `${baseClasses} bg-black/40`;
   };
 
   const getButtonClasses = () => {
     const baseClasses =
-      "font-archivo body-medium ml-auto hidden rounded-full bg-transparent xl:flex transition-colors";
+      "font-archivo body-medium ml-auto cursor-pointer hidden rounded-full bg-transparent xl:flex transition-colors";
 
     if (transparent) {
       return `${baseClasses} border-white text-white hover:bg-white/10`;
     }
 
-    return `${baseClasses} border-black text-black hover:bg-black/10`;
+    return `${baseClasses} border-white text-white hover:bg-black/10 hover:text-white`;
   };
 
   return (
-    <section className={cn("relative mx-10")}>
+    <section className={cn("relative mx-6 lg:mx-10")}>
       <nav className={getNavClasses()}>
         <Logo transparent={transparent} sticky={isSticky} />
 

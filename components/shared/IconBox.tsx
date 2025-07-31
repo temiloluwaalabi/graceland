@@ -30,14 +30,14 @@ const BoxIcon = ({
         whileInView="visible"
         viewport={{ once: true }}
         transition={{ duration: 0.6 }}
-        className="flex items-center gap-[20px]"
+        className="flex items-center gap-[10px]"
       >
         <Image
           src={icon}
           alt="BoxIcon Image"
           width={44}
           height={44}
-          className="object-contain"
+          className="size-[34px] object-contain"
         />
         <h5
           className={`${serviceTitle ? "body-normal" : "h5-semibold"} ${titleClass}`}

@@ -157,11 +157,14 @@
   }
 }
 @layer utilities {
+  /* .h1-bold {
+    @apply xxs:text-[24px] xs:text-[36px] text-[25px] leading-[1.2em] font-bold text-[40px] md:text-[55px] lg:text-[70px] xl:text-[74px];
+  } */
   .h1-bold {
-    @apply xxs:text-[24px] xs:text-[36px] text-[25px] leading-[1.2em] font-bold sm:text-[40px] md:text-[55px] lg:text-[70px] xl:text-[74px];
+    @apply text-[30px] leading-[1.2em] font-bold md:text-[55px] lg:text-[70px] xl:text-[74px];
   }
   .h2-semibold {
-    @apply xxs:text-[28px] xs:text-[30px] text-[15px] leading-[1em] font-semibold sm:text-[38px] md:text-[50px] lg:text-[64px];
+    @apply xxs:text-[32px] xs:text-[34px] text-[15px] leading-[1.1em] font-semibold sm:text-[38px] md:text-[50px] lg:text-[64px];
   }
   .h3-bold {
     @apply xxs:text-[25px] xs:text-[30px] text-[48px] leading-[1.2em] font-bold sm:text-[35px] md:text-[40px] lg:text-[48px];
@@ -182,7 +185,7 @@
     @apply text-[24px] leading-[31.2px] font-semibold;
   }
   .body-normal {
-    @apply xxs:text-[13px] xs:text-[14px] text-[12px] leading-[20px] !font-normal sm:text-[18px] md:text-[20px] md:leading-[28.6px] lg:text-[20px];
+    @apply text-[14px] leading-[20px] !font-normal sm:text-[18px] md:text-[20px] md:leading-[28.6px] lg:text-[20px];
   }
   .body-medium {
     @apply xxs:text-[11px] xs:text-[14px] text-[10px] leading-[20px] font-medium sm:text-[18px] md:text-[22px] md:leading-[28.6px] lg:text-[22px];

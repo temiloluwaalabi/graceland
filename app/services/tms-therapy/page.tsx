@@ -13,32 +13,32 @@ export default function SpravatoPage() {
       <SSServiceHeader
         title="About TMS Therapy at Graceland Psychiatry"
         extraClass="!px-0 !py-0 !rounded-none !bg-black"
-        minExtraClass="!rounded-none !h-[905px] !bg-black"
+        minExtraClass="!rounded-none !h-[90vh] lg:!h-[790px] xl:!h-[875px] 2xl:!h-[905px] !bg-black"
         btn
-        titleClass="max-w-[600px]"
-        desc="At Graceland Psychiatry, we offer Transcranial Magnetic Stimulation (TMS) an FDA-approved neuromodulation treatment for patients suffering from treatment-resistant depression, anxiety and OCD, especially when traditional medications have not provided sufficient relief. TMS uses magnetic fields to stimulate nerve cells in the brain, targeting areas involved in mood regulation.
-
-"
+        titleClass="max-w-[90%] sm:max-w-[500px] md:max-w-[600px] text-[24px] sm:text-[28px] md:text-[32px] lg:text-[36px] xl:text-[40px]"
+        desc="At Graceland Psychiatry, we offer Transcranial Magnetic Stimulation (TMS) an FDA-approved neuromodulation treatment for patients suffering from treatment-resistant depression, anxiety and OCD, especially when traditional medications have not provided sufficient relief. TMS uses magnetic fields to stimulate nerve cells in the brain, targeting areas involved in mood regulation."
         desc2="This advanced therapy is especially effective for Treatment-Resistant Depression (TRD) and offers hope to those who are seeking an alternative to medication. Our TMS program is conducted in a safe, comfortable, and outpatient setting, allowing you to continue your daily routine with minimal interruption."
         backgroundImage="https://res.cloudinary.com/davidleo/image/upload/v1753875174/graceland/Frame_1707479034_lijcgk.png"
         layoverClass="rounded-none hidden"
       />
       <MaxWidthContainer>
-        <section className="space-y-10">
-          <div className="grid grid-cols-2 items-center justify-center gap-[36px]">
-            <div className="relative flex w-full">
+        <section className="space-y-6 px-4 py-8 sm:space-y-8 sm:px-6 sm:py-10 md:space-y-10 md:px-8 lg:px-0">
+          <div className="grid grid-cols-1 items-center justify-center gap-[20px] sm:gap-[25px] md:gap-[30px] lg:grid-cols-2 lg:gap-[36px]">
+            <div className="relative order-2 flex w-full justify-center lg:order-1">
               <Image
                 src="https://res.cloudinary.com/davidleo/image/upload/v1753771569/graceland/Union_u8dgx6.png"
                 alt="Psychiatric Image One"
                 height={500}
                 width={393}
-                className="h-[700px] w-[612px] rounded-[58px] object-cover"
+                className="h-[300px] w-full max-w-[400px] rounded-[20px] object-cover sm:h-[400px] sm:max-w-[450px] sm:rounded-[30px] md:h-[500px] md:max-w-[500px] md:rounded-[40px] lg:h-[600px] lg:max-w-[550px] lg:rounded-[50px] xl:h-[700px] xl:w-[612px] xl:rounded-[58px]"
               />
             </div>
-            <div>
-              <div className="flex w-full max-w-[670px] flex-col gap-5 xl:pl-[40px]">
-                <h3 className="h2-semibold text-primary-500">How TMS Works </h3>
-                <p className="body-normal">
+            <div className="order-1 lg:order-2">
+              <div className="flex w-full flex-col gap-3 sm:gap-4 md:gap-5 lg:max-w-[670px] xl:pl-[40px]">
+                <h3 className="h2-semibold text-primary-500 text-[20px] sm:text-[24px] md:text-[28px] lg:text-[32px] xl:text-[36px]">
+                  How TMS Works
+                </h3>
+                <p className="body-normal text-sm leading-relaxed sm:text-base md:text-lg lg:text-base">
                   At Graceland Psychiatry, we use the FDA-approved Magstim TMS
                   Therapy system to deliver focused, non-invasive magnetic
                   pulses to specific areas of the brain responsible for mood
@@ -53,10 +53,10 @@ export default function SpravatoPage() {
                   As the pulses activate these neural circuits, they help
                   restore balance to key neurotransmitters like serotonin,
                   dopamine, and norepinephrine which are often disrupted in
-                  individuals battling depression. By jumpstarting the brain’s
+                  individuals battling depression. By jumpstarting the brain's
                   natural healing processes, TMS offers a medication-free
                   alternative to improving mental health. TMS is safe,
-                  well-tolerated, and doesn’t involve sedation or systemic side
+                  well-tolerated, and doesn't involve sedation or systemic side
                   effects. Each session typically lasts 20–30 minutes, five days
                   a week for several weeks, and is fully supervised by our
                   compassionate clinical team who tailor the treatment to your
@@ -66,64 +66,64 @@ export default function SpravatoPage() {
               </div>
             </div>
           </div>
-          <div className="grid grid-cols-2 items-center justify-center gap-[36px]">
-            <div className="space-y-5">
-              <div className="flex w-full max-w-[670px] flex-col gap-5">
-                <h3 className="h2-semibold text-primary-500">
-                  Is TMS Therapy Right for You?{" "}
+          <div className="grid grid-cols-1 items-center justify-center gap-[20px] sm:gap-[25px] md:gap-[30px] lg:grid-cols-2 lg:gap-[36px]">
+            <div className="space-y-3 sm:space-y-4 md:space-y-5">
+              <div className="flex w-full flex-col gap-3 sm:gap-4 md:gap-5 lg:max-w-[670px]">
+                <h3 className="h2-semibold text-primary-500 text-[20px] sm:text-[24px] md:text-[28px] lg:text-[32px] xl:text-[36px]">
+                  Is TMS Therapy Right for You?
                 </h3>
-                <p className="body-normal">
+                <p className="body-normal text-sm leading-relaxed sm:text-base md:text-lg lg:text-base">
                   TMS (Transcranial Magnetic Stimulation) is an FDA-cleared,
                   non-invasive treatment option for adults struggling with Major
                   Depressive Disorder, especially when traditional medications
-                  haven’t provided lasting results. It’s also showing promise
+                  haven't provided lasting results. It's also showing promise
                   for conditions like anxiety, OCD, and PTSD.
                 </p>
               </div>
-              <div className="space-y-3">
-                <h4 className="h5-semibold">
+              <div className="space-y-2 sm:space-y-3">
+                <h4 className="h5-semibold text-[16px] sm:text-[18px] md:text-[20px] lg:text-[22px]">
                   You may be a good candidate for TMS if:
                 </h4>
                 <BoxIcon
-                  titleClass="!text-[28px] !font-bold !text-black !max-w-[512px] !leading-[1.2em]"
-                  descClass="text-[22px] font-normal text-black max-w-[463px]"
+                  titleClass="!text-[18px] sm:!text-[20px] md:!text-[24px] lg:!text-[26px] xl:!text-[28px] !font-bold !text-black !max-w-[90%] sm:!max-w-[450px] md:!max-w-[500px] lg:!max-w-[512px] !leading-[1.2em]"
+                  descClass="text-[16px] sm:text-[18px] md:text-[20px] lg:text-[22px] font-normal text-black max-w-[90%] sm:max-w-[400px] md:max-w-[450px] lg:max-w-[463px]"
                   icon="https://res.cloudinary.com/demw7uh0v/image/upload/v1705761658/Graceland%20Psychiatry%20web%20design/verified_1_of7boi.png"
                   title={
-                    "You’ve tried two or more anti-depressants without consistent relief"
+                    "You've tried two or more anti-depressants without consistent relief"
                   }
                   serviceTitle
                 />
                 <BoxIcon
-                  titleClass="!text-[28px] !font-bold !text-black !max-w-[512px] !leading-[1.2em]"
-                  descClass="text-[22px] font-normal text-black max-w-[463px]"
+                  titleClass="!text-[18px] sm:!text-[20px] md:!text-[24px] lg:!text-[26px] xl:!text-[28px] !font-bold !text-black !max-w-[90%] sm:!max-w-[450px] md:!max-w-[500px] lg:!max-w-[512px] !leading-[1.2em]"
+                  descClass="text-[16px] sm:text-[18px] md:text-[20px] lg:text-[22px] font-normal text-black max-w-[90%] sm:max-w-[400px] md:max-w-[450px] lg:max-w-[463px]"
                   icon="https://res.cloudinary.com/demw7uh0v/image/upload/v1705761658/Graceland%20Psychiatry%20web%20design/verified_1_of7boi.png"
                   title={
-                    "You’ve tried two or more anti-depressants without consistent relief"
+                    "You experience intolerable side effects from medications"
                   }
                   serviceTitle
                 />
                 <BoxIcon
-                  titleClass="!text-[28px] !font-bold !text-black !max-w-[512px] !leading-[1.2em]"
-                  descClass="text-[22px] font-normal text-black max-w-[463px]"
+                  titleClass="!text-[18px] sm:!text-[20px] md:!text-[24px] lg:!text-[26px] xl:!text-[28px] !font-bold !text-black !max-w-[90%] sm:!max-w-[450px] md:!max-w-[500px] lg:!max-w-[512px] !leading-[1.2em]"
+                  descClass="text-[16px] sm:text-[18px] md:text-[20px] lg:text-[22px] font-normal text-black max-w-[90%] sm:max-w-[400px] md:max-w-[450px] lg:max-w-[463px]"
                   icon="https://res.cloudinary.com/demw7uh0v/image/upload/v1705761658/Graceland%20Psychiatry%20web%20design/verified_1_of7boi.png"
                   title={"You can commit to 36 sessions over a 6 week period"}
                   serviceTitle
                 />
               </div>
             </div>
-            <div className="relative flex w-full">
+            <div className="relative order-first flex w-full justify-center lg:order-last">
               <Image
                 src="https://res.cloudinary.com/davidleo/image/upload/v1753771569/graceland/Union_1_s1wkhl.png"
                 alt="Psychiatric Image One"
                 height={440}
                 width={393}
-                className="h-[750px] w-[612px] rounded-[58px] object-cover"
+                className="h-[300px] w-full max-w-[400px] rounded-[20px] object-cover sm:h-[400px] sm:max-w-[450px] sm:rounded-[30px] md:h-[500px] md:max-w-[500px] md:rounded-[40px] lg:h-[650px] lg:max-w-[550px] lg:rounded-[50px] xl:h-[750px] xl:w-[612px] xl:rounded-[58px]"
               />
             </div>
           </div>
-          <div className="flex items-center justify-center">
-            <h4 className="h3-semibold text-primary-500 max-w-[808px] text-center">
-              Educational Videos on TMS (Transcranial Magnetic Stimulation){" "}
+          <div className="flex items-center justify-center px-4 sm:px-6 md:px-8 lg:px-0">
+            <h4 className="h3-semibold text-primary-500 max-w-[90%] text-center text-[20px] leading-tight sm:max-w-[600px] sm:text-[24px] md:max-w-[700px] md:text-[28px] lg:max-w-[808px] lg:text-[32px] xl:text-[36px]">
+              Educational Videos on TMS (Transcranial Magnetic Stimulation)
             </h4>
           </div>
         </section>

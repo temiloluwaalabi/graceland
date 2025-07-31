@@ -19,7 +19,7 @@ const Heading = ({ title, description }: HeadingProps) => {
         initial="hidden"
         animate="visible"
         transition={{ duration: 0.6, delay: 0.3 }}
-        className="h1-bold max-w-[100%] text-center lg:max-w-[60%]"
+        className="h1-bold max-w-full text-center lg:max-w-[60%]"
       >
         {title}
       </motion.h1>

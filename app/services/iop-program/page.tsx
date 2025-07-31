@@ -13,31 +13,32 @@ export default function SpravatoPage() {
       <SSServiceHeader
         title="Dual Diagnosis Intensive Outpatient Program (IOP)"
         extraClass="!px-0 !py-0 !rounded-none !bg-black"
-        minExtraClass="!rounded-none !h-[905px] !bg-black"
+        minExtraClass="!rounded-none !h-[70vh] lg:!h-[790px] xl:!h-[875px] 2xl:!h-[905px] !bg-black"
         btn
-        titleClass="max-w-[800px]"
+        titleClass="max-w-[90%] sm:max-w-[600px] md:max-w-[700px] lg:max-w-[800px] text-[24px] sm:text-[28px] md:text-[32px] lg:text-[36px] xl:text-[40px]"
         desc="Comprehensive Care for Mental Health & Addiction All in One Program."
         backgroundImage="https://res.cloudinary.com/davidleo/image/upload/v1753915396/graceland/Rectangle_57_beb9wy.png"
         layoverClass="rounded-none hidden"
       />
       <MaxWidthContainer>
-        <section className="space-y-20">
-          <div className="grid grid-cols-2 items-center justify-center gap-[36px]">
-            <div className="relative flex w-full">
+        <section className="space-y-10 px-4 py-8 sm:space-y-12 sm:px-6 sm:py-10 md:space-y-15 md:px-8 lg:space-y-20 lg:px-0">
+          {/* Section 1: Why Dual Diagnosis */}
+          <div className="grid grid-cols-1 items-center justify-center gap-[20px] sm:gap-[25px] md:gap-[30px] lg:grid-cols-2 lg:gap-[36px]">
+            <div className="relative order-2 flex w-full justify-center lg:order-1">
               <Image
                 src="https://res.cloudinary.com/davidleo/image/upload/v1753771567/graceland/Union_2_ko8oe3.png"
                 alt="Psychiatric Image One"
                 height={500}
                 width={393}
-                className="h-[700px] w-[612px] rounded-[58px] object-cover"
+                className="h-[300px] w-full max-w-[400px] rounded-[20px] object-cover sm:h-[400px] sm:max-w-[450px] sm:rounded-[30px] md:h-[500px] md:max-w-[500px] md:rounded-[40px] lg:h-[600px] lg:max-w-[550px] lg:rounded-[50px] xl:h-[700px] xl:w-[612px] xl:rounded-[58px]"
               />
             </div>
-            <div>
-              <div className="flex w-full max-w-[670px] flex-col gap-5 xl:pl-[40px]">
-                <h3 className="h2-semibold text-primary-500">
-                  Why Dual Diagnosis?{" "}
+            <div className="order-1 lg:order-2">
+              <div className="flex w-full flex-col gap-3 sm:gap-4 md:gap-5 lg:max-w-[670px] xl:pl-[40px]">
+                <h3 className="h2-semibold text-primary-500 text-[20px] sm:text-[24px] md:text-[28px] lg:text-[32px] xl:text-[36px]">
+                  Why Dual Diagnosis?
                 </h3>
-                <p className="body-normal">
+                <p className="body-normal text-sm leading-relaxed sm:text-base md:text-lg lg:text-base">
                   At Graceland Psychiatric and Neuromodulation Center, we
                   recognize that addiction and mental health challenges are
                   often deeply connected. Our Dual Diagnosis Intensive
@@ -48,13 +49,15 @@ export default function SpravatoPage() {
               </div>
             </div>
           </div>
-          <div className="grid grid-cols-2 items-center justify-center gap-[36px]">
-            <div className="space-y-5">
-              <div className="flex w-full max-w-[670px] flex-col gap-5">
-                <h3 className="h2-semibold text-primary-500">
-                  What Is Dual Diagnosis?{" "}
+
+          {/* Section 2: What Is Dual Diagnosis */}
+          <div className="grid grid-cols-1 items-center justify-center gap-[20px] sm:gap-[25px] md:gap-[30px] lg:grid-cols-2 lg:gap-[36px]">
+            <div className="space-y-3 sm:space-y-4 md:space-y-5">
+              <div className="flex w-full flex-col gap-3 sm:gap-4 md:gap-5 lg:max-w-[670px]">
+                <h3 className="h2-semibold text-primary-500 text-[20px] sm:text-[24px] md:text-[28px] lg:text-[32px] xl:text-[36px]">
+                  What Is Dual Diagnosis?
                 </h3>
-                <p className="body-normal">
+                <p className="body-normal text-sm leading-relaxed sm:text-base md:text-lg lg:text-base">
                   At Graceland Psychiatry & Neuromodulation Center, we
                   understand that mental health and addiction often go hand in
                   hand. Treating one without the other can lead to relapse or an
@@ -67,215 +70,138 @@ export default function SpravatoPage() {
                 </p>
               </div>
               <div className="space-y-2">
-                <h4 className="h5-semibold">
-                  We treat co-occurring diagnoses such as:{" "}
+                <h4 className="h5-semibold text-[16px] sm:text-[18px] md:text-[20px] lg:text-[22px]">
+                  We treat co-occurring diagnoses such as:
                 </h4>
-                <BoxIcon
-                  titleClass="!text-[22px] !font-bold !text-black !max-w-[600px] !leading-[1.2em]"
-                  descClass="text-[22px] font-normal text-black max-w-[600px]"
-                  icon="https://res.cloudinary.com/demw7uh0v/image/upload/v1705761658/Graceland%20Psychiatry%20web%20design/verified_1_of7boi.png"
-                  title={"Depression"}
-                  serviceTitle
-                />
-                <BoxIcon
-                  titleClass="!text-[22px] !font-bold !text-black !max-w-[600px] !leading-[1.2em]"
-                  descClass="text-[22px] font-normal text-black max-w-[600px]"
-                  icon="https://res.cloudinary.com/demw7uh0v/image/upload/v1705761658/Graceland%20Psychiatry%20web%20design/verified_1_of7boi.png"
-                  title={"Anxiety"}
-                  serviceTitle
-                />
-                <BoxIcon
-                  titleClass="!text-[22px] !font-bold !text-black !max-w-[600px] !leading-[1.2em]"
-                  descClass="text-[22px] font-normal text-black max-w-[600px]"
-                  icon="https://res.cloudinary.com/demw7uh0v/image/upload/v1705761658/Graceland%20Psychiatry%20web%20design/verified_1_of7boi.png"
-                  title={"PTSD"}
-                  serviceTitle
-                />
-                <BoxIcon
-                  titleClass="!text-[22px] !font-bold !text-black !max-w-[600px] !leading-[1.2em]"
-                  descClass="text-[22px] font-normal text-black max-w-[600px]"
-                  icon="https://res.cloudinary.com/demw7uh0v/image/upload/v1705761658/Graceland%20Psychiatry%20web%20design/verified_1_of7boi.png"
-                  title={"Bipolar Disorder"}
-                  serviceTitle
-                />
-                <BoxIcon
-                  titleClass="!text-[22px] !font-bold !text-black !max-w-[600px] !leading-[1.2em]"
-                  descClass="text-[22px] font-normal text-black max-w-[600px]"
-                  icon="https://res.cloudinary.com/demw7uh0v/image/upload/v1705761658/Graceland%20Psychiatry%20web%20design/verified_1_of7boi.png"
-                  title={"ADHD"}
-                  serviceTitle
-                />
-                <BoxIcon
-                  titleClass="!text-[22px] !font-bold !text-black !max-w-[600px] !leading-[1.2em]"
-                  descClass="text-[22px] font-normal text-black max-w-[600px]"
-                  icon="https://res.cloudinary.com/demw7uh0v/image/upload/v1705761658/Graceland%20Psychiatry%20web%20design/verified_1_of7boi.png"
-                  title={"Schizophrenia"}
-                  serviceTitle
-                />
+                <div className="space-y-1 sm:space-y-2">
+                  {[
+                    "Depression",
+                    "Anxiety",
+                    "PTSD",
+                    "Bipolar Disorder",
+                    "ADHD",
+                    "Schizophrenia",
+                  ].map((condition) => (
+                    <BoxIcon
+                      key={condition}
+                      titleClass="!text-[16px] sm:!text-[18px] md:!text-[20px] lg:!text-[22px] !font-bold !text-black !max-w-[90%] sm:!max-w-[500px] md:!max-w-[550px] lg:!max-w-[600px] !leading-[1.2em]"
+                      descClass="text-[16px] sm:text-[18px] md:text-[20px] lg:text-[22px] font-normal text-black max-w-[90%] sm:max-w-[500px] md:max-w-[550px] lg:max-w-[600px]"
+                      icon="https://res.cloudinary.com/demw7uh0v/image/upload/v1705761658/Graceland%20Psychiatry%20web%20design/verified_1_of7boi.png"
+                      title={condition}
+                      serviceTitle
+                    />
+                  ))}
+                </div>
               </div>
             </div>
-            <div className="relative flex w-full">
+            <div className="relative order-first flex w-full justify-center lg:order-last">
               <Image
                 src="https://res.cloudinary.com/davidleo/image/upload/v1753771570/graceland/Union_3_hgxahy.png"
                 alt="Psychiatric Image One"
                 height={440}
                 width={393}
-                className="h-[750px] w-[612px] rounded-[58px] object-cover"
+                className="h-[300px] w-full max-w-[400px] rounded-[20px] object-cover sm:h-[400px] sm:max-w-[450px] sm:rounded-[30px] md:h-[500px] md:max-w-[500px] md:rounded-[40px] lg:h-[650px] lg:max-w-[550px] lg:rounded-[50px] xl:h-[750px] xl:w-[612px] xl:rounded-[58px]"
               />
             </div>
           </div>
-          <div className="grid grid-cols-2 items-center justify-center gap-[36px]">
-            <div className="relative flex w-full">
+
+          {/* Section 3: Program Highlights */}
+          <div className="grid grid-cols-1 items-center justify-center gap-[20px] sm:gap-[25px] md:gap-[30px] lg:grid-cols-2 lg:gap-[36px]">
+            <div className="relative order-2 flex w-full justify-center lg:order-1">
               <Image
                 src="https://res.cloudinary.com/davidleo/image/upload/v1753771568/graceland/Union_4_sbqmvs.png"
                 alt="Psychiatric Image One"
                 height={440}
                 width={393}
-                className="h-[750px] w-[612px] rounded-[58px] object-cover"
+                className="h-[300px] w-full max-w-[400px] rounded-[20px] object-cover sm:h-[400px] sm:max-w-[450px] sm:rounded-[30px] md:h-[500px] md:max-w-[500px] md:rounded-[40px] lg:h-[650px] lg:max-w-[550px] lg:rounded-[50px] xl:h-[750px] xl:w-[612px] xl:rounded-[58px]"
               />
             </div>
-            <div className="space-y-5">
-              <div className="flex w-full max-w-[670px] flex-col gap-5">
-                <h3 className="h2-semibold text-primary-500">
-                  Program Highlights{" "}
+            <div className="order-1 space-y-3 sm:space-y-4 md:space-y-5 lg:order-2">
+              <div className="flex w-full flex-col gap-3 sm:gap-4 md:gap-5 lg:max-w-[670px]">
+                <h3 className="h2-semibold text-primary-500 text-[20px] sm:text-[24px] md:text-[28px] lg:text-[32px] xl:text-[36px]">
+                  Program Highlights
                 </h3>
-                <p className="body-normal">
+                <p className="body-normal text-sm leading-relaxed sm:text-base md:text-lg lg:text-base">
                   Our IOP provides evening, in-person care that supports clients
                   in their recovery while allowing them to maintain work,
                   school, or family responsibilities.
                 </p>
               </div>
               <div className="space-y-2">
-                <h4 className="h5-semibold">Key Features:</h4>
-                <BoxIcon
-                  titleClass="!text-[22px] !font-bold !text-black !max-w-[600px] !leading-[1.2em]"
-                  descClass="text-[22px] font-normal text-black max-w-[600px]"
-                  icon="https://res.cloudinary.com/demw7uh0v/image/upload/v1705761658/Graceland%20Psychiatry%20web%20design/verified_1_of7boi.png"
-                  title={"In-person only program - no virtual option."}
-                  serviceTitle
-                />
-                <BoxIcon
-                  titleClass="!text-[22px] !font-bold !text-black !max-w-[600px] !leading-[1.2em]"
-                  descClass="text-[22px] font-normal text-black max-w-[600px]"
-                  icon="https://res.cloudinary.com/demw7uh0v/image/upload/v1705761658/Graceland%20Psychiatry%20web%20design/verified_1_of7boi.png"
-                  title={"Evening schedule for flexibility and accessibility"}
-                  serviceTitle
-                />
-                <BoxIcon
-                  titleClass="!text-[22px] !font-bold !text-black !max-w-[600px] !leading-[1.2em]"
-                  descClass="text-[22px] font-normal text-black max-w-[600px]"
-                  icon="https://res.cloudinary.com/demw7uh0v/image/upload/v1705761658/Graceland%20Psychiatry%20web%20design/verified_1_of7boi.png"
-                  title={
-                    "Comprehensive psychiatric evaluation and medication management"
-                  }
-                  serviceTitle
-                />
-                <BoxIcon
-                  titleClass="!text-[22px] !font-bold !text-black !max-w-[600px] !leading-[1.2em]"
-                  descClass="text-[22px] font-normal text-black max-w-[600px]"
-                  icon="https://res.cloudinary.com/demw7uh0v/image/upload/v1705761658/Graceland%20Psychiatry%20web%20design/verified_1_of7boi.png"
-                  title={
-                    "Medication-Assisted Treatment (MAT) with Suboxone for opioid use disorder"
-                  }
-                  serviceTitle
-                />
-                <BoxIcon
-                  titleClass="!text-[22px] !font-bold !text-black !max-w-[600px] !leading-[1.2em]"
-                  descClass="text-[22px] font-normal text-black max-w-[600px]"
-                  icon="https://res.cloudinary.com/demw7uh0v/image/upload/v1705761658/Graceland%20Psychiatry%20web%20design/verified_1_of7boi.png"
-                  title={
-                    "Evidence-based therapies for both mental health and addiction"
-                  }
-                  serviceTitle
-                />
-                <BoxIcon
-                  titleClass="!text-[22px] !font-bold !text-black !max-w-[600px] !leading-[1.2em]"
-                  descClass="text-[22px] font-normal text-black max-w-[600px]"
-                  icon="https://res.cloudinary.com/demw7uh0v/image/upload/v1705761658/Graceland%20Psychiatry%20web%20design/verified_1_of7boi.png"
-                  title={"Group and individual counseling"}
-                  serviceTitle
-                />
-                <BoxIcon
-                  titleClass="!text-[22px] !font-bold !text-black !max-w-[600px] !leading-[1.2em]"
-                  descClass="text-[22px] font-normal text-black max-w-[600px]"
-                  icon="https://res.cloudinary.com/demw7uh0v/image/upload/v1705761658/Graceland%20Psychiatry%20web%20design/verified_1_of7boi.png"
-                  title={
-                    "Trauma-informed care, relapse prevention, and life skills training"
-                  }
-                  serviceTitle
-                />
-                <BoxIcon
-                  titleClass="!text-[22px] !font-bold !text-black !max-w-[600px] !leading-[1.2em]"
-                  descClass="text-[22px] font-normal text-black max-w-[600px]"
-                  icon="https://res.cloudinary.com/demw7uh0v/image/upload/v1705761658/Graceland%20Psychiatry%20web%20design/verified_1_of7boi.png"
-                  title={
-                    "Optional Christian faith-based encouragement and support"
-                  }
-                  serviceTitle
-                />
+                <h4 className="h5-semibold text-[16px] sm:text-[18px] md:text-[20px] lg:text-[22px]">
+                  Key Features:
+                </h4>
+                <div className="space-y-1 sm:space-y-2">
+                  {[
+                    "In-person only program - no virtual option.",
+                    "Evening schedule for flexibility and accessibility",
+                    "Comprehensive psychiatric evaluation and medication management",
+                    "Medication-Assisted Treatment (MAT) with Suboxone for opioid use disorder",
+                    "Evidence-based therapies for both mental health and addiction",
+                    "Group and individual counseling",
+                    "Trauma-informed care, relapse prevention, and life skills training",
+                    "Optional Christian faith-based encouragement and support",
+                  ].map((feature, index) => (
+                    <BoxIcon
+                      key={index}
+                      titleClass="!text-[16px] text-left sm:!text-[18px] md:!text-[20px] lg:!text-[22px] !font-bold !text-black !max-w-[90%] sm:!max-w-[500px] md:!max-w-[550px] lg:!max-w-[600px] !leading-[1.2em]"
+                      descClass="text-[16px] sm:text-[18px] md:text-[20px] lg:text-[22px] font-normal text-black max-w-[90%] sm:max-w-[500px] md:max-w-[550px] lg:max-w-[600px]"
+                      icon="https://res.cloudinary.com/demw7uh0v/image/upload/v1705761658/Graceland%20Psychiatry%20web%20design/verified_1_of7boi.png"
+                      title={feature}
+                      serviceTitle
+                    />
+                  ))}
+                </div>
               </div>
             </div>
           </div>
-          <div className="grid grid-cols-2 items-center justify-center gap-[36px]">
-            <div className="space-y-5">
-              <div className="flex w-full max-w-[670px] flex-col gap-5">
-                <h3 className="h2-semibold text-primary-500">
-                  Who Should Enroll?{" "}
+
+          {/* Section 4: Who Should Enroll */}
+          <div className="grid grid-cols-1 items-center justify-center gap-[20px] sm:gap-[25px] md:gap-[30px] lg:grid-cols-2 lg:gap-[36px]">
+            <div className="space-y-3 sm:space-y-4 md:space-y-5">
+              <div className="flex w-full flex-col gap-3 sm:gap-4 md:gap-5 lg:max-w-[670px]">
+                <h3 className="h2-semibold text-primary-500 text-[20px] sm:text-[24px] md:text-[28px] lg:text-[32px] xl:text-[36px]">
+                  Who Should Enroll?
                 </h3>
               </div>
               <div className="space-y-2">
-                <h4 className="h5-semibold">
-                  This program is ideal for adults who:{" "}
+                <h4 className="h5-semibold text-[16px] sm:text-[18px] md:text-[20px] lg:text-[22px]">
+                  This program is ideal for adults who:
                 </h4>
-                <BoxIcon
-                  titleClass="!text-[22px] !font-bold !text-black !max-w-[600px] !leading-[1.2em]"
-                  descClass="text-[22px] font-normal text-black max-w-[600px]"
-                  icon="https://res.cloudinary.com/demw7uh0v/image/upload/v1705761658/Graceland%20Psychiatry%20web%20design/verified_1_of7boi.png"
-                  title={
-                    "Are experiencing both addiction and mental health symptoms"
-                  }
-                  serviceTitle
-                />
-                <BoxIcon
-                  titleClass="!text-[22px] !font-bold !text-black !max-w-[600px] !leading-[1.2em]"
-                  descClass="text-[22px] font-normal text-black max-w-[600px]"
-                  icon="https://res.cloudinary.com/demw7uh0v/image/upload/v1705761658/Graceland%20Psychiatry%20web%20design/verified_1_of7boi.png"
-                  title={
-                    "Need more structure than traditional outpatient therapy provides"
-                  }
-                  serviceTitle
-                />
-                <BoxIcon
-                  titleClass="!text-[22px] !font-bold !text-black !max-w-[600px] !leading-[1.2em]"
-                  descClass="text-[22px] font-normal text-black max-w-[600px]"
-                  icon="https://res.cloudinary.com/demw7uh0v/image/upload/v1705761658/Graceland%20Psychiatry%20web%20design/verified_1_of7boi.png"
-                  title={"Are stepping down from inpatient treatment or detox"}
-                  serviceTitle
-                />
-                <BoxIcon
-                  titleClass="!text-[22px] !font-bold !text-black !max-w-[600px] !leading-[1.2em]"
-                  descClass="text-[22px] font-normal text-black max-w-[600px]"
-                  icon="https://res.cloudinary.com/demw7uh0v/image/upload/v1705761658/Graceland%20Psychiatry%20web%20design/verified_1_of7boi.png"
-                  title={
-                    "Are ready to pursue recovery in a safe, supportive, and professional setting"
-                  }
-                  serviceTitle
-                />
+                <div className="space-y-1 sm:space-y-2">
+                  {[
+                    "Are experiencing both addiction and mental health symptoms",
+                    "Need more structure than traditional outpatient therapy provides",
+                    "Are stepping down from inpatient treatment or detox",
+                    "Are ready to pursue recovery in a safe, supportive, and professional setting",
+                  ].map((criteria, index) => (
+                    <BoxIcon
+                      key={index}
+                      titleClass="!text-[16px] sm:!text-[18px] md:!text-[20px] lg:!text-[22px] !font-bold !text-black !max-w-[90%] sm:!max-w-[500px] md:!max-w-[550px] lg:!max-w-[600px] !leading-[1.2em]"
+                      descClass="text-[16px] sm:text-[18px] md:text-[20px] lg:text-[22px] font-normal text-black max-w-[90%] sm:max-w-[500px] md:max-w-[550px] lg:max-w-[600px]"
+                      icon="https://res.cloudinary.com/demw7uh0v/image/upload/v1705761658/Graceland%20Psychiatry%20web%20design/verified_1_of7boi.png"
+                      title={criteria}
+                      serviceTitle
+                    />
+                  ))}
+                </div>
               </div>
             </div>
-            <div className="relative flex w-full">
+            <div className="relative order-first flex w-full justify-center lg:order-last">
               <Image
                 src="https://res.cloudinary.com/davidleo/image/upload/v1753771569/graceland/Union_5_p6ejjj.png"
                 alt="Psychiatric Image One"
                 height={440}
                 width={393}
-                className="h-[750px] w-[612px] rounded-[58px] object-cover"
+                className="h-[300px] w-full max-w-[400px] rounded-[20px] object-cover sm:h-[400px] sm:max-w-[450px] sm:rounded-[30px] md:h-[500px] md:max-w-[500px] md:rounded-[40px] lg:h-[650px] lg:max-w-[550px] lg:rounded-[50px] xl:h-[750px] xl:w-[612px] xl:rounded-[58px]"
               />
             </div>
           </div>
-          <div className="flex items-center justify-center">
-            <h4 className="h3-semibold text-primary-500 max-w-[808px] text-center">
-              Educational Videos on TMS (Transcranial Magnetic Stimulation){" "}
+
+          {/* Final Section */}
+          <div className="flex items-center justify-center px-4 sm:px-6 md:px-8 lg:px-0">
+            <h4 className="h3-semibold text-primary-500 max-w-[90%] text-center text-[20px] leading-tight sm:max-w-[600px] sm:text-[24px] md:max-w-[700px] md:text-[28px] lg:max-w-[808px] lg:text-[32px] xl:text-[36px]">
+              Educational Videos on TMS (Transcranial Magnetic Stimulation)
             </h4>
           </div>
         </section>

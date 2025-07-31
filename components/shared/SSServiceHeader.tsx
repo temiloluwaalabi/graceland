@@ -39,7 +39,7 @@ const SSServiceHeader = ({
     <Container extraClass={cn("", extraClass)}>
       <div
         className={cn(
-          "mmd:h-[507px] relative flex h-full items-center justify-between gap-4 rounded-[56px] px-[84px] py-[20px] sm:h-[380px]",
+          "mmd:h-[507px] mmd:px-[84px] relative flex h-[450px] items-center justify-between gap-4 rounded-[56px] px-6 py-[20px] sm:h-[450px]",
           minExtraClass
         )}
         style={divStyle}
@@ -61,6 +61,32 @@ const SSServiceHeader = ({
           >
             {title}
           </motion.h1>
+          <div className="mmd:hidden space-y-4">
+            {desc && (
+              <motion.p
+                variants={fadeInUp}
+                initial="hidden"
+                whileInView="visible"
+                viewport={{ once: true }}
+                transition={{ duration: 0.9 }}
+                className="base-medium z-10 max-w-prose text-left text-white"
+              >
+                {desc}
+              </motion.p>
+            )}
+            {desc2 && (
+              <motion.p
+                variants={fadeInUp}
+                initial="hidden"
+                whileInView="visible"
+                viewport={{ once: true }}
+                transition={{ duration: 0.9 }}
+                className="base-medium z-10 max-w-prose text-right text-white"
+              >
+                {desc2}
+              </motion.p>
+            )}
+          </div>
           {btn && (
             <CustomButton
               title="Book an Appointment"
@@ -71,7 +97,7 @@ const SSServiceHeader = ({
             />
           )}
         </div>
-        <div className="space-y-4">
+        <div className="mmd:flex hidden flex-col space-y-4">
           {desc && (
             <motion.p
               variants={fadeInUp}

@@ -5,12 +5,15 @@ import { delayedFadeInUp, fadeInUp } from "@/lib/animations/variants";
 import { motion } from "framer-motion";
 import { CircleChevronLeft } from "lucide-react";
 import Image from "next/image";
+import { useRouter } from "next/navigation";
+import { Button } from "../ui/button";
 
 type TeamMemberProps = {
   member: TeamMember;
 };
 
 const TeamMembersPage = ({ member }: TeamMemberProps) => {
+  const router = useRouter();
   return (
     <>
       <Navbar transparent={true} />
@@ -43,14 +46,17 @@ const TeamMembersPage = ({ member }: TeamMemberProps) => {
         </motion.p>
       </div>
 
-      <section className="grid grid-cols-2 items-center gap-10">
-        <div className="relative flex h-[775px] items-center justify-center">
-          <CircleChevronLeft className="absolute top-0 left-0 z-40 mt-[82px] ml-[67px] size-[133px] cursor-pointer text-white" />
+      <section className="grid grid-cols-1 items-center gap-6 px-4 pb-8 sm:gap-8 sm:px-6 sm:pb-12 md:px-8 md:pb-16 lg:grid-cols-2 lg:gap-10 lg:!px-0 lg:pb-20">
+        <div className="relative flex h-[450px] items-center justify-center sm:h-[500px] md:h-[600px] lg:!h-[850px]">
+          <Button onClick={() => router.push("/team")}>
+            <CircleChevronLeft className="absolute top-0 left-0 z-40 mt-[20px] ml-[20px] size-[60px] cursor-pointer text-white sm:mt-[40px] sm:ml-[40px] sm:size-[80px] md:mt-[60px] md:ml-[50px] md:size-[100px] lg:mt-[82px] lg:ml-[67px] lg:size-[133px]" />
+          </Button>
+
           <Image
             src={member.image}
             fill
             alt="team"
-            className="size-full object-cover"
+            className="size-full object-cover object-top"
           />
         </div>
         <div className="pr-20">

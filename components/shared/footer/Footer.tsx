@@ -9,21 +9,32 @@ import MaxWidthContainer from "@/components/layout/max-width-container";
 
 const Footer = () => {
   return (
-    <MaxWidthContainer className="relative flex flex-col">
+    <MaxWidthContainer
+      className="relative !mt-0 !mb-0 flex h-full flex-col"
+      innerClass="!mt-0 !pt-0"
+    >
       <div className="absolute top-0 left-0 z-10 h-full w-full bg-black/45" />
-      <div className="absolute bottom-0 left-0 z-0 flex h-[600px] w-full items-center justify-end overflow-hidden mix-blend-hard-light lg:h-full">
+      <div className="absolute bottom-0 left-0 z-0 flex h-full w-full items-center justify-end overflow-hidden">
         <Image
           fill
           src="https://res.cloudinary.com/davidleo/image/upload/v1753710076/graceland/gradientBg_pgu9p6.png"
           priority
           alt="hero image"
           quality={100}
-          className="h-auto w-auto object-cover"
+          className="hidden h-auto w-auto object-cover md:flex"
+        />
+        <Image
+          fill
+          src="https://res.cloudinary.com/davidleo/image/upload/v1753710075/graceland/gradientBg_1_abb4ii.png"
+          priority
+          alt="hero image"
+          quality={100}
+          className="h-auto w-auto object-cover object-bottom md:hidden"
         />
       </div>
 
-      <div className="relative z-50 grid grid-cols-1 gap-[35px] rounded-[28px] bg-[#000000]/40 px-10 py-[32px] md:grid-cols-6 md:gap-[40px] lg:!grid-cols-12 xl:gap-[80px]">
-        <Link href="/" className="z-50 col-span-6 md:col-span-2 lg:!col-span-3">
+      <div className="relative z-20 grid grid-cols-1 gap-[20px] rounded-[28px] bg-[#000000]/40 px-4 py-[32px] md:grid-cols-6 md:gap-[40px] lg:!grid-cols-12 lg:px-10 xl:gap-[80px]">
+        <Link href="/" className="z-20 col-span-6 md:col-span-2 lg:!col-span-3">
           <Image
             width={225}
             height={73}
@@ -43,24 +54,25 @@ const Footer = () => {
           <h4 className="text-primary-500 h6-semibold">Contact</h4>
 
           <div className="flex flex-col gap-5">
-            <div className="flex gap-2">
-              <span className="text-white">Call/Text::</span>
+            <div className="flex items-center gap-2">
+              <span className="text-white">Call/Text:</span>
               <p className="link-medium text-primary-500 cursor-pointer hover:brightness-75">
                 <Link className="text-white" href="tel:+12108685801">
                   210-868-5801
                 </Link>
               </p>
             </div>
-            <div className="flex gap-2">
+            <div className="flex items-center gap-2">
               <span className="text-white">Email:</span>
               <Link
-                className="link-medium mr-4 cursor-pointer text-white hover:brightness-75"
+                className="link-medium cursor-pointer text-white hover:brightness-75"
                 href="mailto:contact@gracelandpsychiatry.com"
               >
                 <p
                   style={{
                     overflowWrap: "anywhere",
                   }}
+                  className="line-clamp-1 text-ellipsis"
                 >
                   contact@gracelandpsychiatry.com
                 </p>
@@ -102,7 +114,7 @@ const Footer = () => {
             transition={{ duration: 0.6 }}
             className="link-medium"
           >
-            © 2024 GraceLand Psychiatry. All Rights Reserved.
+            © 2025 GraceLand Psychiatry. All Rights Reserved.
           </motion.p>
           <motion.div
             variants={delayedFadeInUp}

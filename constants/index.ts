@@ -18,11 +18,15 @@ export const headerLinks: HeaderLinks[] = [
     label: "Services",
   },
   {
-    route: "/tms-therapy",
+    route: "/services/tms-therapy",
     label: "TMS Therapy",
   },
   {
-    route: "/iop-program",
+    route: "/services/spravato",
+    label: "Spravato",
+  },
+  {
+    route: "/services/iop-program",
     label: "IOP Program",
   },
   {
