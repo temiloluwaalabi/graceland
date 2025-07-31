@@ -1,34 +1,28 @@
 "use client";
-import { ContactFormSchema } from "@/lib/validations";
 import { zodResolver } from "@hookform/resolvers/zod";
 import { useState, useTransition } from "react";
 import { useForm } from "react-hook-form";
-import { format } from "date-fns";
 import * as z from "zod";
+
+import { Contact } from "@/actions/contact";
+import { ContactFormSchema } from "@/lib/validations";
+
+import { Button } from "../ui/button";
 import {
   Form,
   FormControl,
-  FormDescription,
   FormField,
   FormItem,
   FormLabel,
   FormMessage,
 } from "../ui/form";
 import { Input } from "../ui/input";
-import { Popover, PopoverContent, PopoverTrigger } from "../ui/popover";
-import { Button } from "../ui/button";
-import { cn } from "@/lib/utils";
-import { CalendarIcon } from "lucide-react";
-import { Calendar } from "../ui/calendar";
 import { Textarea } from "../ui/textarea";
-import { Contact } from "@/actions/contact";
 import { useToast } from "../ui/use-toast";
 
 const ContactForm = () => {
   const [isPending, startTransition] = useTransition();
   const [loading, setLoading] = useState<boolean>(false);
-  const [error, setError] = useState<string | undefined>("");
-  const [success, setSuccess] = useState<string | undefined>("");
 
   const { toast } = useToast();
   // Define your form
@@ -46,12 +40,9 @@ const ContactForm = () => {
   // Define a submit handler
   const onSubmit = (values: z.infer<typeof ContactFormSchema>) => {
     setLoading(true);
-    setError("");
-    setSuccess("");
+
     startTransition(() => {
       Contact(values).then((data) => {
-        setError(data.error);
-        setSuccess(data.success);
         if (data?.error) {
           toast({
             title: "Email not sent!",

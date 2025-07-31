@@ -1,4 +1,8 @@
 "use client";
+import Autoplay from "embla-carousel-autoplay";
+import { motion } from "framer-motion";
+import React from "react";
+
 import PartnerImage from "@/components/shared/PartnerImage";
 import {
   Carousel,
@@ -7,11 +11,8 @@ import {
   CarouselNext,
   CarouselPrevious,
 } from "@/components/ui/carousel";
-import Autoplay from "embla-carousel-autoplay";
+import { fadeInUp } from "@/lib/animations/variants";
 
-import { fadeIn, fadeInUp } from "@/lib/animations/variants";
-import { motion } from "framer-motion";
-import React from "react";
 interface PartnersComponentProps {
   title: string;
   partners: string[];

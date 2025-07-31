@@ -1,10 +1,12 @@
 import type { Metadata } from "next";
 import "./globals.css";
-import Newsletter from "@/components/shared/Newsletter";
-import Footer from "@/components/shared/footer/Footer";
-import BackToTop from "@/components/shared/BackToTop";
-import { Toaster } from "@/components/ui/toaster";
 import NextTopLoader from "nextjs-toploader";
+
+import BackToTop from "@/components/shared/BackToTop";
+import Footer from "@/components/shared/footer/Footer";
+import Newsletter from "@/components/shared/Newsletter";
+import { Toaster } from "@/components/ui/toaster";
+
 import { archivo, MlTR } from "./fonts";
 
 export const metadata: Metadata = {

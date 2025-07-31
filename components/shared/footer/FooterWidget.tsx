@@ -1,7 +1,8 @@
 "use client";
-import { delayedFadeInUp, fadeInUp } from "@/lib/animations/variants";
 import { motion } from "framer-motion";
 import Link from "next/link";
+
+import { delayedFadeInUp, fadeInUp } from "@/lib/animations/variants";
 
 interface FooterWidgetProps {
   title: string;

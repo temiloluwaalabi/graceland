@@ -1,6 +1,7 @@
 "use client";
-import Link from "next/link";
 import { motion } from "framer-motion";
+import Link from "next/link";
+
 import { delayedFadeInUp, fadeIn, fadeInUp } from "@/lib/animations/variants";
 import { cn } from "@/lib/utils";
 interface TextBoxProps {

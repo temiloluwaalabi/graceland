@@ -1,16 +1,17 @@
 "use client";
+import Autoplay from "embla-carousel-autoplay";
+import { motion } from "framer-motion";
+import Image from "next/image";
+import React, { useRef, useState, useEffect } from "react";
+
+import MaxWidthContainer from "@/components/layout/max-width-container";
 import About from "@/components/pages/home/About";
 import Hero from "@/components/pages/home/Hero";
 import PartnersComponent from "@/components/pages/home/Partners";
-import PsychiatricComp from "@/components/pages/home/PsychiatricComp";
 import Services from "@/components/pages/home/Services";
 import TherapyComponent from "@/components/pages/home/TherapyComp";
-import PartnerImage from "@/components/shared/PartnerImage";
 import Navbar from "@/components/shared/navbar/Navbar";
-import { Partners, PaymentMethod } from "@/constants";
-import React, { useRef, useState, useEffect } from "react";
-import { motion } from "framer-motion";
-import { delayedFadeInUp, fadeInUp } from "@/lib/animations/variants";
+import PartnerImage from "@/components/shared/PartnerImage";
 import {
   Carousel,
   CarouselContent,
@@ -18,10 +19,9 @@ import {
   CarouselNext,
   CarouselPrevious,
 } from "@/components/ui/carousel";
-import Autoplay from "embla-carousel-autoplay";
-import MaxWidthContainer from "@/components/layout/max-width-container";
-import Image from "next/image";
+import { Partners, PaymentMethod } from "@/constants";
 import AppUpRight from "@/icons/arrow-up-right";
+import { fadeInUp } from "@/lib/animations/variants";
 
 export default function Home() {
   const plug = React.useRef(Autoplay({ delay: 2000, stopOnInteraction: true }));

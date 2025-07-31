@@ -1,7 +1,7 @@
 "use client";
-import { delayedFadeInUp, fadeIn, fadeInUp } from "@/lib/animations/variants";
 import { motion } from "framer-motion";
-import Link from "next/link";
+
+import { delayedFadeInUp } from "@/lib/animations/variants";
 interface ContactBoxProps {
   title: string;
   link?: boolean;
@@ -9,7 +9,7 @@ interface ContactBoxProps {
   tel?: boolean;
   content: string[];
 }
-const ContactBox = ({ title, content, link, tel, email }: ContactBoxProps) => {
+const ContactBox = ({ title, content, link, tel }: ContactBoxProps) => {
   return (
     <motion.div
       variants={delayedFadeInUp}

@@ -1,10 +1,12 @@
 "use client";
+import { motion } from "framer-motion";
 import { PhoneCallIcon } from "lucide-react";
+import Image from "next/image";
+
+import { fadeInUp } from "@/lib/animations/variants";
+
 import CustomButton from "./CustomButton";
 import TitleBox from "./TitleBox";
-import Image from "next/image";
-import { motion } from "framer-motion";
-import { fadeInUp } from "@/lib/animations/variants";
 import MaxWidthContainer from "../layout/max-width-container";
 const Newsletter = () => {
   return (

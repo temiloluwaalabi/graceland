@@ -1,11 +1,13 @@
 "use client";
-import Navbar from "@/components/shared/navbar/Navbar";
-import { TeamMember } from "@/constants";
-import { delayedFadeInUp, fadeInUp } from "@/lib/animations/variants";
 import { motion } from "framer-motion";
 import { CircleChevronLeft } from "lucide-react";
 import Image from "next/image";
 import { useRouter } from "next/navigation";
+
+import Navbar from "@/components/shared/navbar/Navbar";
+import { TeamMember } from "@/constants";
+import { delayedFadeInUp, fadeInUp } from "@/lib/animations/variants";
+
 import { Button } from "../ui/button";
 
 type TeamMemberProps = {

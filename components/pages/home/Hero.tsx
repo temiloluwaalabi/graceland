@@ -1,10 +1,11 @@
 "use client";
+import { motion } from "framer-motion";
+import { ChevronDown, MailCheckIcon, Phone } from "lucide-react";
+import Image from "next/image";
+
 import CustomButton from "@/components/shared/CustomButton";
 import Heading from "@/components/shared/Heading";
 import useSmoothScroll from "@/hooks/useSmoothScroll";
-import { ChevronDown, MailCheckIcon, Phone, PhoneCallIcon } from "lucide-react";
-import Image from "next/image";
-import { motion } from "framer-motion";
 import { fadeInUp, stagger } from "@/lib/animations/variants";
 interface ScrollDownIconProps {
   nextSectionRef: React.RefObject<HTMLDivElement | null>;

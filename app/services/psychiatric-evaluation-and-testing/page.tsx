@@ -1,11 +1,12 @@
+import { MailCheckIcon } from "lucide-react";
+import Image from "next/image";
+
 import Container from "@/components/shared/Container";
 import CustomButton from "@/components/shared/CustomButton";
 import BoxIcon from "@/components/shared/IconBox";
+import Navbar from "@/components/shared/navbar/Navbar";
 import ServiceHeader from "@/components/shared/ServiceHeader";
 import TitleBox from "@/components/shared/TitleBox";
-import Navbar from "@/components/shared/navbar/Navbar";
-import { MailCheckIcon, PhoneCallIcon } from "lucide-react";
-import Image from "next/image";
 
 const PsychiatricTesting = () => {
   const evaluationContent = [

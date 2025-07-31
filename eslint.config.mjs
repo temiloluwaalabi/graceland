@@ -18,7 +18,7 @@ const eslintConfig = [
     "next/typescript",
     "standard",
     // "plugin:tailwindcss/recommended",
-    "plugin:@tanstack/query/recommended",
+    // "plugin:@tanstack/query/recommended",
     "prettier"
   ),
   { ignores: ["components/ui/**"] },
@@ -27,9 +27,9 @@ const eslintConfig = [
       camelcase: "off",
       "no-undef": "off",
       // TanStack Query rules
-      "@tanstack/query/exhaustive-deps": "error",
-      "@tanstack/query/no-rest-destructuring": "warn",
-      "@tanstack/query/stable-query-client": "error",
+      // "@tanstack/query/exhaustive-deps": "error",
+      // "@tanstack/query/no-rest-destructuring": "warn",
+      // "@tanstack/query/stable-query-client": "error",
 
       // Import order (still fine to configure)
       "import/order": [

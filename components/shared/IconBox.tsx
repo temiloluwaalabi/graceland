@@ -1,8 +1,9 @@
 "use client";
-import { delayedFadeInUp, fadeInUp } from "@/lib/animations/variants";
-import { cn } from "@/lib/utils";
 import { motion } from "framer-motion";
 import Image from "next/image";
+
+import { delayedFadeInUp, fadeInUp } from "@/lib/animations/variants";
+import { cn } from "@/lib/utils";
 
 interface BoxIconProps {
   icon: string;

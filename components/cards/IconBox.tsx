@@ -1,9 +1,10 @@
 "use client";
 import { motion } from "framer-motion";
-import { ServicesProps } from "@/types";
 import Image from "next/image";
 import Link from "next/link";
+
 import { fadeIn } from "@/lib/animations/variants";
+import { ServicesProps } from "@/types";
 
 const IconBox = ({ boxDesc, BoxTitle, icon, serviceLink }: ServicesProps) => {
   return (

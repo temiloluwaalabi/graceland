@@ -1,11 +1,13 @@
 "use client";
 import { motion } from "framer-motion";
-import { FooterLinks } from "@/constants";
-import FooterWidget from "./FooterWidget";
-import Link from "next/link";
 import Image from "next/image";
-import { delayedFadeInUp, fadeInUp } from "@/lib/animations/variants";
+import Link from "next/link";
+
 import MaxWidthContainer from "@/components/layout/max-width-container";
+import { FooterLinks } from "@/constants";
+import { delayedFadeInUp, fadeInUp } from "@/lib/animations/variants";
+
+import FooterWidget from "./FooterWidget";
 
 const Footer = () => {
   return (
@@ -94,7 +96,7 @@ const Footer = () => {
             </p>
           </div>
         </motion.div>
-        {FooterLinks.map((footerLink, index) => (
+        {FooterLinks.map((footerLink) => (
           <div
             key={footerLink.title}
             className={`xxs:col-span-6 w-full py-4 sm:col-span-3 md:py-0 lg:!col-span-2`}

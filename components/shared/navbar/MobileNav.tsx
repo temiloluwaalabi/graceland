@@ -1,23 +1,21 @@
+import Image from "next/image";
+import Link from "next/link";
+import { usePathname } from "next/navigation";
+
+import { Button } from "@/components/ui/button";
 import {
   Sheet,
   SheetClose,
   SheetContent,
   SheetTrigger,
 } from "@/components/ui/sheet";
-import Image from "next/image";
-import Logo from "./Logo";
 import { headerLinks } from "@/constants";
-import { usePathname } from "next/navigation";
-import Link from "next/link";
-import { Button } from "@/components/ui/button";
 
 interface MobileNavProps {
   transparent?: boolean;
   sticky?: boolean;
 }
-interface ContentProps extends MobileNavProps {
-  otherClasses?: string;
-}
+
 const NavContent = () => {
   const pathname = usePathname();
   return (

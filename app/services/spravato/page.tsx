@@ -1,9 +1,10 @@
+import Image from "next/image";
+import React from "react";
+
 import Container from "@/components/shared/Container";
 import BoxIcon from "@/components/shared/IconBox";
 import Navbar from "@/components/shared/navbar/Navbar";
 import SSServiceHeader from "@/components/shared/SSServiceHeader";
-import Image from "next/image";
-import React from "react";
 
 export default function SpravatoPage() {
   return (

@@ -1,6 +1,7 @@
 "use client";
-import { fadeInUp } from "@/lib/animations/variants";
 import { motion } from "framer-motion";
+
+import { fadeInUp } from "@/lib/animations/variants";
 interface HeadingProps {
   title: string;
   description: string;

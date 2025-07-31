@@ -1,8 +1,9 @@
 "use client";
+import { motion } from "framer-motion";
+
 import IconBox from "@/components/cards/IconBox";
 import TitleBox from "@/components/shared/TitleBox";
 import { servicesContent } from "@/constants";
-import { motion } from "framer-motion";
 
 const Services = () => {
   // const controls = useAnimation();

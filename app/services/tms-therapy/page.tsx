@@ -1,10 +1,10 @@
+import Image from "next/image";
+import React from "react";
+
 import MaxWidthContainer from "@/components/layout/max-width-container";
-import Container from "@/components/shared/Container";
 import BoxIcon from "@/components/shared/IconBox";
 import Navbar from "@/components/shared/navbar/Navbar";
 import SSServiceHeader from "@/components/shared/SSServiceHeader";
-import Image from "next/image";
-import React from "react";
 
 export default function SpravatoPage() {
   return (
@@ -53,15 +53,15 @@ export default function SpravatoPage() {
                   As the pulses activate these neural circuits, they help
                   restore balance to key neurotransmitters like serotonin,
                   dopamine, and norepinephrine which are often disrupted in
-                  individuals battling depression. By jumpstarting the brain's
-                  natural healing processes, TMS offers a medication-free
-                  alternative to improving mental health. TMS is safe,
-                  well-tolerated, and doesn't involve sedation or systemic side
-                  effects. Each session typically lasts 20–30 minutes, five days
-                  a week for several weeks, and is fully supervised by our
-                  compassionate clinical team who tailor the treatment to your
-                  unique brain pattern and monitor your progress every step of
-                  the way.
+                  individuals battling depression. By jumpstarting the
+                  brain&apos;s natural healing processes, TMS offers a
+                  medication-free alternative to improving mental health. TMS is
+                  safe, well-tolerated, and doesn&apos;t involve sedation or
+                  systemic side effects. Each session typically lasts 20–30
+                  minutes, five days a week for several weeks, and is fully
+                  supervised by our compassionate clinical team who tailor the
+                  treatment to your unique brain pattern and monitor your
+                  progress every step of the way.
                 </p>
               </div>
             </div>
@@ -76,8 +76,8 @@ export default function SpravatoPage() {
                   TMS (Transcranial Magnetic Stimulation) is an FDA-cleared,
                   non-invasive treatment option for adults struggling with Major
                   Depressive Disorder, especially when traditional medications
-                  haven't provided lasting results. It's also showing promise
-                  for conditions like anxiety, OCD, and PTSD.
+                  haven&apos;t provided lasting results. It&apos;s also showing
+                  promise for conditions like anxiety, OCD, and PTSD.
                 </p>
               </div>
               <div className="space-y-2 sm:space-y-3">

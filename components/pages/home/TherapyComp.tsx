@@ -1,12 +1,13 @@
 "use client";
+import { motion } from "framer-motion";
+import { PhoneCallIcon } from "lucide-react";
+import Image from "next/image";
+
 import CustomButton from "@/components/shared/CustomButton";
 import BoxIcon from "@/components/shared/IconBox";
 import TitleBox from "@/components/shared/TitleBox";
 import { HomeTherapyContent } from "@/constants";
-import { PhoneCallIcon } from "lucide-react";
-import Image from "next/image";
-import { motion } from "framer-motion";
-import { fadeInUp, slideInLeft, slideInRight } from "@/lib/animations/variants";
+import { fadeInUp, slideInLeft } from "@/lib/animations/variants";
 const TherapyComponent = () => {
   return (
     <section className="relative grid grid-cols-12 gap-[13px]">

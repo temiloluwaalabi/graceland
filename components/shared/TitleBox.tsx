@@ -1,7 +1,8 @@
 "use client";
-import { fadeIn, fadeInUp } from "@/lib/animations/variants";
 import { motion } from "framer-motion";
 import Link from "next/link";
+
+import { fadeIn, fadeInUp } from "@/lib/animations/variants";
 interface TitleBoxProps {
   title: string;
   desc: string;

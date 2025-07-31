@@ -1,12 +1,13 @@
 "use client";
-import ServicesCard from "@/components/cards/ServicesCard";
-import TextBox from "@/components/shared/TextBox";
-import Navbar from "@/components/shared/navbar/Navbar";
-import { ServicesContent } from "@/constants";
-import Image from "next/image";
-import { delayedFadeInUp, fadeInUp } from "@/lib/animations/variants";
 import { motion } from "framer-motion";
+import Image from "next/image";
+
+import ServicesCard from "@/components/cards/ServicesCard";
+import Navbar from "@/components/shared/navbar/Navbar";
 import SSServiceHeader from "@/components/shared/SSServiceHeader";
+import TextBox from "@/components/shared/TextBox";
+import { ServicesContent } from "@/constants";
+import { delayedFadeInUp, fadeInUp } from "@/lib/animations/variants";
 
 const ServicesPage = () => {
   return (

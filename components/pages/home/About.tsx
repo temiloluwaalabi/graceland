@@ -1,8 +1,8 @@
 "use client";
-import TextBox from "@/components/shared/TextBox";
-import Image from "next/image";
-import { useRef } from "react";
 import { motion } from "framer-motion";
+import Image from "next/image";
+
+import TextBox from "@/components/shared/TextBox";
 import { slideInLeft, slideInRight } from "@/lib/animations/variants";
 interface ScrollDownIconProps {
   nextSectionRef?: React.RefObject<HTMLDivElement | null>;

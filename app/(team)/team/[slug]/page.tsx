@@ -1,7 +1,8 @@
-import TeamMembersPage from "@/components/pages/team-members";
-import { TeamMembers } from "@/constants";
 import { notFound } from "next/navigation";
 import React from "react";
+
+import TeamMembersPage from "@/components/pages/team-members";
+import { TeamMembers } from "@/constants";
 
 export const dynamic = "force-dynamic";
 

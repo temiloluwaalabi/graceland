@@ -1,13 +1,15 @@
 "use client";
 
-import { headerLinks } from "@/constants";
-import Logo from "./Logo";
-import { usePathname } from "next/navigation";
 import Link from "next/link";
-import { cn } from "@/lib/utils";
-import MobileNav from "./MobileNav";
-import { Button } from "@/components/ui/button";
+import { usePathname } from "next/navigation";
 import { useEffect, useState } from "react";
+
+import { Button } from "@/components/ui/button";
+import { headerLinks } from "@/constants";
+import { cn } from "@/lib/utils";
+
+import Logo from "./Logo";
+import MobileNav from "./MobileNav";
 
 interface NavbarProps {
   transparent?: boolean;
@@ -96,7 +98,7 @@ const Navbar = ({ transparent = false }: NavbarProps) => {
   }, []);
 
   const getNavClasses = () => {
-    let baseClasses =
+    const baseClasses =
       "z-50 flex w-full mt-6 items-center text-white justify-between rounded-[40px] mmd:rounded-full px-5 py-2.5 bg-black/30 backdrop-blur-[10px] mmd:px-7.5 mmd:py-3 lg:px-17.5";
 
     if (isSticky) {

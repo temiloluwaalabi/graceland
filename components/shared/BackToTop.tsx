@@ -1,8 +1,9 @@
 "use client";
-import { fadeIn } from "@/lib/animations/variants";
 import { motion } from "framer-motion";
 import { ArrowUpCircle } from "lucide-react";
 import { useState, useEffect } from "react";
+
+import { fadeIn } from "@/lib/animations/variants";
 const BackToTop = () => {
   const [showButton, setShowButton] = useState(true);
   useEffect(() => {

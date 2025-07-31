@@ -1,11 +1,12 @@
 "use client";
+import { motion } from "framer-motion";
+import Image from "next/image";
+
 import TeamCard from "@/components/cards/TeamCard";
 import MaxWidthContainer from "@/components/layout/max-width-container";
 import Navbar from "@/components/shared/navbar/Navbar";
 import { TeamMembers } from "@/constants";
 import { delayedFadeInUp, fadeInUp } from "@/lib/animations/variants";
-import { motion } from "framer-motion";
-import Image from "next/image";
 
 const TeamPage = () => {
   return (

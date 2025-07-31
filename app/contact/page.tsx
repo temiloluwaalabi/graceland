@@ -1,12 +1,13 @@
 "use client";
+import { motion } from "framer-motion";
+import { Mail, Map, Phone, Printer } from "lucide-react";
+import Image from "next/image";
+
 import ContactForm from "@/components/forms/Contact";
 import MaxWidthContainer from "@/components/layout/max-width-container";
 import Navbar from "@/components/shared/navbar/Navbar";
 import { Separator } from "@/components/ui/separator";
 import { delayedFadeInUp, fadeInUp } from "@/lib/animations/variants";
-import { motion } from "framer-motion";
-import { Mail, Map, Phone, Printer } from "lucide-react";
-import Image from "next/image";
 const ContactPage = () => {
   const texas = [
     "11212 State Hwy 151, Plaza 2, Suite 120, San Antonio, TX 78251",
@@ -62,7 +63,7 @@ const ContactPage = () => {
           {" "}
           <div className="space-y-6">
             <h2 className="h3-bold max-w-[533px] text-[#222]">
-              We'd Love to Hear From You
+              We&apos;d Love to Hear From You
             </h2>
             <div className="flex items-start gap-2">
               <div className="bg-primary-500 flex size-[45px] items-center justify-center rounded-full">
@@ -110,7 +111,7 @@ const ContactPage = () => {
               <div>
                 <h4 className="body-medium text-[#222]">Texas Address</h4>
                 {texas.map((tr) => (
-                  <div className="text-base font-light text-[#909090]">
+                  <div key={tr} className="text-base font-light text-[#909090]">
                     <span>{tr}</span>
                   </div>
                 ))}
@@ -125,7 +126,7 @@ const ContactPage = () => {
               <div>
                 <h4 className="body-medium text-[#222]">Missouri Address</h4>
                 {missouri.map((tr) => (
-                  <div className="text-base font-light text-[#909090]">
+                  <div key={tr} className="text-base font-light text-[#909090]">
                     <span>{tr}</span>
                   </div>
                 ))}

@@ -1,10 +1,13 @@
 "use client";
-import { fadeInUp } from "@/lib/animations/variants";
-import Container from "./Container";
 import { motion } from "framer-motion";
-import CustomButton from "./CustomButton";
-import { MailCheckIcon, PhoneCallIcon } from "lucide-react";
+import { MailCheckIcon } from "lucide-react";
+
+import { fadeInUp } from "@/lib/animations/variants";
 import { cn } from "@/lib/utils";
+
+import Container from "./Container";
+import CustomButton from "./CustomButton";
+
 interface ServiceHeaderProps {
   title: string;
   backgroundImage: string;

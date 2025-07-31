@@ -1,11 +1,11 @@
 "use client";
+import { motion } from "framer-motion";
+import { PhoneCallIcon } from "lucide-react";
+
 import CustomButton from "@/components/shared/CustomButton";
 import BoxIcon from "@/components/shared/IconBox";
 import TitleBox from "@/components/shared/TitleBox";
 import { psychiatricContent } from "@/constants";
-import { PhoneCallIcon } from "lucide-react";
-import Image from "next/image";
-import { motion } from "framer-motion";
 import { fadeInUp } from "@/lib/animations/variants";
 const PsychiatricComp = () => {
   return (

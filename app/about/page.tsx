@@ -1,8 +1,9 @@
 "use client";
-import Navbar from "@/components/shared/navbar/Navbar";
-import Image from "next/image";
 import { motion } from "framer-motion";
-import { delayedFadeInUp, fadeIn, fadeInUp } from "@/lib/animations/variants";
+import Image from "next/image";
+
+import Navbar from "@/components/shared/navbar/Navbar";
+import { delayedFadeInUp, fadeInUp } from "@/lib/animations/variants";
 const AboutPage = () => {
   return (
     <>

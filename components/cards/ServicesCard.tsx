@@ -1,9 +1,11 @@
 "use client";
 import { motion } from "framer-motion";
-import Image from "next/image";
-import CustomButton from "../shared/CustomButton";
 import { PhoneCallIcon } from "lucide-react";
-import { delayedFadeInUp, fadeIn, fadeInUp } from "@/lib/animations/variants";
+import Image from "next/image";
+
+import { delayedFadeInUp, fadeInUp } from "@/lib/animations/variants";
+
+import CustomButton from "../shared/CustomButton";
 
 interface ServicesCardProps {
   show?: boolean;
@@ -15,7 +17,6 @@ interface ServicesCardProps {
   image: string;
 }
 const ServicesCard = ({
-  backgd,
   show,
   title,
   desc,

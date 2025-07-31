@@ -1,17 +1,17 @@
 import { PhoneCallIcon } from "lucide-react";
+import Image from "next/image";
+
 import Container from "./Container";
 import CustomButton from "./CustomButton";
-import Image from "next/image";
-import TextBox from "./TextBox";
 
-interface ServiceContainerProps {
-  reverse?: boolean;
-  showBtn: boolean;
-  title: string;
-  desc: string;
-  imageOne: string;
-  imageTwo: string;
-}
+// interface ServiceContainerProps {
+//   reverse?: boolean;
+//   showBtn: boolean;
+//   title: string;
+//   desc: string;
+//   imageOne: string;
+//   imageTwo: string;
+// }
 
 const ServiceContainer = () => {
   return (
