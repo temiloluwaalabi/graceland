@@ -1,45 +1,64 @@
-import Container from "@/components/shared/Container";
-import TextBox from "@/components/shared/TextBox";
+"use client";
 import Navbar from "@/components/shared/navbar/Navbar";
 import Image from "next/image";
-
+import { motion } from "framer-motion";
+import { delayedFadeInUp, fadeIn, fadeInUp } from "@/lib/animations/variants";
 const AboutPage = () => {
   return (
     <>
-      <Navbar transparent={false} />
-      <Container extraClass="flex flex-col-reverse xl:flex-row items-center justify-between gap-8">
-        <div className="flex-1">
-          <TextBox
-            textTitle="Femi Popoola, MD, MS, Medical Director."
-            titleClass="mr-4 mmd:mr-8 xl:mr-28 max-w-[85%] mmd:max-w-[70%] xl:max-w-[75%] 2xl:max-w-[65%] h3-bold"
-            descClass="mr-8 mmd:mr-8 xl:mr-28"
-            textDesc={`Graceland Psychiatry is a team of Physicans,
-Physician Assistants, Nurses, Psychiatric Nurse 
-Practitioners and Therapists led by Femi Popoola,
-MD, MS. He is a United States Navy veteran and
-a physician psychiatrist who is double board - 
-certified in General Psychiatry and Child and 
-Adolescent Psychiatry.  He is known for his
-sound clinical judgement, empathy and ability
-to connect with his patients.
- 
-Our Physicians at Graceland are board-certified
-in General Psychiatry, Child and Adolescent
-Psychiatry, and Addiction Psychiatry.
-              `}
-            btnTitle="Book an Appointment"
-            btnLink="/contact"
-          />
+      <Navbar transparent={true} />
+      <Image
+        src="https://res.cloudinary.com/davidleo/image/upload/v1753773393/graceland/Frame_1707479076_2_dryhzy.png"
+        alt="drop"
+        width={632}
+        height={520}
+        className="absolute top-0 left-0 -mt-[40%] w-[2000px] object-cover object-top backdrop-blur-[100px]"
+      />
+      <section className="grid grid-cols-2 items-center justify-center pt-[180px] pb-[140px] 2xl:pt-[250px]">
+        <div className="z-40 ml-10 w-[823px] rounded-[40px] bg-[#00ACEA]/40 px-[53px] py-[63px] 2xl:ml-60">
+          <motion.h4
+            variants={fadeInUp}
+            initial="hidden"
+            whileInView="visible"
+            viewport={{ once: true }}
+            transition={{ duration: 0.6 }}
+            className={`text-primary-dark-blue mt-1 text-[40px] leading-[1.1em] font-medium lg:text-[52px] 2xl:text-[70px]`}
+          >
+            Led by Excellence. Driven by Empathy. Focused on You.
+          </motion.h4>
+          <motion.div
+            variants={delayedFadeInUp}
+            initial="hidden"
+            whileInView="visible"
+            viewport={{ once: true }}
+          >
+            <p className="body-normal mt-4 !font-light">
+              Graceland Psychiatry is a team of Physicans, Physician Assistants,
+              Nurses, Psychiatric Nurse Practitioners and Therapists led by Femi
+              Popoola, MD, MS. He is a United States Navy veteran and a
+              physician psychiatrist who is double board - certified in General
+              Psychiatry and Child and Adolescent Psychiatry. He is known for
+              his sound clinical judgement, empathy and ability to connect with
+              his patients. Our Physicians at Graceland are board-certified in
+              General Psychiatry, Child and Adolescent Psychiatry, and Addiction
+              Psychiatry.
+            </p>
+          </motion.div>
         </div>
-        <div className="xxs:h-[300px] relative flex h-[250px] w-full items-end justify-end sm:h-[400px] md:h-[655px] xl:w-[610px]">
-          <Image
-            fill
-            src="https://res.cloudinary.com/demw7uh0v/image/upload/v1705424856/Graceland%20Psychiatry%20web%20design/Dr_Femi_picture_jnjczc.jpg"
-            alt="About Image"
-            className="h-auto w-auto rounded-[36px] object-cover object-top md:rounded-[54px]"
-          />
+        <div className="relative">
+          <div className="xxs:h-[300px] relative flex h-[250px] w-full items-end justify-end sm:h-[400px] md:!h-[785px] xl:!w-full">
+            <Image
+              fill
+              src="https://res.cloudinary.com/demw7uh0v/image/upload/v1705424856/Graceland%20Psychiatry%20web%20design/Dr_Femi_picture_jnjczc.jpg"
+              alt="About Image"
+              className="h-auto w-auto rounded-l-[40px] object-cover object-top"
+            />
+          </div>
+          <h2 className="text-primary-dark-blue absolute right-0 mt-4 mr-10 text-right text-[60px] leading-tight font-bold">
+            Femi Popoola <br /> MD, MS
+          </h2>
         </div>
-      </Container>
+      </section>
     </>
   );
 };

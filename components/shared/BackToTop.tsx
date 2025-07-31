@@ -31,7 +31,7 @@ const BackToTop = () => {
       initial="hidden"
       whileInView="visible"
       viewport={{ once: true }}
-      className={`bg-primary-500 fixed right-4 bottom-4 z-10 rounded-full p-2 transition-opacity ${
+      className={`bg-primary-500 fixed right-4 bottom-4 z-50 rounded-full p-2 transition-opacity ${
         showButton ? "opacity-100" : "opacity-0"
       }`}
       onClick={scrollToTop}

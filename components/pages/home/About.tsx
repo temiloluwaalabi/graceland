@@ -11,7 +11,7 @@ interface ScrollDownIconProps {
 const About = ({ nextSectionRef }: ScrollDownIconProps) => {
   return (
     <section
-      className="mmd:flex-row relative flex flex-col items-center gap-[52px] overflow-hidden px-[24px] py-[30px] sm:px-[64px] sm:py-[80px]"
+      className="mmd:flex-row relative flex flex-col items-center gap-[52px] overflow-hidden"
       ref={nextSectionRef}
     >
       <div className="w-full">
@@ -20,7 +20,7 @@ const About = ({ nextSectionRef }: ScrollDownIconProps) => {
           initial="hidden"
           whileInView="visible"
           viewport={{ once: true }}
-          className="relative h-[597px] w-full"
+          className="relative h-[450px] w-full lg:h-[500px] 2xl:h-[597px]"
         >
           <Image
             fill

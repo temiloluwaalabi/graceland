@@ -1,8 +1,10 @@
+import { cn } from "@/lib/utils";
 import Image from "next/image";
 interface PartnerImageProps {
   image: string;
+  imageClass?: string;
 }
-const PartnerImage = ({ image }: PartnerImageProps) => {
+const PartnerImage = ({ image, imageClass }: PartnerImageProps) => {
   return (
     // <div className="relative w-[220px] h-[45px] flex-shrink-0 flex items-center justify-center">
     //   <Image
@@ -17,7 +19,7 @@ const PartnerImage = ({ image }: PartnerImageProps) => {
         fill
         src={image}
         alt="Partner Image"
-        className="absolute object-cover"
+        className={cn("absolute object-contain", imageClass)}
       />
     </div>
   );

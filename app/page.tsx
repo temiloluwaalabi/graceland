@@ -20,6 +20,8 @@ import {
 } from "@/components/ui/carousel";
 import Autoplay from "embla-carousel-autoplay";
 import MaxWidthContainer from "@/components/layout/max-width-container";
+import Image from "next/image";
+import AppUpRight from "@/icons/arrow-up-right";
 
 export default function Home() {
   const plug = React.useRef(Autoplay({ delay: 2000, stopOnInteraction: true }));
@@ -38,54 +40,120 @@ export default function Home() {
       <Navbar transparent={true} />
       {/* Hero Section */}
       <Hero nextSectionRef={nextSectionRef} />
-      <MaxWidthContainer className="relative z-50 -mt-14 rounded-t-[60px] bg-white">
+      <MaxWidthContainer className="relative z-40 rounded-t-[60px] bg-white lg:-mt-14">
         <div>
           {/* About Us Section */}
           <About nextSectionRef={nextSectionRef} />
+        </div>
+      </MaxWidthContainer>
+      <MaxWidthContainer>
+        <div>
           {/* Services section */}
           <Services />
+        </div>
+      </MaxWidthContainer>
+      <MaxWidthContainer className="">
+        <div>
           {/* Partner Section */}
           <PartnersComponent
             title="We accept the following insurances"
             partners={Partners}
           />
+        </div>
+      </MaxWidthContainer>
+      <MaxWidthContainer className="bg-gradient-to-b from-white to-[#DEF6FF]">
+        <div className="relative space-y-[180px]">
+          <Image
+            src="https://res.cloudinary.com/davidleo/image/upload/v1753773393/graceland/Frame_1707479076_2_dryhzy.png"
+            alt="drop"
+            width={632}
+            height={520}
+            className="absolute mt-[2%] ml-[1%] w-[2000px] object-cover backdrop-blur-[100px]"
+          />
           {/* Therapy section */}
           <TherapyComponent />
-          {/* Psychiatric Care */}
-          <PsychiatricComp />
-          {/* Payment Method */}
-          <section className="mmd:pt-[90px] flex flex-col items-center justify-center gap-[50px] px-[20px] pt-[30px] sm:px-[64px]">
-            <motion.h5
-              variants={fadeInUp}
-              initial="hidden"
-              whileInView="visible"
-              viewport={{ once: true }}
-              className="h5-semibold"
-            >
-              Accepted payment methods
-            </motion.h5>
-            <Carousel
-              plugins={[plug.current]}
-              onMouseEnter={plug.current.stop}
-              onMouseLeave={plug.current.reset}
-              opts={{ align: "start" }}
-              className="w-full"
-            >
-              <CarouselContent>
-                {PaymentMethod.map((payment, index) => (
-                  <CarouselItem
-                    key={index}
-                    className="md:basis-1/2 lg:basis-1/3"
-                  >
-                    <PartnerImage image={payment} />
-                  </CarouselItem>
-                ))}
-              </CarouselContent>
-              <CarouselPrevious className="hidden md:flex" />
-              <CarouselNext className="hidden md:flex" />
-            </Carousel>
+          <section className="grid grid-cols-2 gap-[30px]">
+            <div className="flex flex-col justify-between space-y-[30px]">
+              <div className="gradient-border-pseudo space-y-[34px] rounded-[15px] bg-gradient-to-br from-white/40 to-white/0 px-[41px] pt-[61px] backdrop-blur-[45px]">
+                <h2 className="h3-semibold text-primary-dark-blue">
+                  Transparent & Affordable Psychiatric Care
+                </h2>
+                <Image
+                  width={1000}
+                  height={278}
+                  alt="pys"
+                  className="h-[278px] w-full rounded-t-[16px]"
+                  src="https://res.cloudinary.com/demw7uh0v/image/upload/v1705423830/Graceland%20Psychiatry%20web%20design/Landing%20page%20images/payment_gjy6sf.jpg"
+                />
+              </div>
+              <div className="gradient-border-pseudo relative space-y-[34px] rounded-[15px] bg-gradient-to-br from-[#00ACEA66] to-white/0 px-[41px] py-[89px] backdrop-blur-[45px]">
+                <p className="h5-normal text-primary-dark-blue max-w-[364px]">
+                  We accept credit and debit cards for self-pay, co-pays and
+                  other fees not paid by your insurance
+                </p>
+                <AppUpRight className="!absolute right-0 bottom-0" />
+              </div>
+            </div>
+            <div className="flex flex-col justify-between space-y-[32px]">
+              <div className="gradient-border-pseudo space-y-[34px] rounded-[15px] bg-gradient-to-br from-[#00ACEA66] to-white/0 px-[41px] py-[89px] backdrop-blur-[45px]">
+                <h2 className="h3-semibold text-primary-dark-blue max-w-md">
+                  Initial Psychiatric Evaluation
+                </h2>
+                <p className="body-normal text-primary-dark-blue">
+                  Takes about one hour, and involves detailed psychiatric
+                  history, mental status examination, assessment and treatment
+                  plan formulation. Self-pay $300
+                </p>
+              </div>
+              <div className="gradient-border-4 flex h-full flex-col justify-center space-y-[34px] rounded-[15px] bg-gradient-to-br from-[#00ACEA66] to-white/0 px-[41px] py-[60px] backdrop-blur-[45px]">
+                <h2 className="h3-semibold text-primary-dark-blue max-w-md">
+                  Follow-up Psychiatric Visit
+                </h2>
+                <p className="body-normal text-primary-dark-blue">
+                  Takes about 20 minutes, and involves assessing changes since
+                  the last visit, medication effectiveness and side effects,
+                  reviewing relevant labs and coordinating <br />
+                  referrals. <i>Self-pay $150</i>
+                </p>
+              </div>
+            </div>
           </section>
         </div>
+      </MaxWidthContainer>
+
+      <MaxWidthContainer>
+        {/* Payment Method */}
+        <section className="flex flex-col items-center justify-center gap-[50px]">
+          <motion.h5
+            variants={fadeInUp}
+            initial="hidden"
+            whileInView="visible"
+            viewport={{ once: true }}
+            className="h5-semibold"
+          >
+            Accepted payment methods
+          </motion.h5>
+          <Carousel
+            plugins={[plug.current]}
+            onMouseEnter={plug.current.stop}
+            onMouseLeave={plug.current.reset}
+            opts={{ align: "start" }}
+            className="w-full"
+          >
+            <CarouselContent>
+              {PaymentMethod.map((payment, index) => (
+                <CarouselItem
+                  key={index}
+                  className="md:basis-1/2 lg:!basis-1/4"
+                >
+                  <PartnerImage image={payment} />
+                </CarouselItem>
+              ))}
+            </CarouselContent>
+            <CarouselPrevious className="hidden md:flex" />
+            <CarouselNext className="hidden md:flex" />
+          </Carousel>
+        </section>
       </MaxWidthContainer>
     </main>
   );

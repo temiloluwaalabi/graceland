@@ -13,6 +13,7 @@ const PsychiatricTesting = () => {
       <ServiceHeader
         title="Neuropsychological
         Testing for ADHD"
+        minExtraClass="!h-[507px]"
         backgroundImage="https://res.cloudinary.com/demw7uh0v/image/upload/v1706044113/048453a41771d38908435c0e9c83274d_1_mucuc6.png"
       />
       <Container extraClass="flex flex-col lg:flex-row gap-[36px] items-center justify-center mt-[15px] lg:mt-[80px]">

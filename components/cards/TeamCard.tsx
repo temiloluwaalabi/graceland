@@ -1,35 +1,52 @@
 "use client";
 import { delayedFadeInUp, fadeInUp } from "@/lib/animations/variants";
+import { cn } from "@/lib/utils";
 import { motion } from "framer-motion";
+import Image from "next/image";
+import Link from "next/link";
 interface TeamCardProps {
+  index: number;
   name: string;
+  slug: string;
   position?: string;
   occu?: string;
   occuTwo?: string;
   image: string;
 }
-const TeamCard = ({ image, name, position, occu, occuTwo }: TeamCardProps) => {
-  const divStyle = {
-    backgroundImage: `url(${image})`,
-    backgroundColor: "rgba(211, 211, 211, 0.5)", // Light gray with 50% opacity
-    backgroundPosition: "top",
-    backgroundSize: "cover",
-    backgroundRepeat: "no-repeat",
-  };
+const TeamCard = ({
+  index,
+  image,
+  name,
+  position,
+  slug,
+  occu,
+  occuTwo,
+}: TeamCardProps) => {
+  const imageHeight = index % 2 === 0 ? `h-[312px]` : `h-[378px]`;
   return (
-    <div
-      style={divStyle}
-      className={`sx:h-[441px] mmd:h-[550px] relative flex h-[380px] w-full items-end rounded-[57.279px] p-6 text-white md:p-10`}
-    >
-      <div className="bg-opacity-0 absolute top-0 left-0 h-full w-full rounded-[57.279px] bg-gradient-to-b from-transparent via-transparent to-black" />
-      <div className="z-10 flex w-full flex-col gap-[10px]">
+    <div className="relative space-y-4">
+      <Link
+        href={`/team/${slug}`}
+        className="absolute top-0 left-0 z-30 size-full"
+      />
+      <Image
+        src={image}
+        alt={name}
+        width={302}
+        height={1000}
+        className={cn(
+          "w-full rounded-[20px] object-cover object-top",
+          imageHeight
+        )}
+      />
+      <div className="z-10 flex w-full flex-col">
         <motion.h3
           variants={fadeInUp}
           initial="hidden"
           whileInView="visible"
           viewport={{ once: true }}
           transition={{ duration: 0.6 }}
-          className="xxs:text-[17px] sx:text-[22px] xs:text-[25px] text-[25px] leading-[1.1em] font-semibold sm:text-[28px]"
+          className="body-medium text-primary-500 !font-bold"
         >
           {name}
           {position && `, ${position}`}
@@ -40,7 +57,7 @@ const TeamCard = ({ image, name, position, occu, occuTwo }: TeamCardProps) => {
             initial="hidden"
             whileInView="visible"
             viewport={{ once: true }}
-            className="base-medium"
+            className="max-w-[302px] text-base text-black/50"
           >
             <span>{occu}.</span>
             <br />

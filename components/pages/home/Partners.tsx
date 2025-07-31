@@ -45,7 +45,7 @@ const PartnersComponent = ({ title, partners }: PartnersComponentProps) => {
               key={index}
               className="basis-1/2 md:basis-1/4 lg:basis-1/5"
             >
-              <PartnerImage image={partner} />
+              <PartnerImage image={partner} imageClass="object-cover" />
             </CarouselItem>
           ))}
         </CarouselContent>

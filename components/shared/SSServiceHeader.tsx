@@ -1,0 +1,105 @@
+"use client";
+import { fadeInUp } from "@/lib/animations/variants";
+import Container from "./Container";
+import { motion } from "framer-motion";
+import CustomButton from "./CustomButton";
+import { MailCheckIcon, PhoneCallIcon } from "lucide-react";
+import { cn } from "@/lib/utils";
+interface ServiceHeaderProps {
+  title: string;
+  backgroundImage: string;
+  desc?: string;
+  desc2?: string;
+  btn?: boolean;
+  extraClass?: string;
+  minExtraClass?: string;
+  layoverClass?: string;
+  titleClass?: string;
+}
+
+const SSServiceHeader = ({
+  title,
+  backgroundImage,
+  desc,
+  btn,
+  desc2,
+  extraClass,
+  minExtraClass,
+  layoverClass,
+  titleClass,
+}: ServiceHeaderProps) => {
+  const divStyle = {
+    backgroundImage: `url(${backgroundImage})`,
+    backgroundColor: "rgba(211, 211, 211, 0.5)", // Light gray with 50% opacity
+    backgroundPosition: "center",
+    backgroundSize: "cover",
+    backgroundRepeat: "no-repeat",
+  };
+  return (
+    <Container extraClass={cn("", extraClass)}>
+      <div
+        className={cn(
+          "mmd:h-[507px] relative flex h-full items-center justify-between gap-4 rounded-[56px] px-[84px] py-[20px] sm:h-[380px]",
+          minExtraClass
+        )}
+        style={divStyle}
+      >
+        <div
+          className={cn(
+            "absolute top-0 left-0 h-full w-full rounded-[56px] bg-gradient-to-r from-[rgba(0,0,0,0.60)] to-[rgba(0,0,0,0.41)]",
+            layoverClass
+          )}
+        />
+        <div className="relative z-20 flex flex-col items-start">
+          <motion.h1
+            variants={fadeInUp}
+            initial="hidden"
+            whileInView="visible"
+            viewport={{ once: true }}
+            transition={{ duration: 0.6 }}
+            className={cn("h1-bold z-10 text-left text-white", titleClass)}
+          >
+            {title}
+          </motion.h1>
+          {btn && (
+            <CustomButton
+              title="Book an Appointment"
+              btnLink="contact"
+              btnClass="bg-primary-500 text-white mt-4"
+              icon={MailCheckIcon}
+              showIcon
+            />
+          )}
+        </div>
+        <div className="space-y-4">
+          {desc && (
+            <motion.p
+              variants={fadeInUp}
+              initial="hidden"
+              whileInView="visible"
+              viewport={{ once: true }}
+              transition={{ duration: 0.9 }}
+              className="base-medium z-10 max-w-prose text-right text-white"
+            >
+              {desc}
+            </motion.p>
+          )}
+          {desc2 && (
+            <motion.p
+              variants={fadeInUp}
+              initial="hidden"
+              whileInView="visible"
+              viewport={{ once: true }}
+              transition={{ duration: 0.9 }}
+              className="base-medium z-10 max-w-prose text-right text-white"
+            >
+              {desc2}
+            </motion.p>
+          )}
+        </div>
+      </div>
+    </Container>
+  );
+};
+
+export default SSServiceHeader;

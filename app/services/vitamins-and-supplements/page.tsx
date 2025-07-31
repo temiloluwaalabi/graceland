@@ -23,6 +23,7 @@ const PsychiatricTesting = () => {
       <Navbar transparent={false} />
       <ServiceHeader
         title="Vitamins and Supplements"
+        minExtraClass="!h-[507px]"
         backgroundImage="https://res.cloudinary.com/demw7uh0v/image/upload/v1705763675/Graceland%20Psychiatry%20web%20design/5ab6f78a0c23f23ab0baa346428f2817_xaokvy.png"
       />
       <Container extraClass="flex flex-col lg:flex-row gap-[40px] items-center justify-center mt-[15px] lg:mt-[80px]">

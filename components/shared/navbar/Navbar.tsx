@@ -39,17 +39,22 @@ const NavContent = ({
       classes += " hover:text-white";
     }
 
+    // if (sticky) {
+    //   if (isActive) {
+    //     classes += "text-primary-dark-blue";
+    //   }
+    // }
     if (transparent) {
       if (isActive) {
-        classes += ` text-primary-500 ${sticky ? "text-secondary-dark_blue" : ""}`;
+        classes += ` text-primary-500 ${sticky ? "text-primary-dark-blue" : ""}`;
       } else {
         classes += ` text-white ${sticky ? "hover:!text-secondary-dark_blue" : ""}`;
       }
     } else {
       if (isActive) {
-        classes += ` text-primary-500 ${sticky ? "text-white" : ""}`;
+        classes += ` text-primary-dark-blue ${sticky ? "text-white" : ""}`;
       } else {
-        classes += " text-black";
+        classes += " text-white";
       }
     }
 
@@ -92,10 +97,10 @@ const Navbar = ({ transparent = false }: NavbarProps) => {
 
   const getNavClasses = () => {
     let baseClasses =
-      "z-50 flex w-full mt-10 items-center justify-between rounded-full px-5 py-2.5 backdrop-blur mmd:px-7.5 mmd:py-3 lg:px-17.5";
+      "z-50 flex w-full mt-10 items-center text-white justify-between rounded-full px-5 py-2.5 bg-black/40 backdrop-blur-[10px] mmd:px-7.5 mmd:py-3 lg:px-17.5";
 
     if (isSticky) {
-      return `w-full backdrop-blur px-5 py-2.5 mmd:px-7.5 mmd:py-10 lg:px-17.5 flex items-center justify-between !bg-primary-500 fixed !top-0 left-0 z-30 h-20 max-w-full rounded-none transition-all duration-300`;
+      return `w-full backdrop-blur px-5 py-2.5 mmd:px-7.5 mmd:py-10 lg:px-17.5 flex items-center justify-between !bg-primary-500 fixed !top-0 left-0 z-50 h-24 max-w-full rounded-none transition-all duration-300`;
     }
 
     if (transparent) {

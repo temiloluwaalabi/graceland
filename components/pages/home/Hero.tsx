@@ -17,9 +17,9 @@ const Hero = ({ nextSectionRef }: ScrollDownIconProps) => {
     scrollToSection(nextSectionRef as React.RefObject<HTMLDivElement>);
   };
   return (
-    <section className="xxs:pt-[70px] xs:pt-[75px] mmd:pt-[150px] relative flex h-[700px] w-full flex-col items-center justify-center overflow-hidden bg-black pt-[30px] lg:h-[95vh]">
+    <section className="xxs:pt-[70px] xs:pt-[75px] mmd:pt-[150px] relative flex h-[700px] w-full flex-col items-center justify-center overflow-hidden bg-black/45 pt-[30px] lg:h-full 2xl:h-[95vh]">
       <div className="absolute top-0 left-0 z-10 h-full w-full bg-black/45" />
-      <div className="absolute bottom-0 left-0 z-0 flex h-[600px] w-full items-center justify-end overflow-hidden bg-red-900 mix-blend-hard-light lg:h-full">
+      <div className="absolute bottom-0 left-0 z-0 flex h-[600px] w-full items-center justify-end overflow-hidden mix-blend-hard-light lg:h-full">
         <Image
           fill
           src="https://res.cloudinary.com/davidleo/image/upload/v1753561038/graceland/desktop-landing_qu0hrc.png"

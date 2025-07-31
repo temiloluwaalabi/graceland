@@ -21,7 +21,7 @@ const CustomButton = ({
     <Link href={btnLink} className="z-10">
       <Button
         className={cn(
-          "btn-medium flex !h-[64px] items-center justify-center gap-[18px] rounded-[200px] px-[36px] !py-[20px]",
+          "btn-medium flex !h-[64px] cursor-pointer items-center justify-center gap-[18px] rounded-[200px] px-[36px] !py-[20px]",
           btnClass
         )}
       >

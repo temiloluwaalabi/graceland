@@ -2,6 +2,7 @@
 import Link from "next/link";
 import { motion } from "framer-motion";
 import { delayedFadeInUp, fadeIn, fadeInUp } from "@/lib/animations/variants";
+import { cn } from "@/lib/utils";
 interface TextBoxProps {
   textTitle: string;
   textDesc: string;
@@ -10,6 +11,7 @@ interface TextBoxProps {
   btnLink: string;
   secondDesc?: string;
   descClass?: string;
+  containerClass?: string;
 }
 const TextBox = ({
   textTitle,
@@ -19,9 +21,10 @@ const TextBox = ({
   btnLink,
   secondDesc,
   descClass,
+  containerClass,
 }: TextBoxProps) => {
   return (
-    <div className="flex flex-col gap-[15px]">
+    <div className={cn("flex flex-col gap-[15px]", containerClass)}>
       <motion.h4
         variants={fadeInUp}
         initial="hidden"

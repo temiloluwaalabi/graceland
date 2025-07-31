@@ -9,13 +9,13 @@ import { motion } from "framer-motion";
 import { fadeInUp, slideInLeft, slideInRight } from "@/lib/animations/variants";
 const TherapyComponent = () => {
   return (
-    <section className="padding relative grid grid-cols-12 gap-[13px]">
+    <section className="relative grid grid-cols-12 gap-[13px]">
       <motion.div
         variants={slideInLeft}
         initial="hidden"
         whileInView="visible"
         viewport={{ once: true }}
-        className="col-span-5 flex w-full flex-col gap-[20px] pr-[20px]"
+        className="col-span-12 flex w-full flex-col gap-[20px] pr-[20px] lg:col-span-5"
       >
         <TitleBox
           title="TMS Therapy"
@@ -51,7 +51,7 @@ const TherapyComponent = () => {
         initial="hidden"
         whileInView="visible"
         viewport={{ once: true }}
-        className="relative z-10 col-span-7 h-full w-full"
+        className="relative z-10 col-span-12 h-[300px] w-full lg:col-span-7 lg:h-full"
       >
         <Image
           fill

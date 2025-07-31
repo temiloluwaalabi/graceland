@@ -1,5 +1,6 @@
 "use client";
 import { delayedFadeInUp, fadeInUp } from "@/lib/animations/variants";
+import { cn } from "@/lib/utils";
 import { motion } from "framer-motion";
 import Image from "next/image";
 
@@ -9,6 +10,8 @@ interface BoxIconProps {
   desc?: string;
   payment?: string;
   serviceTitle?: boolean;
+  titleClass?: string;
+  descClass?: string;
 }
 const BoxIcon = ({
   icon,
@@ -16,6 +19,8 @@ const BoxIcon = ({
   desc,
   payment,
   serviceTitle,
+  titleClass,
+  descClass,
 }: BoxIconProps) => {
   return (
     <div className="flex flex-col gap-[22.5px]">
@@ -34,7 +39,9 @@ const BoxIcon = ({
           height={44}
           className="object-contain"
         />
-        <h5 className={`${serviceTitle ? "body-normal" : "h5-semibold"}`}>
+        <h5
+          className={`${serviceTitle ? "body-normal" : "h5-semibold"} ${titleClass}`}
+        >
           {title}
         </h5>
       </motion.div>
@@ -44,7 +51,7 @@ const BoxIcon = ({
           initial="hidden"
           whileInView="visible"
           viewport={{ once: true }}
-          className="body-normal"
+          className={cn("body-normal", descClass)}
         >
           {desc} <i>{payment}</i>
         </motion.p>

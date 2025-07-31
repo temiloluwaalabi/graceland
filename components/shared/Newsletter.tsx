@@ -5,41 +5,47 @@ import TitleBox from "./TitleBox";
 import Image from "next/image";
 import { motion } from "framer-motion";
 import { fadeInUp } from "@/lib/animations/variants";
+import MaxWidthContainer from "../layout/max-width-container";
 const Newsletter = () => {
   return (
-    <section className="padding">
-      <div className="relative mb-6 flex h-[633px] flex-col items-center justify-center gap-10 rounded-[50px] bg-black p-4 text-white max-lg:h-[400px]">
+    <MaxWidthContainer className="">
+      <div className="relative mb-6 flex h-[633px] flex-col items-center justify-center gap-10 rounded-[50px] bg-black/45 text-white max-lg:!h-[400px] lg:!h-[447px]">
+        <div className="absolute top-0 left-0 z-10 h-full w-full rounded-[50px] bg-black/45" />
+        <div className="absolute bottom-0 left-0 z-0 flex h-[600px] w-full items-center justify-end overflow-hidden rounded-[50px] mix-blend-hard-light lg:h-full">
+          <Image
+            fill
+            src="https://res.cloudinary.com/davidleo/image/upload/v1753561038/graceland/desktop-landing_qu0hrc.png"
+            priority
+            alt="hero image"
+            quality={100}
+            className="h-auto w-auto object-cover"
+          />
+        </div>
+
         <TitleBox
           title="Book an Appointment"
           desc="Ready to take the first step towards improved mental
           well-being? We're here to help you on your journey."
           descClass="body-medium max-w-[535px] max-lg:w-full text-center"
           titleClass="h2-semibold text-center"
-          alignment="flex flex-col items-center justify-center gap-[20px]"
+          alignment="flex flex-col items-center justify-center gap-[20px] z-40"
         />
         <motion.div
           variants={fadeInUp}
           initial="hidden"
           whileInView="visible"
           transition={{ duration: 0.6, delay: 0.6 }}
+          className="z-40"
         >
           <CustomButton
             icon={PhoneCallIcon}
             title="Book an Appointment"
             btnLink="/contact"
-            btnClass=" bg-primary-500 text-white"
+            btnClass=" bg-primary-500 text-white cursor-pointer"
           />
         </motion.div>
-        <Image
-          src="https://res.cloudinary.com/demw7uh0v/image/upload/v1705761535/Graceland%20Psychiatry%20web%20design/Ellipse_33_2_h4pzbx.png"
-          width={340}
-          height={578}
-          alt="Curve"
-          priority
-          className="absolute right-0 bottom-0 z-0 h-auto w-[150px] object-cover sm:w-[340px] md:w-[250px] lg:w-[340px]"
-        />
       </div>
-    </section>
+    </MaxWidthContainer>
   );
 };
 

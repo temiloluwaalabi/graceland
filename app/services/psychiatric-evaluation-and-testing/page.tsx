@@ -16,11 +16,12 @@ const PsychiatricTesting = () => {
     "Confirm the diagnosis of a mental disorder that requires treatment by a psychiatrist",
   ];
   return (
-    <>
+    <main className="space-y-10">
       <Navbar transparent={false} />
       <ServiceHeader
         title="Psychiatric Evaluation
         and Testing"
+        minExtraClass="!h-[507px]"
         backgroundImage="https://res.cloudinary.com/demw7uh0v/image/upload/v1705763675/Graceland%20Psychiatry%20web%20design/5ab6f78a0c23f23ab0baa346428f2817_xaokvy.png"
       />
       <Container extraClass="flex flex-col lg:flex-row gap-[36px] items-center justify-between mt-[30px] lg:mt-[80px]">
@@ -127,7 +128,7 @@ const PsychiatricTesting = () => {
           ))}
         </div>
       </Container>
-    </>
+    </main>
   );
 };
 

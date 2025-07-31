@@ -14,8 +14,8 @@ const Services = () => {
   // }, [controls, inView]);
 
   return (
-    <motion.section className="padding w-full pt-10">
-      <motion.div className="flex w-full flex-col items-center justify-center gap-5">
+    <motion.section className="w-full">
+      <motion.div className="flex w-full flex-col items-center justify-center gap-5 space-y-[80px]">
         <motion.div
           initial={{ opacity: 0, y: 20 }}
           whileInView={{ opacity: 1, y: 0 }}
@@ -28,7 +28,7 @@ const Services = () => {
             titleClass="h3-bold text-primary-500 text-center"
             desc="We offer personalized mental health services, from therapy and counseling to specialized treatment programs. Click read more to learn how we can support your well-being."
             descClass="text-left max-w-[800px]"
-            alignment="flex items-center justify-between !w-full"
+            alignment="flex flex-col lg:flex-row items-start lg:items-center justify-between !w-full"
             btn
           />
         </motion.div>
@@ -38,11 +38,11 @@ const Services = () => {
           whileInView={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.9, delay: 0.6 }}
           viewport={{ once: true }}
-          className="grid grid-cols-2 gap-[30px] pt-[30px] lg:pt-[120px]"
+          className="mmd:grid-cols-2 grid w-full grid-cols-1 gap-[30px]"
         >
           {/* Icon Box */}
           {servicesContent.map((item) => (
-            <motion.div key={item.BoxTitle}>
+            <motion.div key={item.BoxTitle} className="">
               <IconBox
                 icon={item.icon}
                 BoxTitle={item.BoxTitle}
