@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import "./globals.css";
 import NextTopLoader from "nextjs-toploader";
 
-import CharmBot from "@/components/cards/charmbot";
+// import CharmBot from "@/components/cards/charmbot";
 import BackToTop from "@/components/shared/BackToTop";
 import Footer from "@/components/shared/footer/Footer";
 import { Toaster } from "@/components/ui/toaster";
@@ -64,7 +64,7 @@ export default function RootLayout({
         <Toaster />
         <NextTopLoader />
         {children}
-        <CharmBot />
+        {/* <CharmBot /> */}
         <BackToTop />
         <Footer />
       </body>
