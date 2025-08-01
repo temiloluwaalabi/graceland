@@ -1,10 +1,8 @@
 import type { Metadata } from "next";
 import "./globals.css";
-// import Script from "next/script";
 import NextTopLoader from "nextjs-toploader";
 
-// import CharmBot from "@/components/cards/charmbot";
-import ClientOnly from "@/components/client-only";
+import CharmBot from "@/components/cards/charmbot";
 import BackToTop from "@/components/shared/BackToTop";
 import Footer from "@/components/shared/footer/Footer";
 import { Toaster } from "@/components/ui/toaster";
@@ -59,25 +57,14 @@ export default function RootLayout({
 }: {
   children: React.ReactNode;
 }) {
-  // Debug logging
-  // console.log("Layout rendering, children type:", typeof children);
-  // console.log("Children:", children);
-
   return (
-    <html lang="en" suppressHydrationWarning={true}>
-      {/* <head>
-        <Script
-          nonce="XUENAJFW"
-          src="/charmbot.js"
-          strategy="afterInteractive"
-          data-test="script"
-        />
-      </head> */}
+    <html lang="en">
       {/* <body className={inter.className}>{children}</body> */}
       <body className={`${archivo.variable} ${MlTR.variable} antialiased`}>
         <Toaster />
         <NextTopLoader />
-        <ClientOnly>{children}</ClientOnly>
+        {children}
+        <CharmBot />
         <BackToTop />
         <Footer />
       </body>
