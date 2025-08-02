@@ -54,7 +54,7 @@ const ServicesCard = ({
           whileInView="visible"
           viewport={{ once: true }}
           transition={{ duration: 0.6 }}
-          className="mb-[10px] !max-w-[703px] !text-center text-sm font-normal text-white lg:text-base"
+          className="body-normal mb-[10px] !max-w-[703px] !text-center font-normal text-white"
         >
           {desc}
         </motion.p>

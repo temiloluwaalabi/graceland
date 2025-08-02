@@ -42,7 +42,7 @@ const About = ({ nextSectionRef }: ScrollDownIconProps) => {
               best."
           titleClass="mr-8 mmd:mr-8 xl:mr-28 h2-semibold text-primary-500 max-w-[450px] capitalize"
           descClass="mr-8 mmd:mr-8 xl:mr-28 text-[22px] font-normal"
-          textDesc={`The team here at GraceLand is led by a physician with specialized training in Psychiatry and Child and
+          textDesc={`The team here at GraceLand is led by a physician with specialized training in General Psychiatry, Child and
               Adolescent Psychiatry.
               `}
           secondDesc="Our goal is to provide patient-centered care with 100%

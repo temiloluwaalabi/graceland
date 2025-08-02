@@ -26,7 +26,7 @@ const TeamPage = () => {
           initial="hidden"
           whileInView="visible"
           viewport={{ once: true }}
-          className="h1-bold text-primary-dark-blue text-center"
+          className="h2-semibold text-primary-dark-blue font-mona-sans text-center"
         >
           MEET <br /> <span className="text-[#00ACEA]">OUR CLINICAL</span> TEAM
         </motion.h1>

@@ -9,6 +9,7 @@
 @theme inline {
   --font-archivo: var(--font-archivo);
   --font-mitr: var(--font-mitr);
+  --font-mona-sans: var(--font-mona-sans);
   --breakpoint-xxs: 280px;
   --breakpoint-sx: 350px;
   --breakpoint-xs: 420px;
@@ -184,11 +185,12 @@
   .h6-semibold {
     @apply text-[24px] leading-[31.2px] font-semibold;
   }
-  .body-normal {
-    @apply text-[14px] leading-[20px] !font-normal sm:text-[18px] md:text-[20px] md:leading-[28.6px] lg:text-[20px];
-  }
+
   .body-medium {
     @apply xxs:text-[11px] xs:text-[14px] text-[10px] leading-[20px] font-medium sm:text-[18px] md:text-[22px] md:leading-[28.6px] lg:text-[22px];
+  }
+  .body-normal {
+    @apply text-[18px] leading-[20px] font-normal md:!text-[22px] md:leading-[28.6px] lg:!text-[22px];
   }
   .btn-medium {
     @apply xxs:text-[10px] xs:text-[9.96px] xxs:leading-[10px] xs:leading-[20px] text-[12px] font-medium sm:text-[16px] md:text-[18px] md:leading-[28.6px] lg:text-[22px];

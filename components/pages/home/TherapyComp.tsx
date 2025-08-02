@@ -21,10 +21,10 @@ const TherapyComponent = () => {
         <TitleBox
           title="TMS Therapy"
           desc="Transcranial Magnetic Stimulation (TMS) Therapy
-          is a neuromodulation treatment  for
-          patients suffering from depression who have not
-          achieved satisfactory improvement from prior anti-
-          depressant medication and psychotherapy."
+is a neuromodulation treatment for patients suffering
+from depression, anxiety or OCD, who have not
+achieved satisfactory improvement from prior use of
+medications and psychotherapy."
           alignment="flex flex-col items-start justify-center gap-[20px]"
           titleClass="text-primary-500 h3-bold"
           descClass="text-black"

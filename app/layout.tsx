@@ -7,7 +7,7 @@ import BackToTop from "@/components/shared/BackToTop";
 import Footer from "@/components/shared/footer/Footer";
 import { Toaster } from "@/components/ui/toaster";
 
-import { archivo, MlTR } from "./fonts";
+import { archivo, MlTR, monaSans } from "./fonts";
 
 export const metadata: Metadata = {
   title: "Graceland Psychiatry",
@@ -60,7 +60,9 @@ export default function RootLayout({
   return (
     <html lang="en">
       {/* <body className={inter.className}>{children}</body> */}
-      <body className={`${archivo.variable} ${MlTR.variable} antialiased`}>
+      <body
+        className={`${archivo.variable} ${MlTR.variable} ${monaSans.variable} antialiased`}
+      >
         <Toaster />
         <NextTopLoader />
         {children}

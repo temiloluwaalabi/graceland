@@ -5,6 +5,7 @@ import Link from "next/link";
 
 import { delayedFadeInUp, fadeInUp } from "@/lib/animations/variants";
 import { cn } from "@/lib/utils";
+
 interface TeamCardProps {
   index: number;
   name: string;
@@ -23,7 +24,7 @@ const TeamCard = ({
   occu,
   occuTwo,
 }: TeamCardProps) => {
-  const imageHeight = index % 2 === 0 ? `h-[312px]` : `h-[378px]`;
+  const imageHeight = index % 2 === 0 ? `h-[370px]` : `h-[418px]`;
   return (
     <div className="relative space-y-4">
       <Link
@@ -66,6 +67,12 @@ const TeamCard = ({
           </motion.h6>
         </>
       </div>
+      <Link
+        href={`/team/${slug} `}
+        className="bg-primary-500 h-[39px] w-[139px] cursor-pointer rounded-full p-[10px] text-white"
+      >
+        Read More
+      </Link>
     </div>
   );
 };

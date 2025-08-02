@@ -34,9 +34,7 @@ const IconBox = ({
         <h5 className="h5-semibold line-clamp-2 max-w-[350px] text-black">
           {BoxTitle}
         </h5>
-        <p className="body-normal line-clamp-2 max-w-[500px] text-ellipsis">
-          {boxDesc}
-        </p>
+        <p className="body-normal max-w-[500px]">{boxDesc}</p>
         {hasLink && serviceLink && (
           <Link
             className="link-semibold text-primary-500 w-fit !no-underline hover:!underline"

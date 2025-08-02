@@ -33,6 +33,7 @@ const FooterWidget = ({ title, links }: FooterWidgetProps) => {
       >
         {links.map((link) => (
           <Link
+            target="_blank"
             className="link-medium cursor-pointer text-white hover:brightness-75"
             href={link.link ? link.link : "#"}
             key={link.name}

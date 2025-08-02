@@ -24,7 +24,7 @@ const AboutPage = () => {
             whileInView="visible"
             viewport={{ once: true }}
             transition={{ duration: 0.6 }}
-            className={`text-primary-dark-blue mt-1 text-[30px] leading-[1.1em] font-medium lg:text-[52px] 2xl:text-[70px]`}
+            className={`text-primary-dark-blue !font-mona-sans mt-1 text-[30px] leading-[1.1em] font-medium lg:text-[52px] 2xl:text-[70px]`}
           >
             Led by Excellence. Driven by Empathy. Focused on You.
           </motion.h4>
@@ -34,7 +34,7 @@ const AboutPage = () => {
             whileInView="visible"
             viewport={{ once: true }}
           >
-            <p className="body-normal mt-4 !font-light">
+            <p className="body-normal font-archivo mt-4 !font-light">
               Graceland Psychiatry is a team of Physicans, Physician Assistants,
               Nurses, Psychiatric Nurse Practitioners and Therapists led by Femi
               Popoola, MD, MS. He is a United States Navy veteran and a
@@ -56,7 +56,7 @@ const AboutPage = () => {
               className="mmd:rounded-l-[40px] h-auto w-auto rounded-[40px] object-cover object-top"
             />
           </div>
-          <h2 className="text-primary-dark-blue mmd:text-[60px] absolute right-0 mt-4 mr-10 text-right text-[35px] leading-tight font-bold">
+          <h2 className="text-primary-dark-blue font-mona-sans mmd:text-[60px] absolute right-0 mt-4 mr-10 text-right text-[35px] leading-tight font-bold">
             Femi Popoola <br /> MD, MS
           </h2>
         </div>

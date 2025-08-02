@@ -86,7 +86,7 @@ export const servicesContent: ServicesProps[] = [
     icon: "https://res.cloudinary.com/demw7uh0v/image/upload/v1705761653/Graceland%20Psychiatry%20web%20design/tmstherapy_axv2dc.png",
     BoxTitle: "TMS Therapy",
     boxDesc:
-      "TMS Therapy is a neuromodulation treatment cleared by the US Food and Drug Administration (FDA) for patients suffering from treatment-resistant depression",
+      "TMS Therapy is an FDA-approved neuromodulation treatment for patients suffering from treatment-resistant depression, anxiety and OCD",
     serviceLink: "/services/tms-therapy",
     hasLink: true,
   },
@@ -94,7 +94,7 @@ export const servicesContent: ServicesProps[] = [
     icon: "https://res.cloudinary.com/demw7uh0v/image/upload/v1705761648/Graceland%20Psychiatry%20web%20design/spravato_okyddp.png",
     BoxTitle: "Spravato",
     boxDesc:
-      "Intranasal Esketamine for rapid resolution of treatment-resistant depression and suicidal thoughts",
+      "Intranasal Esketamine for treatment-resistant depression and rapid resolution of suicidal thoughts",
     serviceLink: "/services/spravato",
     hasLink: true,
   },
@@ -179,16 +179,16 @@ export const FooterLinks = [
     title: "Social",
     links: [
       {
-        name: "Tiktok",
-        link: "https://www.tiktok.com",
-      },
-      {
-        name: "Facebook",
-        link: "https://www.facebook.com",
+        name: "Instagram",
+        link: "https://www.instagram.com",
       },
       {
         name: "Youtube",
-        link: "https://www.youtube.com",
+        link: "https://www.youtube.com/@gracelandpsychiatry3267",
+      },
+      {
+        name: "Facebook",
+        link: "https://web.facebook.com/profile.php?id=100077105109708",
       },
     ],
   },
@@ -263,7 +263,7 @@ export const TeamMembers: TeamMember[] = [
     position: "MD",
     occu: "Physician Psychiatrist",
     image:
-      "https://res.cloudinary.com/demw7uh0v/image/upload/v1712471390/PHOTO-2024-02-21-17-31-58_kjgdu8.jpg",
+      "https://res.cloudinary.com/davidleo/image/upload/v1753771363/graceland/c50687fb9f284a5d2a43117d2b05cdabeeff738c_jdi0a0.jpg",
     categories: ["physician"],
     content:
       "Dr. Alejandro Sanchez is a physician psychiatrist committed to providing high-quality psychiatric care and supporting patients on their path to recovery.",
@@ -279,17 +279,17 @@ export const TeamMembers: TeamMember[] = [
     content:
       "Jordan Davis is a psychiatric nurse practitioner with a passion for supporting patients in their mental health journeys, focusing on holistic and patient-centered care.",
   },
-  {
-    name: "Joyce Sanni",
-    slug: "joyce-sanni",
-    position: "MSN, APRN, PMHNP-BC",
-    occu: "Psychiatric Nurse Practitioner",
-    image:
-      "https://res.cloudinary.com/demw7uh0v/image/upload/v1719614101/WhatsApp_Image_2024-06-28_at_22.40.17_eebdeb61_duqjet.jpg",
-    categories: ["nurse"],
-    content:
-      "Joyce Sanni is a skilled psychiatric nurse practitioner dedicated to providing compassionate and effective mental health care for individuals of all ages.",
-  },
+  // {
+  //   name: "Joyce Sanni",
+  //   slug: "joyce-sanni",
+  //   position: "MSN, APRN, PMHNP-BC",
+  //   occu: "Psychiatric Nurse Practitioner",
+  //   image:
+  //     "https://res.cloudinary.com/demw7uh0v/image/upload/v1719614101/WhatsApp_Image_2024-06-28_at_22.40.17_eebdeb61_duqjet.jpg",
+  //   categories: ["nurse"],
+  //   content:
+  //     "Joyce Sanni is a skilled psychiatric nurse practitioner dedicated to providing compassionate and effective mental health care for individuals of all ages.",
+  // },
   {
     name: "Taiwo Okubanjo",
     slug: "taiwo-okubanjo",
@@ -520,7 +520,7 @@ Pregnancy, e.t.c.`,
     desc: "Structured and intense group setting therapy service available in-person for individuals struggling with substance abuse and mental health issues.",
     otherClasses: "bg-white text-[#338AD4]",
     showbtn: true,
-    serviceLink: "/services/telehealth",
+    serviceLink: "/services/iop-program",
     image:
       "https://res.cloudinary.com/davidleo/image/upload/v1753771360/graceland/46c061d547b4b969876a4ccd3dbc18b6190b7920_sywgj9.png",
   },
@@ -531,6 +531,7 @@ Pregnancy, e.t.c.`,
     desc: "TMS Therapy is a neuromodulation treatment for patients suffering from treatment-resistant depression",
     otherClasses: "bg-white text-[#45ABD0]",
     serviceLink: "/services/tms-therapy",
+    showbtn: true,
     image:
       "https://res.cloudinary.com/demw7uh0v/image/upload/v1705423830/Graceland%20Psychiatry%20web%20design/Landing%20page%20images/tms_atw0vk.jpg",
   },
