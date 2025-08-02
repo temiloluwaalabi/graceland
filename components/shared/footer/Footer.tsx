@@ -125,7 +125,8 @@ const Footer = () => {
             viewport={{ once: true }}
             className="flex gap-[34.5px]"
           >
-            <Link href="https://www.facebook/graceland">
+            <p>Privacy Policy</p>
+            {/* <Link href="https://www.facebook/graceland">
               <Image
                 src="https://res.cloudinary.com/demw7uh0v/image/upload/v1705762583/Graceland%20Psychiatry%20web%20design/facebook_ngzqpq.png"
                 width={42}
@@ -151,7 +152,7 @@ const Footer = () => {
                 alt="Yotube Icon"
                 className="object-cover"
               />
-            </Link>
+            </Link> */}
           </motion.div>
         </div>
       </div>
