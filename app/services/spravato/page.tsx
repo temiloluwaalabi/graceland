@@ -17,9 +17,11 @@ export default function SpravatoPage() {
         minExtraClass="!rounded-none !h-[80vh] lg:!h-[790px] xl:!h-[875px] 2xl:!h-[905px] !bg-black"
         btn
         titleClass="max-w-[90%] font-mona-sans sm:max-w-[600px] md:max-w-[700px] lg:max-w-[800px] text-[24px] sm:text-[28px] md:text-[32px] lg:text-[36px] xl:text-[40px]"
-        desc="Spravato® at Graceland Psychiatry is an FDA-approved breakthrough treatment for adults battling Treatment-Resistant Depression. Administered as a nasal spray alongside an oral antidepressant, Spravato® works differently from traditional medications by targeting the brain’s glutamate system offering rapid relief where other treatments have failed.Clinical studies show over 60% of patients experience significant improvement, with 52% achieving full remission, all with minimal side effects."
+        desc="Spravato® at Graceland Psychiatry is an FDA-approved breakthrough treatment for adults battling Treatment-Resistant Depression. Administered as a nasal spray alongside an oral antidepressant, Spravato® works differently from traditional medications by targeting the brain's glutamate system offering rapid relief where other treatments have failed."
+        desc2="Clinical studies show over 60% of patients experience significant improvement, with 52% achieving full remission, all with minimal side effects."
         backgroundImage="https://res.cloudinary.com/davidleo/image/upload/v1753875174/graceland/Frame_1707479034_lijcgk.png"
         layoverClass="rounded-none hidden"
+        highlightColor="text-primary-500" // Optional: customize the highlight color
       />
       <Container extraClass="grid grid-cols-1 items-center justify-center gap-[20px] sm:gap-[25px] md:gap-[30px] lg:grid-cols-2 lg:gap-[36px]">
         <div className="relative flex w-full">

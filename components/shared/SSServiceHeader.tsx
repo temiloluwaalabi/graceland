@@ -19,6 +19,7 @@ interface ServiceHeaderProps {
   minExtraClass?: string;
   layoverClass?: string;
   titleClass?: string;
+  highlightColor?: string; // New prop for highlight color
 }
 
 const SSServiceHeader = ({
@@ -32,6 +33,7 @@ const SSServiceHeader = ({
   layoverClass,
   showDescD,
   titleClass,
+  highlightColor = "text-blue-400", // Default highlight color
 }: ServiceHeaderProps) => {
   const divStyle = {
     backgroundImage: `url(${backgroundImage})`,
@@ -40,6 +42,27 @@ const SSServiceHeader = ({
     backgroundSize: "cover",
     backgroundRepeat: "no-repeat",
   };
+
+  // Function to highlight percentages and numbers in text
+  const highlightText = (text: string) => {
+    // Regex to match percentages (e.g., "60%", "52%") and standalone numbers
+    const regex =
+      /(\d+%|\b\d+(?:\.\d+)?\b(?=\s*(?:patients|people|cases|studies|improvement|remission)))/g;
+
+    const parts = text.split(regex);
+
+    return parts.map((part, index) => {
+      if (regex.test(part)) {
+        return (
+          <span key={index} className={highlightColor}>
+            {part}
+          </span>
+        );
+      }
+      return part;
+    });
+  };
+
   return (
     <Container extraClass={cn("", extraClass)}>
       <div
@@ -75,7 +98,7 @@ const SSServiceHeader = ({
               transition={{ duration: 0.9 }}
               className="body-normal z-10 mt-4 max-w-prose text-left text-white"
             >
-              {desc}
+              {desc && highlightText(desc)}
             </motion.p>
           )}
           {!showDescD && (
@@ -89,7 +112,7 @@ const SSServiceHeader = ({
                   transition={{ duration: 0.9 }}
                   className="!body-normal z-10 max-w-prose text-left text-white"
                 >
-                  {desc}
+                  {highlightText(desc)}
                 </motion.p>
               )}
               {desc2 && (
@@ -101,7 +124,7 @@ const SSServiceHeader = ({
                   transition={{ duration: 0.9 }}
                   className="!body-normal z-10 max-w-prose text-left text-white"
                 >
-                  {desc2}
+                  {highlightText(desc2)}
                 </motion.p>
               )}
             </div>
@@ -127,7 +150,7 @@ const SSServiceHeader = ({
                 transition={{ duration: 0.9 }}
                 className="body-normal z-10 max-w-prose text-left text-white"
               >
-                {desc}
+                {highlightText(desc)}
               </motion.p>
             )}
             {desc2 && (
@@ -139,7 +162,7 @@ const SSServiceHeader = ({
                 transition={{ duration: 0.9 }}
                 className="body-normal z-10 max-w-prose text-left text-white"
               >
-                {desc2}
+                {highlightText(desc2)}
               </motion.p>
             )}
           </div>
