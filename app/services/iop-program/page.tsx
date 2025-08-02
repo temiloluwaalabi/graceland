@@ -16,7 +16,8 @@ export default function SpravatoPage() {
         extraClass="!px-0 !py-0 !rounded-none !bg-black"
         minExtraClass="!rounded-none !h-[70vh] lg:!h-[790px] xl:!h-[875px] 2xl:!h-[905px] !bg-black"
         btn
-        titleClass="max-w-[90%] sm:max-w-[600px] md:max-w-[700px] lg:max-w-[800px] text-[24px] sm:text-[28px] md:text-[32px] lg:text-[36px] xl:text-[40px]"
+        showDescD
+        titleClass="max-w-[90%] font-mona-sans sm:max-w-[600px] md:max-w-[700px] lg:max-w-[800px] text-[24px] sm:text-[28px] md:text-[32px] lg:text-[36px] xl:text-[40px]"
         desc="Comprehensive Care for Mental Health & Addiction All in One Program."
         backgroundImage="https://res.cloudinary.com/davidleo/image/upload/v1753915396/graceland/Rectangle_57_beb9wy.png"
         layoverClass="rounded-none hidden"

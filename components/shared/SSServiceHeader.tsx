@@ -14,6 +14,7 @@ interface ServiceHeaderProps {
   desc?: string;
   desc2?: string;
   btn?: boolean;
+  showDescD?: boolean;
   extraClass?: string;
   minExtraClass?: string;
   layoverClass?: string;
@@ -29,6 +30,7 @@ const SSServiceHeader = ({
   extraClass,
   minExtraClass,
   layoverClass,
+  showDescD,
   titleClass,
 }: ServiceHeaderProps) => {
   const divStyle = {
@@ -60,11 +62,62 @@ const SSServiceHeader = ({
             whileInView="visible"
             viewport={{ once: true }}
             transition={{ duration: 0.6 }}
-            className={cn("h1-bold z-10 text-left text-white", titleClass)}
+            className={cn("h1-semibold z-10 text-left text-white", titleClass)}
           >
             {title}
           </motion.h1>
-          <div className="mmd:hidden space-y-4">
+          {showDescD && (
+            <motion.p
+              variants={fadeInUp}
+              initial="hidden"
+              whileInView="visible"
+              viewport={{ once: true }}
+              transition={{ duration: 0.9 }}
+              className="body-normal z-10 mt-4 max-w-prose text-left text-white"
+            >
+              {desc}
+            </motion.p>
+          )}
+          {!showDescD && (
+            <div className="mmd:hidden space-y-4">
+              {desc && (
+                <motion.p
+                  variants={fadeInUp}
+                  initial="hidden"
+                  whileInView="visible"
+                  viewport={{ once: true }}
+                  transition={{ duration: 0.9 }}
+                  className="!body-normal z-10 max-w-prose text-left text-white"
+                >
+                  {desc}
+                </motion.p>
+              )}
+              {desc2 && (
+                <motion.p
+                  variants={fadeInUp}
+                  initial="hidden"
+                  whileInView="visible"
+                  viewport={{ once: true }}
+                  transition={{ duration: 0.9 }}
+                  className="!body-normal z-10 max-w-prose text-left text-white"
+                >
+                  {desc2}
+                </motion.p>
+              )}
+            </div>
+          )}
+          {btn && (
+            <CustomButton
+              title="Book an Appointment"
+              btnLink="/book-an-appointment"
+              btnClass="bg-primary-500 text-white mt-4"
+              icon={MailCheckIcon}
+              showIcon
+            />
+          )}
+        </div>
+        {!showDescD && (
+          <div className="mmd:flex hidden flex-col space-y-4">
             {desc && (
               <motion.p
                 variants={fadeInUp}
@@ -72,7 +125,7 @@ const SSServiceHeader = ({
                 whileInView="visible"
                 viewport={{ once: true }}
                 transition={{ duration: 0.9 }}
-                className="base-medium z-10 max-w-prose text-left text-white"
+                className="body-normal z-10 max-w-prose text-left text-white"
               >
                 {desc}
               </motion.p>
@@ -84,48 +137,13 @@ const SSServiceHeader = ({
                 whileInView="visible"
                 viewport={{ once: true }}
                 transition={{ duration: 0.9 }}
-                className="base-medium z-10 max-w-prose text-right text-white"
+                className="body-normal z-10 max-w-prose text-left text-white"
               >
                 {desc2}
               </motion.p>
             )}
           </div>
-          {btn && (
-            <CustomButton
-              title="Book an Appointment"
-              btnLink="/book-an-appointment"
-              btnClass="bg-primary-500 text-white mt-4"
-              icon={MailCheckIcon}
-              showIcon
-            />
-          )}
-        </div>
-        <div className="mmd:flex hidden flex-col space-y-4">
-          {desc && (
-            <motion.p
-              variants={fadeInUp}
-              initial="hidden"
-              whileInView="visible"
-              viewport={{ once: true }}
-              transition={{ duration: 0.9 }}
-              className="base-medium z-10 max-w-prose text-right text-white"
-            >
-              {desc}
-            </motion.p>
-          )}
-          {desc2 && (
-            <motion.p
-              variants={fadeInUp}
-              initial="hidden"
-              whileInView="visible"
-              viewport={{ once: true }}
-              transition={{ duration: 0.9 }}
-              className="base-medium z-10 max-w-prose text-right text-white"
-            >
-              {desc2}
-            </motion.p>
-          )}
-        </div>
+        )}
       </div>
     </Container>
   );

@@ -16,10 +16,10 @@ export default function SpravatoPage() {
         extraClass="!px-0 !py-0 !rounded-none !bg-black"
         minExtraClass="!rounded-none !h-[90vh] lg:!h-[790px] xl:!h-[875px] 2xl:!h-[905px] !bg-black"
         btn
-        titleClass="max-w-[90%] sm:max-w-[500px] md:max-w-[600px] text-[24px] sm:text-[28px] md:text-[32px] lg:text-[36px] xl:text-[40px]"
+        titleClass="max-w-[90%] font-mona-sans sm:max-w-[500px] md:max-w-[600px] text-[24px] sm:text-[28px] md:text-[32px] lg:text-[36px] xl:text-[40px]"
         desc="At Graceland Psychiatry, we offer Transcranial Magnetic Stimulation (TMS) an FDA-approved neuromodulation treatment for patients suffering from treatment-resistant depression, anxiety and OCD, especially when traditional medications have not provided sufficient relief. TMS uses magnetic fields to stimulate nerve cells in the brain, targeting areas involved in mood regulation."
         desc2="This advanced therapy is especially effective for Treatment-Resistant Depression (TRD) and offers hope to those who are seeking an alternative to medication. Our TMS program is conducted in a safe, comfortable, and outpatient setting, allowing you to continue your daily routine with minimal interruption."
-        backgroundImage="https://res.cloudinary.com/davidleo/image/upload/v1753875174/graceland/Frame_1707479034_lijcgk.png"
+        backgroundImage="https://res.cloudinary.com/davidleo/image/upload/v1754174049/graceland/Frame_1707479034_1_pleuvp.png"
         layoverClass="rounded-none hidden"
       />
       <MaxWidthContainer>
@@ -107,7 +107,9 @@ export default function SpravatoPage() {
                   titleClass="!text-[18px] sm:!text-[20px] md:!text-[24px] lg:!text-[26px] xl:!text-[28px] !font-bold !text-black !max-w-[90%] sm:!max-w-[450px] md:!max-w-[500px] lg:!max-w-[512px] !leading-[1.2em]"
                   descClass="text-[16px] sm:text-[18px] md:text-[20px] lg:text-[22px] font-normal text-black max-w-[90%] sm:max-w-[400px] md:max-w-[450px] lg:max-w-[463px]"
                   icon="https://res.cloudinary.com/demw7uh0v/image/upload/v1705761658/Graceland%20Psychiatry%20web%20design/verified_1_of7boi.png"
-                  title={"You can commit to 36 sessions over a 6 week period"}
+                  title={
+                    "You can commit to 36 sessions over 6 to 7 week period"
+                  }
                   serviceTitle
                 />
               </div>
