@@ -41,7 +41,7 @@ export default function Home() {
       <Navbar transparent={true} />
       {/* Hero Section */}
       <Hero nextSectionRef={nextSectionRef} />
-      <MaxWidthContainer className="relative z-40 -mt-14 rounded-t-[60px] bg-white">
+      <MaxWidthContainer className="relative z-40 -mt-14 rounded-t-[60px] bg-white !pt-[60px]">
         <div>
           {/* About Us Section */}
           <About nextSectionRef={nextSectionRef} />

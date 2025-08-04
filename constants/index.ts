@@ -99,14 +99,14 @@ export const servicesContent: ServicesProps[] = [
     hasLink: true,
   },
   {
-    icon: "https://res.cloudinary.com/demw7uh0v/image/upload/v1705761648/Graceland%20Psychiatry%20web%20design/spravato_okyddp.png",
+    icon: "https://res.cloudinary.com/davidleo/image/upload/v1754340247/graceland/Icon_Medic_1_u05tph.png",
     BoxTitle: "Talk Therapy (Psychotherapy)",
     boxDesc:
       "Talk therapy provides a safe, confidential space to explore your thoughts, emotions, and behaviors with a licensed professional.",
     // serviceLink: "/services/ketamine",
   },
   {
-    icon: "https://res.cloudinary.com/demw7uh0v/image/upload/v1705761648/Graceland%20Psychiatry%20web%20design/spravato_okyddp.png",
+    icon: "https://res.cloudinary.com/davidleo/image/upload/v1754340247/graceland/Icon_Medic_2_snpo2t.png",
     BoxTitle: "Dual Diagnosis IOP: Substance abuse and mental health",
     boxDesc:
       "Structured and intense group setting therapy service available in-person for individuals struggling with substance abuse and mental health issues.",
@@ -550,7 +550,7 @@ Pregnancy, e.t.c.`,
     desc: "Intranasal Esketamine for rapid resolution of treatment-resistant depression and suicidal thoughts",
     otherClasses: "bg-white text-[#325E89]",
     showbtn: true,
-    serviceLink: "https://www.spravato.com/",
+    serviceLink: "/services/spravato",
     image:
       "https://res.cloudinary.com/demw7uh0v/image/upload/v1705763688/Graceland%20Psychiatry%20web%20design/316ef21a010a5c4d0bf0ddb9102e8997_vlqroc.png",
   },

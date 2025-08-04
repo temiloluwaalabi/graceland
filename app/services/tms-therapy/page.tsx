@@ -1,13 +1,102 @@
+"use client";
 import Image from "next/image";
-import React from "react";
+import React, { useEffect, useState } from "react";
+import ReactPlayer from "react-player";
 
+import ClientOnly from "@/components/client-only";
 import MaxWidthContainer from "@/components/layout/max-width-container";
 import BoxIcon from "@/components/shared/IconBox";
 import Navbar from "@/components/shared/navbar/Navbar";
 import Newsletter from "@/components/shared/Newsletter";
 import SSServiceHeader from "@/components/shared/SSServiceHeader";
 
+import { VideoDataState, VideoMetadata } from "../spravato/page";
+
 export default function SpravatoPage() {
+  const [videoData, setVideoData] = useState<VideoDataState>({});
+  const [loading, setLoading] = useState(true);
+
+  const videos = React.useMemo(
+    () => [
+      {
+        id: 1,
+        url: "https://youtu.be/s6XducpvCU4",
+        videoId: "s6XducpvCU4",
+      },
+      {
+        id: 2,
+        url: "https://youtu.be/gW3kPC36fSU",
+        videoId: "gW3kPC36fSU",
+      },
+      {
+        id: 3,
+        url: "https://youtu.be/937QadE0j1U",
+        videoId: "937QadE0j1U",
+      },
+      {
+        id: 4,
+        url: "https://youtu.be/fDBGD1jUN-U",
+        videoId: "fDBGD1jUN-U",
+      },
+      {
+        id: 5,
+        url: "https://youtu.be/bJxgh5K_Mo0",
+        videoId: "bJxgh5K_Mo0",
+      },
+    ],
+    []
+  );
+
+  // Function to extract video ID from URL
+  const extractVideoId = (url: string) => {
+    const match = url.match(
+      /(?:youtube\.com\/watch\?v=|youtu\.be\/|youtube\.com\/embed\/)([^&\n?#]+)/
+    );
+    return match ? match[1] : null;
+  };
+
+  // Fetch video metadata using YouTube oEmbed API (no API key required)
+  const fetchVideoData = async (videoId: string): Promise<VideoMetadata> => {
+    try {
+      const response = await fetch(
+        `https://www.youtube.com/oembed?url=https://www.youtube.com/watch?v=${videoId}&format=json`
+      );
+      const data = await response.json();
+      return {
+        title: data.title,
+        author: data.author_name,
+        thumbnail: data.thumbnail_url,
+      };
+    } catch (error) {
+      console.error("Error fetching video data:", error);
+      return { title: "Video Title", author: "Channel Name", thumbnail: "" };
+    }
+  };
+
+  useEffect(() => {
+    const loadVideoData = async () => {
+      const dataPromises = videos.map(async (video) => {
+        const videoId = extractVideoId(video.url) || video.videoId;
+        const data = await fetchVideoData(videoId);
+        return { [video.id]: data };
+      });
+
+      const results = await Promise.all(dataPromises);
+      const combinedData = results.reduce(
+        (acc, curr) => ({ ...acc, ...curr }),
+        {}
+      );
+      setVideoData(combinedData);
+      setLoading(false);
+    };
+
+    loadVideoData();
+  }, [videos]);
+
+  const handlePlayerReady = (playerId: number) => {
+    console.log(`Player ${playerId} is ready`);
+  };
+
   return (
     <main>
       <Navbar transparent={true} />
@@ -22,8 +111,8 @@ export default function SpravatoPage() {
         backgroundImage="https://res.cloudinary.com/davidleo/image/upload/v1754174049/graceland/Frame_1707479034_1_pleuvp.png"
         layoverClass="rounded-none hidden"
       />
-      <MaxWidthContainer>
-        <section className="space-y-6 px-4 py-8 sm:space-y-8 sm:px-6 sm:py-10 md:space-y-10 md:px-8 lg:px-0">
+      <MaxWidthContainer className="!py-0">
+        <section className="space-y-6 px-4 py-8 sm:space-y-8 sm:px-6 sm:py-10 md:space-y-10 md:px-8 lg:px-0 lg:!py-20">
           <div className="grid grid-cols-1 items-center justify-center gap-[20px] sm:gap-[25px] md:gap-[30px] lg:grid-cols-2 lg:gap-[36px]">
             <div className="relative order-2 flex w-full justify-center lg:order-1">
               <Image
@@ -31,7 +120,7 @@ export default function SpravatoPage() {
                 alt="Psychiatric Image One"
                 height={500}
                 width={393}
-                className="h-[300px] w-full max-w-[400px] rounded-[20px] object-cover sm:h-[400px] sm:max-w-[450px] sm:rounded-[30px] md:h-[500px] md:max-w-[500px] md:rounded-[40px] lg:h-[600px] lg:max-w-[550px] lg:rounded-[50px] xl:h-[700px] xl:w-[612px] xl:rounded-[58px]"
+                className="h-[300px] w-full max-w-[400px] rounded-[20px] object-cover sm:h-[400px] sm:max-w-[450px] sm:rounded-[30px] md:h-[500px] md:max-w-[500px] md:rounded-[40px] lg:!h-[700px] lg:max-w-[550px] lg:rounded-[50px] xl:w-[612px] xl:rounded-[58px]"
               />
             </div>
             <div className="order-1 lg:order-2">
@@ -67,7 +156,7 @@ export default function SpravatoPage() {
               </div>
             </div>
           </div>
-          <div className="grid grid-cols-1 items-center justify-center gap-[20px] sm:gap-[25px] md:gap-[30px] lg:grid-cols-2 lg:gap-[36px]">
+          <div className="!mt-10 grid grid-cols-1 items-center justify-center gap-[20px] sm:gap-[25px] md:gap-[30px] lg:grid-cols-2 lg:gap-[36px]">
             <div className="space-y-3 sm:space-y-4 md:space-y-5">
               <div className="flex w-full flex-col gap-3 sm:gap-4 md:gap-5 lg:max-w-[670px]">
                 <h3 className="h2-semibold text-primary-500 text-[20px] sm:text-[24px] md:text-[28px] lg:text-[32px] xl:text-[36px]">
@@ -120,14 +209,57 @@ export default function SpravatoPage() {
                 alt="Psychiatric Image One"
                 height={440}
                 width={393}
-                className="h-[300px] w-full max-w-[400px] rounded-[20px] object-cover sm:h-[400px] sm:max-w-[450px] sm:rounded-[30px] md:h-[500px] md:max-w-[500px] md:rounded-[40px] lg:h-[650px] lg:max-w-[550px] lg:rounded-[50px] xl:h-[750px] xl:w-[612px] xl:rounded-[58px]"
+                className="h-[300px] w-full max-w-[400px] rounded-[20px] object-cover sm:h-[400px] sm:max-w-[450px] sm:rounded-[30px] md:h-[500px] md:max-w-[500px] md:rounded-[40px] lg:!h-[700px] lg:max-w-[550px] lg:rounded-[50px] xl:w-[612px] xl:rounded-[58px]"
               />
             </div>
           </div>
-          <div className="flex items-center justify-center px-4 sm:px-6 md:px-8 lg:px-0">
-            <h4 className="h3-semibold text-primary-500 max-w-[90%] text-center text-[20px] leading-tight sm:max-w-[600px] sm:text-[24px] md:max-w-[700px] md:text-[28px] lg:max-w-[808px] lg:text-[32px] xl:text-[36px]">
+          <div className="flex flex-col items-center justify-center gap-10 px-4 sm:px-6 md:px-8 lg:px-0">
+            <h4 className="h3-semibold text-primary-500 mt-10 max-w-[90%] text-center text-[20px] leading-tight sm:max-w-[600px] sm:text-[24px] md:max-w-[700px] md:text-[28px] lg:max-w-[808px] lg:text-[32px] xl:text-[36px]">
               Educational Videos on TMS (Transcranial Magnetic Stimulation)
             </h4>
+            {loading ? (
+              <div className="grid grid-cols-1 gap-24 px-4 lg:grid-cols-2 lg:px-20">
+                {[1, 2].map((i) => (
+                  <div key={i} className="animate-pulse space-y-4">
+                    <div className="mb-2 h-8 rounded bg-gray-300"></div>
+                    <div className="mb-4 h-4 w-3/4 rounded bg-gray-200"></div>
+                    <div className="relative h-[300px] rounded-xl bg-gray-300 lg:h-[615px]"></div>
+                  </div>
+                ))}
+              </div>
+            ) : (
+              <div className="grid w-full grid-cols-1 gap-12 px-4 lg:grid-cols-2">
+                {/* First Video */}
+                {videos.map((vid) => (
+                  <div key={vid.id} className="space-y-4">
+                    <div className="relative w-full space-y-4 overflow-hidden rounded-xl bg-white p-4 shadow">
+                      <ClientOnly>
+                        <ReactPlayer
+                          // ref={playerRef1}
+                          src={vid.url}
+                          controls={true}
+                          height="400px"
+                          width="100%"
+                          className="rounded-xl"
+                          onReady={() => handlePlayerReady(vid.id)}
+                        />
+                        <div className="space-y-2">
+                          <h2 className="line-clamp-2 text-xl font-bold text-gray-900">
+                            {videoData[1]?.title || "Loading..."}
+                          </h2>
+                          <p className="flex items-center gap-2 text-sm text-gray-600">
+                            <span className="flex h-6 w-6 items-center justify-center rounded-full bg-red-600 text-xs font-bold text-white">
+                              ▶
+                            </span>
+                            {videoData[1]?.author || "Loading..."}
+                          </p>
+                        </div>
+                      </ClientOnly>
+                    </div>
+                  </div>
+                ))}
+              </div>
+            )}
           </div>
         </section>
       </MaxWidthContainer>

@@ -13,6 +13,8 @@ import MobileNav from "./MobileNav";
 
 interface NavbarProps {
   transparent?: boolean;
+  className?: string;
+  innerClass?: string;
 }
 
 interface NavContentProps extends NavbarProps {
@@ -38,7 +40,7 @@ const NavContent = ({
     let classes = "hover:text-primary-500 transition-colors";
 
     if (sticky) {
-      classes += " hover:text-white";
+      classes += "hover:text-white";
     }
 
     // if (sticky) {
@@ -48,9 +50,9 @@ const NavContent = ({
     // }
     if (transparent) {
       if (isActive) {
-        classes += ` text-primary-500 ${sticky ? "text-primary-500" : ""}`;
+        classes += ` text-primary-500 ${sticky ? "text-primary-dark-blue hover:text-primary-dark-blue" : ""}`;
       } else {
-        classes += ` text-white ${sticky ? "hover:!text-secondary-dark_blue" : ""}`;
+        classes += ` text-white ${sticky ? "hover:!text-primary-dark-blue" : ""}`;
       }
     } else {
       if (isActive) {
@@ -84,7 +86,11 @@ const NavContent = ({
   );
 };
 
-const Navbar = ({ transparent = false }: NavbarProps) => {
+const Navbar = ({
+  transparent = false,
+  className,
+  innerClass,
+}: NavbarProps) => {
   const [isSticky, setIsSticky] = useState(false);
 
   useEffect(() => {
@@ -106,10 +112,10 @@ const Navbar = ({ transparent = false }: NavbarProps) => {
     }
 
     if (transparent) {
-      return `${baseClasses} absolute top-0 left-0 z-10 bg-black/40`;
+      return `${baseClasses} absolute top-0 left-0 z-10 rounded-[40px] mmd:rounded-full bg-black/40`;
     }
 
-    return `${baseClasses} bg-black/40`;
+    return `${baseClasses} ${className} bg-black/40 rounded-[40px] mmd:rounded-full`;
   };
 
   const getButtonClasses = () => {
@@ -124,7 +130,7 @@ const Navbar = ({ transparent = false }: NavbarProps) => {
   };
 
   return (
-    <section className={cn("relative mx-6 lg:mx-10")}>
+    <section className={cn("relative mx-6 lg:mx-10", innerClass)}>
       <nav className={getNavClasses()}>
         <Logo transparent={transparent} sticky={isSticky} />
 

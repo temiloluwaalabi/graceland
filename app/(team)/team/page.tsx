@@ -50,7 +50,7 @@ const TeamPage = () => {
             <h3 className="h2-semibold text-primary-500 text-center">
               Physicians
             </h3>
-            <div className="xs:grid-cols-2 grid grid-cols-1 gap-4 sm:gap-6 lg:grid-cols-3 xl:grid-cols-4">
+            <div className="xs:grid-cols-2 grid grid-cols-1 gap-4 sm:gap-6 lg:grid-cols-4 xl:grid-cols-4">
               {TeamMembers.filter((team) =>
                 team.categories?.includes("physician")
               ).map((member, index) => (
@@ -74,7 +74,7 @@ const TeamPage = () => {
             <h3 className="h2-semibold text-primary-500 max-w-[954px] px-4 text-center">
               Psychiatric Nurse Practitioners/Physician Assistants
             </h3>
-            <div className="xs:grid-cols-2 grid w-full grid-cols-1 gap-4 sm:gap-6 lg:grid-cols-3 xl:grid-cols-4">
+            <div className="xs:grid-cols-2 grid w-full grid-cols-1 gap-4 sm:gap-6 lg:grid-cols-4 xl:grid-cols-4">
               {TeamMembers.filter((team) =>
                 team.categories?.includes("nurse")
               ).map((member, index) => (
@@ -98,7 +98,7 @@ const TeamPage = () => {
             <h3 className="h2-semibold text-primary-500 text-center">
               Therapist
             </h3>
-            <div className="xs:grid-cols-2 grid grid-cols-1 gap-4 sm:gap-6 lg:grid-cols-3 xl:grid-cols-4">
+            <div className="xs:grid-cols-2 grid grid-cols-1 gap-4 sm:gap-6 lg:grid-cols-4 xl:grid-cols-4">
               {TeamMembers.filter((team) =>
                 team.categories?.includes("therapist")
               ).map((member, index) => (
@@ -122,7 +122,7 @@ const TeamPage = () => {
             <h3 className="h2-semibold text-primary-500 text-center">
               IOP Mental Health Specialists
             </h3>
-            <div className="xs:grid-cols-2 grid grid-cols-1 gap-4 sm:gap-6 lg:grid-cols-3 xl:grid-cols-4">
+            <div className="xs:grid-cols-2 grid grid-cols-1 gap-4 sm:gap-6 lg:grid-cols-4 xl:grid-cols-4">
               {TeamMembers.filter((team) =>
                 team.categories?.includes("mental")
               ).map((member, index) => (

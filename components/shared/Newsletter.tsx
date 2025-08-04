@@ -11,8 +11,8 @@ import MaxWidthContainer from "../layout/max-width-container";
 const Newsletter = () => {
   return (
     <MaxWidthContainer
-      className="!mb-0 !px-[0px] py-0 !pb-0 md:!px-[30px] md:py-[25px] lg:!px-[40px] lg:!py-[60px] 2xl:!px-[85px] 2xl:!py-[77px]"
-      innerClass="!px-[0px] mmd:!px-[10px] !pb-0 !mb-0"
+      className="!mb-0 !pt-10 md:!px-[30px] md:pb-[25px] lg:!px-[40px] lg:!pb-[60px] 2xl:!px-[85px] 2xl:!pb-[77px]"
+      innerClass="!px-[0px] mmd:!px-[10px] !pb-0 !mb-0 !pt-0"
     >
       <div className="relative flex !h-[330px] flex-col items-center justify-center gap-10 rounded-none bg-black/45 px-10 text-white md:rounded-[50px] lg:!h-[447px]">
         <div className="absolute top-0 left-0 z-10 h-full w-full rounded-none bg-black/45 md:rounded-[50px]" />

@@ -32,7 +32,7 @@ export default function SpravatoPage() {
                 alt="Psychiatric Image One"
                 height={500}
                 width={393}
-                className="h-[300px] w-full max-w-[400px] rounded-[20px] object-cover sm:h-[400px] sm:max-w-[450px] sm:rounded-[30px] md:h-[500px] md:max-w-[500px] md:rounded-[40px] lg:h-[600px] lg:max-w-[550px] lg:rounded-[50px] xl:h-[700px] xl:w-[612px] xl:rounded-[58px]"
+                className="h-[300px] w-full max-w-[400px] rounded-[20px] object-cover sm:h-[400px] sm:max-w-[450px] sm:rounded-[30px] md:h-[500px] md:max-w-[500px] md:rounded-[40px] lg:!h-[700px] lg:max-w-[550px] lg:rounded-[50px] xl:w-[612px] xl:rounded-[58px]"
               />
             </div>
             <div className="order-1 lg:order-2">
@@ -102,7 +102,7 @@ export default function SpravatoPage() {
                 alt="Psychiatric Image One"
                 height={440}
                 width={393}
-                className="h-[300px] w-full max-w-[400px] rounded-[20px] object-cover sm:h-[400px] sm:max-w-[450px] sm:rounded-[30px] md:h-[500px] md:max-w-[500px] md:rounded-[40px] lg:h-[650px] lg:max-w-[550px] lg:rounded-[50px] xl:h-[750px] xl:w-[612px] xl:rounded-[58px]"
+                className="h-[300px] w-full max-w-[400px] rounded-[20px] object-cover sm:h-[400px] sm:max-w-[450px] sm:rounded-[30px] md:h-[500px] md:max-w-[500px] md:rounded-[40px] lg:!h-[700px] lg:max-w-[550px] lg:rounded-[50px] xl:w-[612px] xl:rounded-[58px]"
               />
             </div>
           </div>
@@ -115,7 +115,7 @@ export default function SpravatoPage() {
                 alt="Psychiatric Image One"
                 height={440}
                 width={393}
-                className="h-[300px] w-full max-w-[400px] rounded-[20px] object-cover sm:h-[400px] sm:max-w-[450px] sm:rounded-[30px] md:h-[500px] md:max-w-[500px] md:rounded-[40px] lg:h-[650px] lg:max-w-[550px] lg:rounded-[50px] xl:h-[750px] xl:w-[612px] xl:rounded-[58px]"
+                className="h-[300px] w-full max-w-[400px] rounded-[20px] object-cover sm:h-[400px] sm:max-w-[450px] sm:rounded-[30px] md:h-[500px] md:max-w-[500px] md:rounded-[40px] lg:!h-[700px] lg:max-w-[550px] lg:rounded-[50px] xl:w-[612px] xl:rounded-[58px]"
               />
             </div>
             <div className="order-1 space-y-3 sm:space-y-4 md:space-y-5 lg:order-2">
@@ -195,16 +195,9 @@ export default function SpravatoPage() {
                 alt="Psychiatric Image One"
                 height={440}
                 width={393}
-                className="h-[300px] w-full max-w-[400px] rounded-[20px] object-cover sm:h-[400px] sm:max-w-[450px] sm:rounded-[30px] md:h-[500px] md:max-w-[500px] md:rounded-[40px] lg:h-[650px] lg:max-w-[550px] lg:rounded-[50px] xl:h-[750px] xl:w-[612px] xl:rounded-[58px]"
+                className="h-[300px] w-full max-w-[400px] rounded-[20px] object-cover sm:h-[400px] sm:max-w-[450px] sm:rounded-[30px] md:h-[500px] md:max-w-[500px] md:rounded-[40px] lg:!h-[700px] lg:max-w-[550px] lg:rounded-[50px] xl:w-[612px] xl:rounded-[58px]"
               />
             </div>
-          </div>
-
-          {/* Final Section */}
-          <div className="flex items-center justify-center px-4 sm:px-6 md:px-8 lg:px-0">
-            <h4 className="h3-semibold text-primary-500 max-w-[90%] text-center text-[20px] leading-tight sm:max-w-[600px] sm:text-[24px] md:max-w-[700px] md:text-[28px] lg:max-w-[808px] lg:text-[32px] xl:text-[36px]">
-              Educational Videos on TMS (Transcranial Magnetic Stimulation)
-            </h4>
           </div>
         </section>
       </MaxWidthContainer>

@@ -4,6 +4,7 @@ import { PhoneCallIcon } from "lucide-react";
 import Image from "next/image";
 
 import { delayedFadeInUp, fadeInUp } from "@/lib/animations/variants";
+import { cn } from "@/lib/utils";
 
 import CustomButton from "../shared/CustomButton";
 
@@ -37,7 +38,7 @@ const ServicesCard = ({
           className="h-auto w-auto object-cover object-center"
         />
       </div>
-      <div className="z-30 flex w-full flex-col items-center gap-[20px] lg:w-[50%] lg:pr-20 xl:pr-10">
+      <div className="z-30 flex w-full flex-col items-center justify-center gap-[20px] lg:w-[80%]">
         <motion.h3
           variants={fadeInUp}
           initial="hidden"
@@ -54,7 +55,7 @@ const ServicesCard = ({
           whileInView="visible"
           viewport={{ once: true }}
           transition={{ duration: 0.6 }}
-          className="body-normal mb-[10px] !max-w-[703px] !text-center font-normal text-white"
+          className="body-normal mb-[10px] !max-w-[900px] !text-center font-normal text-white"
         >
           {desc}
         </motion.p>
@@ -63,7 +64,10 @@ const ServicesCard = ({
             title="Learn More"
             btnLink={serviceLink}
             icon={PhoneCallIcon}
-            btnClass={otherClasses}
+            btnClass={cn(
+              "!bg-primary-500 !text-white hover:!bg-primary-dark-blue",
+              otherClasses
+            )}
           />
         )}
       </div>

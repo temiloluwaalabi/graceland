@@ -168,7 +168,7 @@
     @apply text-[30px] leading-[1.2em] font-semibold md:text-[55px] lg:text-[70px] xl:text-[74px];
   }
   .h2-semibold {
-    @apply xxs:text-[32px] xs:text-[34px] text-[15px] leading-[1.1em] font-semibold sm:text-[38px] md:text-[50px] lg:text-[64px];
+    @apply xxs:text-[32px] xs:text-[34px] text-[15px] leading-[1.1em] font-semibold sm:text-[38px] md:text-[50px] lg:text-[64px] 2xl:!text-[74px];
   }
   .h3-bold {
     @apply xxs:text-[25px] xs:text-[30px] text-[48px] leading-[1.2em] font-bold sm:text-[35px] md:text-[40px] lg:text-[48px];
@@ -193,7 +193,7 @@
     @apply xxs:text-[11px] xs:text-[14px] text-[10px] leading-[20px] font-medium sm:text-[18px] md:text-[22px] md:leading-[28.6px] lg:text-[22px];
   }
   .body-normal {
-    @apply text-[18px] leading-[20px] font-normal md:!text-[22px] md:leading-[28.6px] lg:!text-[22px] lg:!leading-[34px] xl:text-[24px];
+    @apply text-[16px] leading-[18px] font-normal md:!text-[20px] md:leading-[28.6px] lg:!text-[20px] lg:!leading-[34px] xl:text-[24px];
   }
   .btn-medium {
     @apply xxs:text-[10px] xs:text-[9.96px] xxs:leading-[10px] xs:leading-[20px] text-[12px] font-medium sm:text-[16px] md:text-[18px] md:leading-[28.6px] lg:text-[22px];

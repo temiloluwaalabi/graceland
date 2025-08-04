@@ -13,8 +13,8 @@ import { delayedFadeInUp, fadeInUp } from "@/lib/animations/variants";
 
 const ServicesPage = () => {
   return (
-    <main className="">
-      <Navbar transparent={false} />
+    <main className="bg-[#ECECEC]">
+      <Navbar transparent={false} className="!mt-0" innerClass="!pt-6" />
       <section className="mmd:mx-8 mx-0 mt-6 lg:mx-10">
         <section className="mmd:rounded-[20px] relative flex h-[300px] w-full flex-col items-center justify-center overflow-hidden bg-black/45 px-[20px] py-[60px] sm:h-[350px] sm:rounded-[25px] sm:px-[30px] sm:py-[80px] md:h-[400px] md:rounded-[30px] md:px-[40px] md:py-[100px] lg:h-[480px] lg:rounded-[40px] lg:py-[150px] lg:pr-[53px] lg:pl-[129px]">
           <div className="absolute top-0 left-0 z-10 h-full w-full bg-black/45" />
@@ -77,10 +77,10 @@ const ServicesPage = () => {
         </div>
       </section>
 
-      <div className="mx-4 sm:mx-6 md:mx-8 lg:mx-10">
+      <div className="mx-4 flex flex-col gap-10 sm:mx-6 md:mx-8 md:gap-24 lg:mx-10 2xl:!gap-40">
         <MaxWidthContainer
-          className="relative !mt-0 !mb-0 flex h-full flex-col !py-0"
-          innerClass="!mt-0 !pt-0"
+          className="mmd:mx-8 2xl!px-0 relative mt-6 !mb-0 flex h-full flex-col rounded-[60px] bg-white !py-[40px] 2xl:!py-[70px]"
+          innerClass="!mt-0 !pt-0 space-y-10 !max-w-full"
         >
           <div className="mmd:gap-[70px] flex flex-col gap-[20px] md:gap-[30px]">
             {ServicesContent.slice(0, 8).map((service) => (
@@ -98,13 +98,9 @@ const ServicesPage = () => {
             ))}
           </div>
         </MaxWidthContainer>
-        {/* <div className="mmd:gap-[70px] flex flex-col gap-[20px] rounded-[30px] bg-white px-[20px] py-[30px] sm:gap-[25px] sm:rounded-[40px] sm:px-[30px] sm:py-[35px] md:gap-[30px] md:px-[35px] md:py-[40px] lg:rounded-[60px] lg:px-[42px] lg:py-[40px] 2xl:gap-[50px] 2xl:py-[90px]"></div> */}
-      </div>
-
-      <div className="mx-4 !py-0 sm:mx-6 md:mx-8 lg:mx-10">
         <MaxWidthContainer
-          className="flex-col!py-0 relative !mt-0 !mb-0 flex h-full"
-          innerClass="!mt-0 !pt-0 space-y-10"
+          className="mmd:mx-8 2xl!px-0 relative mt-6 !mb-0 flex h-full flex-col rounded-[60px] bg-white !py-[40px] 2xl:!py-[70px]"
+          innerClass="!mt-0 !pt-0 space-y-10 !max-w-full"
         >
           <SSServiceHeader
             title="Interventional Psychiatry"
@@ -131,11 +127,8 @@ const ServicesPage = () => {
             ))}
           </div>
         </MaxWidthContainer>
-        {/* <div className="mmd:gap-[70px] flex flex-col gap-[20px] rounded-[30px] bg-white px-[20px] py-[40px] sm:gap-[25px] sm:rounded-[40px] sm:px-[30px] sm:py-[50px] md:gap-[40px] md:px-[35px] md:py-[60px] lg:rounded-[60px] lg:px-[42px] lg:py-[90px] xl:gap-[50px]">
-          
-        
-        </div> */}
       </div>
+
       <Newsletter />
     </main>
   );

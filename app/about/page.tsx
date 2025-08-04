@@ -16,7 +16,7 @@ const AboutPage = () => {
         height={520}
         className="absolute top-0 left-0 -mt-[40%] w-[2000px] object-cover object-top backdrop-blur-[100px]"
       />
-      <section className="mmd:grid-cols-2 grid grid-cols-1 items-center justify-center gap-6 px-10 pt-[160px] pb-[140px] 2xl:pt-[250px]">
+      <section className="mmd:grid-cols-2 grid grid-cols-1 items-center justify-center gap-6 px-0 pt-[160px] pb-[140px] 2xl:pt-[250px]">
         <div className="mmd:ml-10 mmd:w-[823px] mmd:px-[53px] z-40 rounded-[40px] bg-[#00ACEA]/40 px-6 py-[63px] 2xl:ml-60">
           <motion.h4
             variants={fadeInUp}
@@ -24,7 +24,7 @@ const AboutPage = () => {
             whileInView="visible"
             viewport={{ once: true }}
             transition={{ duration: 0.6 }}
-            className={`text-primary-dark-blue !font-mona-sans mt-1 text-[30px] leading-[1.1em] font-medium lg:text-[52px] 2xl:text-[70px]`}
+            className={`text-primary-dark-blue !font-mona-sans mt-1 text-[30px] leading-[1.1em] font-medium lg:text-[65px] 2xl:text-[70px]`}
           >
             Led by Excellence. Driven by Empathy. Focused on You.
           </motion.h4>
@@ -51,9 +51,9 @@ const AboutPage = () => {
           <div className="xxs:h-[300px] relative flex h-[250px] w-full items-end justify-end sm:h-[400px] md:!h-[785px] xl:!w-full">
             <Image
               fill
-              src="https://res.cloudinary.com/demw7uh0v/image/upload/v1705424856/Graceland%20Psychiatry%20web%20design/Dr_Femi_picture_jnjczc.jpg"
+              src="https://res.cloudinary.com/davidleo/image/upload/v1754343976/graceland/Rectangle_58_eqewix.png"
               alt="About Image"
-              className="mmd:rounded-l-[40px] h-auto w-auto rounded-[40px] object-cover object-top"
+              className="mmd:rounded-l-[40px] h-auto w-auto rounded-l-[40px] object-cover object-left-top"
             />
           </div>
           <h2 className="text-primary-dark-blue font-mona-sans mmd:text-[60px] absolute right-0 mt-4 mr-10 text-right text-[35px] leading-tight font-bold">

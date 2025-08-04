@@ -24,7 +24,8 @@ const TeamCard = ({
   occu,
   occuTwo,
 }: TeamCardProps) => {
-  const imageHeight = index % 2 === 0 ? `h-[370px]` : `h-[418px]`;
+  const imageHeight =
+    index % 2 === 0 ? `h-[312px] 2xl:h-[370px]` : `h-[378px] 2xl:h-[418px]`;
   return (
     <div className="relative space-y-4">
       <Link
