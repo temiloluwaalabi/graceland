@@ -16,8 +16,8 @@ const AboutPage = () => {
         height={520}
         className="absolute top-0 left-0 -mt-[40%] w-[2000px] object-cover object-top backdrop-blur-[100px]"
       />
-      <section className="mmd:grid-cols-2 grid grid-cols-1 items-center justify-center gap-6 px-0 pt-[160px] pb-[140px] 2xl:pt-[250px]">
-        <div className="mmd:ml-10 mmd:w-[823px] mmd:px-[53px] z-40 rounded-[40px] bg-[#00ACEA]/40 px-6 py-[63px] 2xl:ml-60">
+      <section className="mmd:grid-cols-2 grid grid-cols-1 items-center justify-center gap-6 px-0 pt-[160px] pb-[140px] pl-4 2xl:pt-[250px]">
+        <div className="mmd:ml-10 mmd:w-[823px] mmd:px-[53px] z-40 mx-4 rounded-[40px] bg-[#00ACEA]/40 px-6 py-[63px] 2xl:ml-60">
           <motion.h4
             variants={fadeInUp}
             initial="hidden"
